@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spanish learning analytics · Personal project · Shaaban Ahmed</title>
+<link rel="icon" type="image/png" href="../../images/Sh-logo-blue.png">
+<meta name="description" content="Personal project: Spanish learning logged as xAPI statements, stored in an LRS and shown on a live dashboard.">
+<link rel="canonical" href="https://shaabanahmed.com/portfolio/spanish-learning-analytics/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Shaaban Ahmed">
+<meta property="og:title" content="Spanish learning analytics · Personal project · Shaaban Ahmed">
+<meta property="og:description" content="Personal project: Spanish learning logged as xAPI statements, stored in an LRS and shown on a live dashboard.">
+<meta property="og:url" content="https://shaabanahmed.com/portfolio/spanish-learning-analytics/">
+<meta property="og:image" content="https://shaabanahmed.com/portfolio/spanish-learning-analytics/img/hdr.png">
+<meta property="og:image:width" content="1880">
+<meta property="og:image:height" content="1144">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--navy:light-dark(#14233c,#0c1628);--navy2:light-dark(#1c3152,#132240);
+--grey:light-dark(#eef1f4,#141b26);--bg:light-dark(#ffffff,#0f141d);
+--ink:light-dark(#18202c,#e6eaf0);--mute:light-dark(#566173,#a3adbc);
+--card:light-dark(#ffffff,#1a2230);--line:light-dark(#d9dee5,#2a3444);
+--acc:#007bff;--acc-ink:light-dark(#0062cc,#6cb4ff);--pale:light-dark(#e8f1fd,#1d2a3d);
+--hd:'Oswald','Arial Narrow',sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:var(--hd);font-weight:600;line-height:1.1;margin:0 0 .5em;letter-spacing:.01em}
+h2{font-size:clamp(28px,3.6vw,38px)}
+h3{font-size:21px;font-weight:500}
+p{margin:0 0 1em}
+a{color:var(--acc-ink)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.band{padding-block:clamp(44px,6vw,84px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+.dark{background:var(--navy);color:#eef2f7}
+.dark a{color:#8cc4ff}
+.alt{background:var(--grey)}
+.lede{color:var(--mute);max-width:64ch;font-size:17.5px}
+.dark .lede{color:#b9c4d4}
+.two{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:clamp(20px,5vw,64px)}
+@media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}}
+.two p{max-width:66ch}
+
+/* nav */
+header{position:sticky;top:0;z-index:10;background:var(--navy);color:#fff;padding-inline:max(5vw,16px);border-bottom:1px solid #ffffff14}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font-family:var(--hd);font-size:22px;color:#fff;text-decoration:none;letter-spacing:.02em}
+.logo b{color:var(--acc);font-weight:600}
+nav ul{display:flex;gap:28px;list-style:none;margin:0;padding:0}
+nav a{color:#dfe6ef;text-decoration:none;font-weight:500;font-size:15px;padding:10px 0}
+nav a:hover,nav a.on{color:#fff;box-shadow:inset 0 -2px var(--acc)}
+#menu{display:none;background:none;border:1px solid #ffffff40;color:#fff;border-radius:8px;width:44px;height:44px;font-size:20px;cursor:pointer}
+@media(max-width:760px){
+ #menu{display:block}
+ nav ul{display:none;position:absolute;left:0;right:0;top:64px;flex-direction:column;gap:0;background:var(--navy);padding:8px max(5vw,16px) 16px;border-bottom:3px solid var(--acc)}
+ nav.open ul{display:flex}
+ nav a{display:block;padding:14px 0;font-size:17px;border-bottom:1px solid #ffffff14}
+}
+
+/* header band */
+.crumb{font-size:14.5px;margin:0 0 18px;color:#b9c4d4}
+.crumb a{text-decoration:none;font-weight:500}
+.top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,60px);align-items:center}
+@media(max-width:860px){.top{grid-template-columns:minmax(0,1fr)}}
+.top h1{font-size:clamp(34px,4.6vw,52px);line-height:1.05;margin-bottom:.45em}
+.meta{display:flex;flex-wrap:wrap;gap:10px 28px;margin:0 0 22px;padding:0;list-style:none}
+.meta li{font-size:15px;color:#b9c4d4}
+.meta b{display:block;color:#fff;font-weight:600;font-size:15.5px}
+.badges{display:flex;flex-wrap:wrap;gap:8px}
+.badges span{font-size:14px;font-weight:500;padding:5px 12px;border-radius:20px}
+.me{background:#1d3a61;color:#a9d1ff}
+.tm{border:1px solid #ffffff40;color:#d4dce8}
+
+/* screenshots */
+.shot{position:relative;min-height:220px;border-radius:12px;background:repeating-linear-gradient(135deg,var(--grey) 0 14px,light-dark(#e3e7ec,#18202c) 14px 28px);display:grid;place-items:center;padding:20px;text-align:center;color:var(--mute);font-size:14px;border:1px solid var(--line)}
+.dark .shot{background:repeating-linear-gradient(135deg,var(--navy2) 0 14px,#ffffff0a 14px 28px);border-color:#ffffff22;color:#b9c4d4;min-height:300px}
+.shot b{display:block;font-weight:600;color:var(--ink);margin-bottom:2px}
+.dark .shot b{color:#fff}
+.shot svg{width:34px;height:34px;stroke:currentColor;fill:none;stroke-width:1.6;margin:0 auto 8px;display:block}
+
+/* problem */
+.big{font-family:var(--hd);font-weight:500;font-size:clamp(22px,2.6vw,28px);line-height:1.25;max-width:34ch;margin:0 0 .8em}
+
+/* role */
+.roles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+@media(max-width:620px){.roles{grid-template-columns:minmax(0,1fr)}}
+.rc{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:24px}
+.rc h3{margin-bottom:12px}
+.rc ul{margin:0;padding-left:1.1em;color:var(--mute)}
+.rc li{margin-bottom:6px}
+.rc.mine{border-top:3px solid var(--acc)}
+
+/* method */
+.flow{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;margin:30px 0 40px;padding:0;list-style:none;counter-reset:s}
+@media(max-width:900px){.flow{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:520px){.flow{grid-template-columns:minmax(0,1fr)}}
+.flow li{background:var(--pale);border-radius:10px;padding:14px 14px 16px;font-size:14.5px;color:var(--mute)}
+.flow b{display:block;color:var(--ink);font-weight:600;font-size:15.5px;margin-bottom:4px}
+.flow li::before{counter-increment:s;content:"Step " counter(s);display:block;font-size:13px;font-weight:600;color:var(--acc-ink);margin-bottom:4px}
+.gal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+@media(max-width:860px){.gal{grid-template-columns:minmax(0,1fr)}}
+.gal figure{margin:0}
+.gal .gp{aspect-ratio:1140/1579}
+
+.gal figcaption{font-size:14.5px;color:var(--mute);margin-top:10px}
+.gal figcaption b{color:var(--ink);font-weight:600}
+
+/* measured */
+.mgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:30px}
+@media(max-width:860px){.mgrid{grid-template-columns:minmax(0,1fr)}}
+.mc{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:24px}
+.mc .lv{font-size:13.5px;font-weight:600;color:var(--acc-ink);margin-bottom:6px;display:block}
+.mc ul{margin:0;padding-left:1.1em;color:var(--mute);font-size:15.5px}
+.mc li{margin-bottom:6px}
+.bars{display:grid;gap:8px;margin:4px 0 16px}
+.bar{display:grid;grid-template-columns:96px minmax(0,1fr);gap:10px;align-items:center;font-size:13.5px;color:var(--mute)}
+.bar i{display:block;height:8px;border-radius:4px;background:var(--grey);overflow:hidden}
+.bar i::after{content:"";display:block;height:100%;width:var(--w);background:var(--acc)}
+.qa{margin-top:20px;padding:16px 20px;border-radius:12px;background:var(--pale);font-size:15.5px}
+.qa b{font-weight:600}
+.ex{font-size:13.5px;color:var(--mute);margin-top:8px}
+
+/* limit */
+.limit{border-left:4px solid var(--acc);padding:4px 0 4px 22px;max-width:70ch}
+.limit p:not(.big){color:var(--mute)}.limit p:last-child{margin:0}
+
+/* next */
+.next{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:center}
+@media(max-width:760px){.next{grid-template-columns:minmax(0,1fr)}}
+.nc{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:22px;align-items:center;background:var(--navy2);border:1px solid #ffffff1f;border-radius:14px;padding:18px;text-decoration:none;color:#eef2f7 !important}
+.nc:hover{border-color:var(--acc)}
+.cards{display:grid;gap:16px}
+.nc .shot{min-height:130px}
+.nc small{display:block;color:#8cc4ff;font-size:13.5px;font-weight:600;margin-bottom:4px}
+.nc h3{margin:0 0 6px;font-size:23px}
+.nc p{margin:0;color:#b9c4d4;font-size:15px}
+@media(max-width:560px){.nc{grid-template-columns:minmax(0,1fr)}}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:8px;font-weight:600;text-decoration:none;font-size:16px;border:2px solid #ffffff55;color:#fff !important}
+.btn:hover{border-color:#fff}
+.note{font-size:13.5px;color:var(--mute);margin-top:18px}
+
+
+.btn.solid{background:var(--acc);border-color:var(--acc);margin-top:20px}
+.btn.solid:hover{border-color:#fff}
+/* statement anatomy */
+pre.code{background:var(--navy);color:#dfe8f3;border-radius:12px;padding:20px 22px;font:13.5px/1.55 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;overflow-x:auto;margin:0}
+pre.code .k{color:#8cc4ff}pre.code .c{color:#7f8da3}
+.anat{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:start;margin-top:28px}
+@media(max-width:860px){.anat{grid-template-columns:minmax(0,1fr)}}
+.issues{display:grid;gap:14px;margin-top:26px}
+.is{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 22px}
+@media(max-width:700px){.is{grid-template-columns:minmax(0,1fr)}}
+.is b{display:block;font-weight:600;margin-bottom:2px}
+.is span{color:var(--mute);font-size:15.5px}
+.is .fx b{color:var(--acc-ink)}
+footer{background:#0a1322;color:#93a1b5;padding:22px max(5vw,16px);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+footer a{color:#c8d1de;text-decoration:none;margin-left:18px}
+footer a:first-child{margin-left:0}
+.pic{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--line);background:#f3f5f8}
+.dark .pic{border-color:#ffffff22;box-shadow:0 20px 50px #00000055}
+.thumb{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:left top;border-radius:12px;border:1px solid #ffffff22;background:#f3f5f8}
+</style>
+<style id="totop-css">
+#totop{position:fixed;right:20px;bottom:20px;z-index:50;width:44px;height:44px;border-radius:50%;border:0;background:#007bff;color:#fff;display:grid;place-items:center;cursor:pointer;box-shadow:0 6px 18px #0a132259;opacity:0;visibility:hidden;transform:translateY(8px);transition:opacity .2s,transform .2s,visibility .2s}
+#totop.show{opacity:1;visibility:visible;transform:none}
+#totop:hover{background:#0062cc}
+#totop:focus-visible{outline:3px solid #fff;outline-offset:2px;box-shadow:0 0 0 6px #007bff}
+#totop svg{width:20px;height:20px}
+footer{padding-right:calc(max(5vw,16px) + 64px)}
+@media(max-width:600px){footer{padding-bottom:84px}}
+@media(prefers-reduced-motion:reduce){#totop{transition:none}}
+</style>
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-HDLQS746VY"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-HDLQS746VY');
+</script>
+</head>
+<body><header>
+ <div class="wrap">
+  <a class="logo" href="../../index.html#home">Shaaban <b>Ahmed</b></a>
+  <nav id="nav" aria-label="Main">
+   <button id="menu" aria-expanded="false" aria-controls="navlist" aria-label="Open menu">☰</button>
+   <ul id="navlist">
+    <li><a href="../../index.html#home">Home</a></li>
+    <li><a href="../../index.html#about">About</a></li>
+    <li><a class="on" href="../../index.html#portfolio">Portfolio</a></li>
+    <li><a href="../../index.html#contact">Contact</a></li>
+    <li><a href="../../blog.html">Blog</a></li>
+   </ul>
+  </nav>
+ </div>
+</header>
+
+<section id="top" class="band dark">
+ <div class="wrap">
+  <p class="crumb"><a href="../../index.html#portfolio">← Portfolio</a> · Personal project</p>
+  <div class="top">
+   <div>
+    <h1>Spanish learning analytics: from xAPI to a live dashboard</h1>
+    <ul class="meta">
+     <li><b>Type</b>Personal project</li>
+     <li><b>Year</b>2026</li>
+     <li><b>Stack</b>xAPI · Veracity LRS · Android</li>
+     <li><b>Scale</b>4 learning sources · 2 capture tools · own xAPI extensions</li>
+    </ul>
+    <div class="badges">
+     <span class="me">Learning analytics design</span><span class="me">xAPI data model</span><span class="me">Built with AI</span>
+    </div>
+    <a class="btn solid" href="https://shaabanahmed.com/spanish-learning-analytics/" target="_blank" rel="noopener">See the live dashboard →</a>
+   </div>
+   <img class="pic" src="img/hdr.png" alt="Spanish learning dashboard: totals for study time, active days and sessions, effort by learning format, and effort by month" width="1880" height="1144">
+  </div>
+ </div>
+</section>
+
+<section class="band">
+ <div class="wrap two">
+  <h2>The question</h2>
+  <div>
+   <p class="big">Apps told me my streak and my minutes. They couldn't tell me whether my Spanish was improving.</p>
+   <p>I was learning with several tools at once: Language Transfer, SpanishDict, Anki and AI practice. Each kept its own data, and none of it answered the questions that mattered: what I studied, how I studied, how much time I really invested, and how my ability was developing.</p>
+   <p>So I treated my own learning as a learning technology project, and built one place where all of it is recorded in the same open standard.</p>
+   <p>It's the same problem organisations face with many learning platforms: owning the data across all of them, instead of relying on each platform's own reports.</p>
+  </div>
+ </div>
+</section>
+
+<section class="band alt">
+ <div class="wrap two">
+  <h2>My role</h2>
+  <div class="roles">
+   <div class="rc mine">
+    <h3>What I designed and built</h3>
+    <ul>
+     <li>The whole system and its xAPI data model, including my own extensions</li>
+     <li>The Learning Logger, then an Android app that automated logging for Language Transfer lessons</li>
+     <li>The pipeline from the LRS to the dashboard</li>
+     <li>The dashboard, tested and shipped release by release</li>
+    </ul>
+   </div>
+   <div class="rc">
+    <h3>How I built it</h3>
+    <ul>
+     <li>AI-assisted development: I directed the build and tested every release; AI wrote the code</li>
+     <li>Started with manual logging, then automated it where it mattered most: Language Transfer lessons</li>
+    </ul>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band">
+ <div class="wrap">
+  <h2>How it works</h2>
+  <p class="lede">Every learning session, from any tool, ends up as an xAPI statement in one LRS, and on one dashboard.</p>
+  <ol class="flow" id="flow"></ol>
+  <div class="gal" id="gal"></div>
+ </div>
+</section>
+
+<section class="band alt">
+ <div class="wrap">
+  <h2>What the data separates</h2>
+  <p class="lede">The data model records three things separately: what I did, how I studied, and where my Spanish is. Keeping them apart lets me ask which methods actually lead to progress.</p>
+  <div class="anat">
+   <div class="mgrid" id="mgrid" style="grid-template-columns:minmax(0,1fr);margin-top:0"></div>
+<pre class="code" aria-label="A real xAPI statement sent by the Android app, trimmed">{
+  <span class="k">"actor"</span>: { "name": "Shaaban" },
+  <span class="k">"verb"</span>: {
+    "id": ".../verbs/studied",
+    "display": { "en-US": "studied" }
+  },
+  <span class="k">"object"</span>: {
+    "id": ".../activities/language-transfer/lesson-46",
+    "definition": {
+      "name": { "en-US": "Language Transfer — Lesson 46" },
+      "type": ".../activity-types/learning-session"
+    }
+  },
+  <span class="k">"result"</span>: {
+    "duration": "PT707S",
+    "extensions": {
+      ".../extensions/primary-format": "Guided Instruction",
+      ".../extensions/resource": "Language Transfer"
+    }
+  },
+  <span class="k">"timestamp"</span>: "2026-12-11T15:37:00Z"
+}</pre>
+  </div>
+  <p class="ex">A real statement sent by the Android app, trimmed. The verb, activity type and extensions are my own.</p>
+ </div>
+</section>
+
+<section class="band">
+ <div class="wrap">
+  <h2>Design decisions</h2>
+  <p class="lede">The same questions I deal with in client xAPI work, answered for one learner: what counts as a statement, when it is sent, and what stays private.</p>
+  <div class="issues" id="issues"></div>
+ </div>
+</section>
+
+<section class="band alt">
+ <div class="wrap two">
+  <h2>Why capability is measured separately</h2>
+  <div class="limit">
+   <p class="big">Time studied shows engagement, not ability.</p>
+   <p>So the system records CEFR assessments as their own measure, and tracks them against my target level over time.</p>
+   <p>Over time, this shows whether my Spanish is improving, and whether the resources I use lead to that improvement.</p>
+  </div>
+ </div>
+</section>
+
+<section id="next" class="band dark">
+ <div class="wrap next">
+  <div class="cards">
+   <a class="nc" href="../xapi-at-scale/index.html">
+    <img class="thumb" src="img/thumb_card_xapi_480.png" srcset="img/thumb_card_xapi_240.png 240w, img/thumb_card_xapi_480.png 480w, img/thumb_card_xapi_720.png 720w" sizes="(max-width: 560px) calc(100vw - 80px), 220px" alt="xAPI Statement Generator form with dummy values" width="480" height="300" loading="lazy">
+    <div><small>Case study 2 · Financial-sector training academy</small><h3>xAPI at scale: 200+ custom statements mapped to a competency framework</h3><p>The same standard, in client work: a statement generator, validators and end-to-end LRS testing.</p></div>
+   </a>
+   <a class="nc" href="../clear-coaching-scenario/index.html">
+    <img class="thumb" src="img/thumb_card_clear_480.png" srcset="img/thumb_card_clear_240.png 240w, img/thumb_card_clear_480.png 480w, img/thumb_card_clear_720.png 720w" sizes="(max-width: 560px) calc(100vw - 80px), 220px" alt="Session Effectiveness result screen: 90% overall, with Path Efficiency, Decision Quality and Duration Efficiency scores" width="480" height="300" loading="lazy">
+    <div><small>Related · Coaching scenario</small><h3>CLEAR: coaching a new team leader, one conversation at a time</h3><p>12 decision points, recovery paths and a session effectiveness report.</p></div>
+   </a>
+  </div>
+  <a class="btn" href="../../index.html#portfolio">← Back to portfolio</a>
+ </div>
+ </section>
+
+<footer>
+ <div class="wrap">
+  <span>© 2027 Shaaban Ahmed</span>
+  <span><a href="../../index.html#portfolio">Portfolio</a><a href="../../index.html#contact">Contact</a><a href="../../blog.html">Blog</a></span>
+ </div>
+</footer>
+
+
+<script>
+{
+const flow=[["Learn","Language Transfer, SpanishDict, Anki and AI practice"],["Capture","Learning Logger and Android app"],["xAPI statement","One shared format, with my own CEFR extensions"],["Veracity LRS","Every statement stored in one place"],["Sync","Statements pulled from the LRS"],["Dashboard","Published on my website"]];
+document.getElementById('flow').innerHTML=flow.map(([b,t])=>`<li><b>${b}</b>${t}</li>`).join('');
+const img='<svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="m3 18 6-5 4 3 3-2 5 4"/></svg>';
+const gal=[["Android app","A Language Transfer player that records each confirmed lesson session automatically, even offline.","android_two","Two Android app screens: the Language Transfer player with Lesson 46 synced, and the Save this practice session? message for Lesson 47"],["Learning Logger","A quick form that logs study sessions from any other tool as xAPI statements.","logger","Full Spanish Learning Logger form, with resource, duration, study date, activity, learning format and the send button"],["Dashboard","Study time, resources, methods and CEFR progress, all in one place, with one question: is my Spanish improving?","dashboard","Dashboard line chart answering Is my Spanish improving?, with accuracy over time for six skills"]];
+document.getElementById('gal').innerHTML=gal.map(([h,c,k,alt])=>`<figure><img class="pic gp" src="img/spanish_${k}_760.png" srcset="img/spanish_${k}_380.png 380w, img/spanish_${k}_760.png 760w, img/spanish_${k}_1140.png 1140w" sizes="(max-width: 860px) 90vw, (max-width: 1310px) calc((90vw - 40px) / 3), 380px" alt="${alt}" width="760" height="1053" loading="lazy"><figcaption><b>${h}.</b> ${c}</figcaption></figure>`).join('');
+const m=[
+ {lv:"Activity",t:"What and how long",li:["Which tool and which lesson or deck","Time spent in each session"]},
+ {lv:"Method",t:"How I studied",li:["Learning format, such as guided instruction","Resource used, such as Language Transfer"]},
+ {lv:"Capability",t:"Where my Spanish is",li:["CEFR level assessed against the target","Source of each assessment recorded","Tracked over time in the dashboard"]}
+];
+document.getElementById('mgrid').innerHTML=m.map(x=>`<div class="mc"><span class="lv">${x.lv}</span><h3>${x.t}</h3><ul>${x.li.map(l=>`<li>${l}</li>`).join('')}</ul></div>`).join('');
+const issues=[
+ ["One statement per real session","Opening a lesson isn't learning","Only a confirmed listening session sends a \"studied\" statement; marking a lesson complete sends nothing by itself"],
+ ["No duplicates","Retries and offline syncs can send the same session twice","Each statement keeps a unique ID, and confirmed statements are never resent or changed"],
+ ["Learning offline","Lessons often happen without a connection","Statements queue on the phone and sync when the connection returns"],
+ ["Privacy by default","A public dashboard shouldn't expose raw records","Credentials stay in secrets, and the sync publishes only the fields the dashboard needs"]
+];
+document.getElementById('issues').innerHTML=issues.map(([t,p,f])=>`<div class="is"><div><b>${t}</b><span>${p}</span></div><div class="fx"><b>What I decided</b><span>${f}</span></div></div>`).join('');
+const nav=document.getElementById('nav'),btn=document.getElementById('menu');
+btn.addEventListener('click',()=>{const o=nav.classList.toggle('open');btn.setAttribute('aria-expanded',o);btn.textContent=o?'✕':'☰'});
+nav.querySelectorAll('ul a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');btn.setAttribute('aria-expanded',false);btn.textContent='☰'}));
+}
+</script>
+<button type="button" id="totop" aria-label="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+<script>(()=>{const b=document.getElementById('totop');const f=()=>b.classList.toggle('show',scrollY>600);addEventListener('scroll',f,{passive:true});f();
+b.addEventListener('click',()=>{const r=matchMedia('(prefers-reduced-motion: reduce)').matches;scrollTo({top:0,behavior:r?'auto':'smooth'});const t=document.querySelector('header a, a, button');if(t)t.focus({preventScroll:true})})})();</script>
+</body>
+</html>

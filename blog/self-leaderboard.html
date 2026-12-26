@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="ar" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Self-Leaderboard</title>
+<meta name="description" content="الـ leaderboard مش لازم تكون بين مجموعة من المتعلمين؛ ممكن تكون بين محاولات المتعلم نفسه.">
+<link rel="canonical" href="https://shaabanahmed.com/blog/self-leaderboard.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Shaaban Ahmed">
+<meta property="og:title" content="Self-Leaderboard">
+<meta property="og:description" content="الـ leaderboard مش لازم تكون بين مجموعة من المتعلمين؛ ممكن تكون بين محاولات المتعلم نفسه.">
+<meta property="og:url" content="https://shaabanahmed.com/blog/self-leaderboard.html">
+<meta property="og:image" content="https://shaabanahmed.com/me_jacket_720.jpg">
+<meta property="og:image:width" content="720">
+<meta property="og:image:height" content="720">
+<meta name="twitter:card" content="summary">
+<link rel="icon" type="image/png" href="../images/Sh-logo-blue.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&family=Inter:wght@400;500;600&family=IBM+Plex+Sans+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--navy:light-dark(#14233c,#0c1628);--navy2:light-dark(#1c3152,#132240);
+--grey:light-dark(#eef1f4,#141b26);--bg:light-dark(#ffffff,#0f141d);
+--ink:light-dark(#18202c,#e6eaf0);--mute:light-dark(#566173,#a3adbc);
+--card:light-dark(#ffffff,#1a2230);--line:light-dark(#d9dee5,#2a3444);
+--acc:#007bff;--acc-ink:light-dark(#0062cc,#6cb4ff);
+--hd:'Oswald','Arial Narrow',sans-serif;--ar:'IBM Plex Sans Arabic',Tahoma,sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:var(--hd);font-weight:600;line-height:1.1;margin:0 0 .5em;letter-spacing:.01em}
+h2{font-size:clamp(30px,4vw,42px)}
+h3{font-size:22px;font-weight:500}
+p{margin:0 0 1em}
+a{color:var(--acc-ink)}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.band{padding-block:clamp(48px,7vw,96px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+.dark{background:var(--navy);color:#eef2f7}
+.dark a{color:#8cc4ff}
+.alt{background:var(--grey)}
+.lede{color:var(--mute);max-width:60ch;font-size:17px}
+.dark .lede{color:#b9c4d4}
+
+/* nav */
+header{position:sticky;top:0;z-index:10;background:var(--navy);color:#fff;padding-inline:max(5vw,16px);border-bottom:1px solid #ffffff14}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font-family:var(--hd);font-size:22px;color:#fff;text-decoration:none;letter-spacing:.02em}
+.logo b{color:var(--acc);font-weight:600}
+nav ul{display:flex;gap:28px;list-style:none;margin:0;padding:0}
+nav a{color:#dfe6ef;text-decoration:none;font-weight:500;font-size:15px;padding:10px 0}
+nav a:hover{color:#fff;box-shadow:inset 0 -2px var(--acc)}
+#menu{display:none;background:none;border:1px solid #ffffff40;color:#fff;border-radius:8px;width:44px;height:44px;font-size:20px;cursor:pointer}
+@media(max-width:760px){
+ #menu{display:block}
+ nav ul{display:none;position:absolute;left:0;right:0;top:64px;flex-direction:column;gap:0;background:var(--navy);padding:8px max(5vw,16px) 16px;border-bottom:3px solid var(--acc)}
+ nav.open ul{display:flex}
+ nav a{display:block;padding:14px 0;font-size:17px;border-bottom:1px solid #ffffff14}
+}
+
+
+/* blog */
+nav a[aria-current]{color:#fff;box-shadow:inset 0 -2px var(--acc)}
+@media(max-width:760px){nav a[aria-current]{box-shadow:none;color:#8cc4ff}}
+body{min-height:100vh;display:flex;flex-direction:column}
+main{flex:1}
+/* post */
+.col{max-width:720px;margin:0 auto}
+.back{display:inline-block;padding:8px 0;font-weight:500;text-decoration:none}
+.back:hover{text-decoration:underline}
+.top{padding-block:clamp(24px,3.5vw,44px)}
+.ar{font-family:var(--ar);direction:rtl;text-align:right}
+.top h1{font-family:var(--ar);font-weight:600;letter-spacing:0;line-height:1.45;font-size:clamp(28px,4vw,40px);margin:12px 0 8px}
+.by{color:#b9c4d4;margin:0;font-size:16px}
+.read{padding-block:clamp(24px,4vw,48px) clamp(40px,5vw,64px)}
+.fig{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--line);background:#fff;margin:0 0 1.6em}
+article{font-size:18px;line-height:1.95}
+article p{margin:0 0 1.1em}
+article h2{font-family:var(--ar);font-weight:600;letter-spacing:0;line-height:1.5;font-size:clamp(23px,3vw,27px);margin:1.4em 0 .7em}
+article ol{margin:0 0 1.6em;padding:0;padding-inline-start:1.9em}
+article li{margin-bottom:1.1em;padding-inline-start:.35em}
+article li::marker{color:var(--acc-ink);font-weight:600}
+article a{text-underline-offset:4px}
+article ul{margin:0 0 1.6em;padding:0;padding-inline-start:1.4em}
+article ul li::marker{color:var(--acc-ink)}
+article h3{font-family:var(--ar);font-weight:600;letter-spacing:0;line-height:1.5;font-size:21px;margin:1.4em 0 .3em}
+article h3 span{color:var(--acc-ink)}
+article blockquote{margin:0 0 1.4em;padding:14px 20px;background:var(--grey);border-radius:12px;font:500 17px/1.6 'IBM Plex Sans Arabic',Tahoma,sans-serif;text-align:left}
+.en{font-family:var(--ar);line-height:1.75}
+.top .en h1{line-height:1.3}
+.en h2,.en h3{line-height:1.4}
+.end{background:var(--grey);border-radius:12px;padding:18px 22px}
+@media(max-width:600px){article{font-size:17px}}
+
+/* related posts */
+.rel{margin:2.2em 0 1em;padding-top:1.2em;border-top:1px solid var(--line)}
+.rel>h2{font-family:var(--ar);font-size:18px;font-weight:600;line-height:1.5;letter-spacing:0;margin:0 0 10px}
+.rel ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+@media(max-width:620px){.rel ul{grid-template-columns:minmax(0,1fr);gap:12px}}
+.mini{position:relative;height:100%;min-height:96px;display:flex;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;box-shadow:0 1px 2px #14233c0a,0 6px 18px #14233c12;transition:transform .2s}
+.mini:hover{transform:translateY(-2px)}
+.mini .cover{position:absolute;inset-inline-start:0;top:0;width:156px;height:100%;border:0;object-fit:cover}
+.mini .txt{flex:1;margin-inline-start:156px;padding:8px 12px 9px}
+.mini time{display:block;font:12.5px/1.5 Inter,system-ui,sans-serif;color:var(--mute)}
+.rel[dir=rtl] .mini time,.rel[dir=rtl] .mini h3{text-align:right}
+.mini h3{font-family:var(--ar);font-size:14.5px;font-weight:600;line-height:1.5;letter-spacing:0;margin:1px 0 0}
+.mini h3 a{color:var(--ink);text-decoration:none}
+.mini h3 a::after{content:"";position:absolute;inset:0;border-radius:12px}
+.mini h3 a:focus-visible{outline:none}
+.mini h3 a:focus-visible::after{outline:3px solid var(--acc);outline-offset:-3px}
+.mini:hover h3 a{color:var(--acc-ink)}
+@media(max-width:350px){.mini .cover{width:120px}.mini .txt{margin-inline-start:120px}}
+@media(prefers-reduced-motion:reduce){.mini{transition:none}}
+/* end related */
+footer{background:#0a1322;color:#93a1b5;padding:22px max(5vw,16px);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+footer a{color:#c8d1de;text-decoration:none;margin-left:18px}
+footer a:first-child{margin-left:0}
+</style>
+<style id="totop-css">
+#totop{position:fixed;right:20px;bottom:20px;z-index:50;width:44px;height:44px;border-radius:50%;border:0;background:#007bff;color:#fff;display:grid;place-items:center;cursor:pointer;box-shadow:0 6px 18px #0a132259;opacity:0;visibility:hidden;transform:translateY(8px);transition:opacity .2s,transform .2s,visibility .2s}
+#totop.show{opacity:1;visibility:visible;transform:none}
+#totop:hover{background:#0062cc}
+#totop:focus-visible{outline:3px solid #fff;outline-offset:2px;box-shadow:0 0 0 6px #007bff}
+#totop svg{width:20px;height:20px}
+footer{padding-right:calc(max(5vw,16px) + 64px)}
+@media(max-width:600px){footer{padding-bottom:84px}}
+@media(prefers-reduced-motion:reduce){#totop{transition:none}}
+</style>
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-HDLQS746VY"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-HDLQS746VY');
+</script>
+</head>
+<body>
+
+<header lang="en">
+ <div class="wrap">
+  <a class="logo" href="../index.html#home">Shaaban <b>Ahmed</b></a>
+  <nav id="nav" aria-label="Main">
+   <button id="menu" aria-expanded="false" aria-controls="navlist" aria-label="Open menu">☰</button>
+   <ul id="navlist">
+    <li><a href="../index.html#home">Home</a></li>
+    <li><a href="../index.html#about">About</a></li>
+    <li><a href="../index.html#portfolio">Portfolio</a></li>
+    <li><a href="../index.html#contact">Contact</a></li>
+    <li><a href="../blog.html" aria-current="true">Blog</a></li>
+   </ul>
+  </nav>
+ </div>
+</header>
+
+<main>
+<section class="band dark top">
+ <div class="col">
+  <a class="back" lang="en" dir="ltr" href="../blog.html">← Back to blog</a>
+  <div class="ar" dir="rtl">
+   <h1>Self-Leaderboard</h1>
+   <p class="by"><time datetime="2025-02-12">12 فبراير 2025</time> <b>بقلم</b> شعبان أحمد</p>
+  </div>
+ </div>
+</section>
+<section class="band read">
+ <div class="col">
+  <article class="ar" dir="rtl">
+<p>الـ leaderboard مش لازم تكون بين مجموعة من المتعلمين؛ ممكن تكون بين محاولات المتعلم نفسه. وده عن طريق إنك تسجل كل محاولات المتعلم والوقت المستغرق أو الدرجة (أو وحدة القياس اللي هتستخدمها) لكل محاولة وتعرضها كـ leaderboard.</p>
+<h2>مثال عملي:</h2>
+<p>في خدمة العملاء فيه مقياس اسمه Average Handle Time (AHT)، وده الوقت المستغرق في معالجة طلب العميل.</p>
+<p>فلو صممت سيناريو متفرع (Branching Scenario)، تقدر تسجل الوقت المستغرق في كل محاولة، وفي النهاية تعرضهم كـ leaderboard.</p>
+<p>ممكن تطور الفكرة أكتر وبدل سيناريو واحد، يكون عندك 5 سيناريوهات لـ 5 عملاء، وتسجل الوقت اللي استغرقه المتعلم في التعامل مع كل عميل، وتعرض النتائج دي في النهاية.</p>
+<p>الفكرة دي مفيدة جداً إنها بتساعد المتعلم يراقب أداءه ويشوف مدى تقدمه، وكمان مفيدة للتحفيز الذاتي بحيث المتعلم يقارن نفسه بنفسه مش بالآخرين (وده مهم للمتعلمين اللي مش بيفضلوا المنافسة مع الآخرين)</p>
+<p>تقدر كمان تزود عمق التجربة عن طريق إضافة reflection بحيث تطلب من المتعلم يفكر ويحلل ويناقش ايه اللي عمله مختلف في كل محاولة عشان يكون الـ score جيد أو غير جيد.</p>
+<p>مجرد فكرة لكن ممكن تغير كتير من جودة التفاعل لتجربة التعلم!!</p>
+<p>أنا سميت الفكرة دي بالـ self-leaderboard عشان مش عارف تسمية منهجية ليها، لو ليها تسمية منهجية ممكن تشاركها.</p>
+  </article>
+  <section class="rel" lang="ar" dir="rtl">
+  <h2>مقالات ذات صلة</h2>
+  <ul>
+   <li><div class="mini">
+    <img loading="lazy" class="cover" style="object-position:70% 50%" src="../img/blog_motivation.jpg" alt="" width="1200" height="627">
+    <div class="txt">
+     <time lang="en" dir="ltr" datetime="2024-11-23">23 November 2024</time>
+     <h3 dir="rtl"><a href="../blog/%D9%86%D8%B8%D8%B1%D9%8A%D8%A9_%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%8A%D8%A7%D8%AC%D8%A7%D8%AA_%D8%A7%D9%84%D8%AB%D9%84%D8%A7%D8%AB_%D9%81%D9%8A_%D8%A7%D9%84%D8%AA%D8%AD%D9%81%D9%8A%D8%B2.html">التحفيز: نظرية الاحتياجات الثلاث</a></h3>
+    </div>
+   </div></li>
+   <li><div class="mini">
+    <svg class="cover" preserveAspectRatio="xMidYMid slice" viewBox="0 33 640 334" aria-hidden="true"><rect width="640" height="400" fill="#14233c"/><circle cx="320" cy="200" r="150" fill="#1c3152"/><rect x="170" y="84" width="220" height="62" rx="12" fill="#fff"/><rect x="188" y="102" width="26" height="26" rx="7" fill="#007bff"/><rect x="230" y="102" width="130" height="9" rx="4.5" fill="#c3d0e2"/><rect x="230" y="119" width="84.5" height="9" rx="4.5" fill="#c3d0e2"/><rect x="170" y="162" width="220" height="62" rx="12" fill="#fff"/><rect x="188" y="180" width="26" height="26" rx="7" fill="#007bff"/><rect x="230" y="180" width="110" height="9" rx="4.5" fill="#c3d0e2"/><rect x="230" y="197" width="71.5" height="9" rx="4.5" fill="#c3d0e2"/><rect x="172" y="242" width="216" height="58" rx="12" fill="none" stroke="#7fbdff" stroke-width="4" stroke-dasharray="11 9"/><g transform="rotate(-7 400 262)"><rect x="300" y="226" width="200" height="62" rx="12" fill="#007bff"/><rect x="318" y="244" width="26" height="26" rx="7" fill="#fff"/><rect x="360" y="244" width="110" height="9" rx="4.5" fill="#fff"/><rect x="360" y="261" width="72" height="9" rx="4.5" fill="#7fbdff"/></g><path d="M462 268v58l14-13 11 23 13-6-11-23h20z" fill="#fff" stroke="#14233c" stroke-width="6" stroke-linejoin="round"/></svg>
+    <div class="txt">
+     <time lang="en" dir="ltr" datetime="2025-07-15">15 July 2025</time>
+     <h3 lang="en" dir="ltr"><a href="../blog/sbi-feedback-builder.html">SBI Feedback Builder Tool</a></h3>
+    </div>
+   </div></li>
+  </ul>
+  </section>
+  <a class="back" lang="en" dir="ltr" href="../blog.html">← Back to blog</a>
+ </div>
+</section>
+</main>
+
+<footer lang="en">
+ <div class="wrap">
+  <span>© 2027 Shaaban Ahmed</span>
+  <span><a href="../index.html#portfolio">Portfolio</a><a href="../index.html#contact">Contact</a><a href="../blog.html">Blog</a></span>
+ </div>
+</footer>
+
+<script>
+{
+const nav=document.getElementById('nav'),btn=document.getElementById('menu');
+btn.addEventListener('click',()=>{const o=nav.classList.toggle('open');btn.setAttribute('aria-expanded',o);btn.textContent=o?'✕':'☰'});
+}
+</script>
+<button type="button" id="totop" aria-label="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+<script>(()=>{const b=document.getElementById('totop');const f=()=>b.classList.toggle('show',scrollY>600);addEventListener('scroll',f,{passive:true});f();
+b.addEventListener('click',()=>{const r=matchMedia('(prefers-reduced-motion: reduce)').matches;scrollTo({top:0,behavior:r?'auto':'smooth'});const t=document.querySelector('header a, a, button');if(t)t.focus({preventScroll:true})})})();</script>
+</body>
+</html>

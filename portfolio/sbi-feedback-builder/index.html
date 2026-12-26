@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SBI Feedback Builder · Shaaban Ahmed</title>
+<link rel="icon" type="image/png" href="../../images/Sh-logo-blue.png">
+<meta name="description" content="SBI Feedback Builder: a Storyline activity where managers practise giving feedback that is specific, not vague.">
+<link rel="canonical" href="https://shaabanahmed.com/portfolio/sbi-feedback-builder/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Shaaban Ahmed">
+<meta property="og:title" content="SBI Feedback Builder · Shaaban Ahmed">
+<meta property="og:description" content="SBI Feedback Builder: a Storyline activity where managers practise giving feedback that is specific, not vague.">
+<meta property="og:url" content="https://shaabanahmed.com/portfolio/sbi-feedback-builder/">
+<meta property="og:image" content="https://shaabanahmed.com/img/sbi_builder_1360.png">
+<meta property="og:image:width" content="1360">
+<meta property="og:image:height" content="762">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--navy:light-dark(#14233c,#0c1628);--navy2:light-dark(#1c3152,#132240);
+--grey:light-dark(#eef1f4,#141b26);--bg:light-dark(#ffffff,#0f141d);
+--ink:light-dark(#18202c,#e6eaf0);--mute:light-dark(#566173,#a3adbc);
+--card:light-dark(#ffffff,#1a2230);--line:light-dark(#d9dee5,#2a3444);
+--acc:#007bff;--acc-ink:light-dark(#0062cc,#6cb4ff);--pale:light-dark(#e8f1fd,#1d2a3d);
+--hd:'Oswald','Arial Narrow',sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:var(--hd);font-weight:600;line-height:1.1;margin:0 0 .5em;letter-spacing:.01em}
+h2{font-size:clamp(28px,3.6vw,38px)}
+h3{font-size:21px;font-weight:500}
+p{margin:0 0 1em}
+a{color:var(--acc-ink)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.band{padding-block:clamp(44px,6vw,84px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+.dark{background:var(--navy);color:#eef2f7}
+.dark a{color:#8cc4ff}
+.alt{background:var(--grey)}
+.lede{color:var(--mute);max-width:64ch;font-size:17.5px}
+.dark .lede{color:#b9c4d4}
+.two{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:clamp(20px,5vw,64px)}
+@media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}}
+.two p{max-width:66ch}
+
+/* nav */
+header{position:sticky;top:0;z-index:10;background:var(--navy);color:#fff;padding-inline:max(5vw,16px);border-bottom:1px solid #ffffff14}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font-family:var(--hd);font-size:22px;color:#fff;text-decoration:none;letter-spacing:.02em}
+.logo b{color:var(--acc);font-weight:600}
+nav ul{display:flex;gap:28px;list-style:none;margin:0;padding:0}
+nav a{color:#dfe6ef;text-decoration:none;font-weight:500;font-size:15px;padding:10px 0}
+nav a:hover,nav a.on{color:#fff;box-shadow:inset 0 -2px var(--acc)}
+#menu{display:none;background:none;border:1px solid #ffffff40;color:#fff;border-radius:8px;width:44px;height:44px;font-size:20px;cursor:pointer}
+@media(max-width:760px){
+ #menu{display:block}
+ nav ul{display:none;position:absolute;left:0;right:0;top:64px;flex-direction:column;gap:0;background:var(--navy);padding:8px max(5vw,16px) 16px;border-bottom:3px solid var(--acc)}
+ nav.open ul{display:flex}
+ nav a{display:block;padding:14px 0;font-size:17px;border-bottom:1px solid #ffffff14}
+}
+
+/* header band */
+.crumb{font-size:14.5px;margin:0 0 18px;color:#b9c4d4}
+.crumb a{text-decoration:none;font-weight:500}
+.top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,60px);align-items:center}
+@media(max-width:860px){.top{grid-template-columns:minmax(0,1fr)}}
+.top h1{font-size:clamp(34px,4.6vw,52px);line-height:1.05;margin-bottom:.45em}
+.meta{display:flex;flex-wrap:wrap;gap:10px 28px;margin:0 0 22px;padding:0;list-style:none}
+.meta li{font-size:15px;color:#b9c4d4}
+.meta b{display:block;color:#fff;font-weight:600;font-size:15.5px}
+.badges{display:flex;flex-wrap:wrap;gap:8px}
+.badges span{font-size:14px;font-weight:500;padding:5px 12px;border-radius:20px}
+.me{background:#1d3a61;color:#a9d1ff}
+.tm{border:1px solid #ffffff40;color:#d4dce8}
+
+/* screenshots */
+.shot{position:relative;min-height:220px;border-radius:12px;background:repeating-linear-gradient(135deg,var(--grey) 0 14px,light-dark(#e3e7ec,#18202c) 14px 28px);display:grid;place-items:center;padding:20px;text-align:center;color:var(--mute);font-size:14px;border:1px solid var(--line)}
+.dark .shot{background:repeating-linear-gradient(135deg,var(--navy2) 0 14px,#ffffff0a 14px 28px);border-color:#ffffff22;color:#b9c4d4;min-height:300px}
+.shot b{display:block;font-weight:600;color:var(--ink);margin-bottom:2px}
+.dark .shot b{color:#fff}
+.shot svg{width:34px;height:34px;stroke:currentColor;fill:none;stroke-width:1.6;margin:0 auto 8px;display:block}
+
+[hidden]{display:none !important}
+.shotimg{width:100%;height:auto;display:block;border-radius:12px;border:1px solid var(--line);background:#fff}
+.thumb{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:left top;border-radius:12px;border:1px solid #ffffff22;background:#f3f5f8}
+/* problem */
+.big{font-family:var(--hd);font-weight:500;font-size:clamp(22px,2.6vw,28px);line-height:1.25;max-width:34ch;margin:0 0 .8em}
+
+/* role */
+.roles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+@media(max-width:620px){.roles{grid-template-columns:minmax(0,1fr)}}
+.rc{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:24px}
+.rc h3{margin-bottom:12px}
+.rc ul{margin:0;padding-left:1.1em;color:var(--mute)}
+.rc li{margin-bottom:6px}
+.rc.mine{border-top:3px solid var(--acc)}
+
+/* method */
+.flow{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;margin:30px 0 40px;padding:0;list-style:none;counter-reset:s}
+@media(max-width:900px){.flow{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:520px){.flow{grid-template-columns:minmax(0,1fr)}}
+.flow li{background:var(--pale);border:1px solid light-dark(#cfe0f7,#2a3a52);border-radius:10px;padding:14px 14px 16px;font-size:14.5px;color:var(--mute)}
+.flow b{display:block;color:var(--ink);font-weight:600;font-size:15.5px;margin-bottom:4px}
+.flow li::before{counter-increment:s;content:"Step " counter(s);display:block;font-size:13px;font-weight:600;color:var(--acc-ink);margin-bottom:4px}
+.gal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 20px}
+@media(max-width:860px){.gal{grid-template-columns:minmax(0,1fr)}}
+.gal figure{margin:0}
+.gal figcaption{font-size:14.5px;color:var(--mute);margin-top:10px}
+.gal figcaption b{color:var(--ink);font-weight:600}
+
+/* measured */
+.mgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:30px}
+@media(max-width:860px){.mgrid{grid-template-columns:minmax(0,1fr)}}
+.mc{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:24px}
+.mc .lv{font-size:13.5px;font-weight:600;color:var(--acc-ink);margin-bottom:6px;display:block}
+.mc ul{margin:0;padding-left:1.1em;color:var(--mute);font-size:15.5px}
+.mc li{margin-bottom:6px}
+.bars{display:grid;gap:8px;margin:4px 0 16px}
+.bar{display:grid;grid-template-columns:96px minmax(0,1fr);gap:10px;align-items:center;font-size:13.5px;color:var(--mute)}
+.bar i{display:block;height:8px;border-radius:4px;background:var(--grey);overflow:hidden}
+.bar i::after{content:"";display:block;height:100%;width:var(--w);background:var(--acc)}
+.qa{margin-top:20px;padding:16px 20px;border-radius:12px;background:var(--pale);font-size:15.5px}
+.qa b{font-weight:600}
+.ex{font-size:13.5px;color:var(--mute);margin-top:8px}
+
+/* limit */
+.limit{border-left:4px solid var(--acc);padding:4px 0 4px 22px;max-width:70ch}
+.limit p:not(.big){color:var(--mute)}.limit p:last-child{margin:0}
+
+/* next */
+.next{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:center}
+@media(max-width:760px){.next{grid-template-columns:minmax(0,1fr)}}
+.nc{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:22px;align-items:center;background:var(--navy2);border:1px solid #ffffff1f;border-radius:14px;padding:18px;text-decoration:none;color:#eef2f7 !important}
+.nc:hover{border-color:var(--acc)}
+.cards{display:grid;gap:16px}
+.nc .shot{min-height:130px}
+.nc small{display:block;color:#8cc4ff;font-size:13.5px;font-weight:600;margin-bottom:4px}
+.nc h3{margin:0 0 6px;font-size:23px}
+.nc p{margin:0;color:#b9c4d4;font-size:15px}
+@media(max-width:560px){.nc{grid-template-columns:minmax(0,1fr)}}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:8px;font-weight:600;text-decoration:none;font-size:16px;border:2px solid #ffffff55;color:#fff !important}
+.btn:hover{border-color:#fff}
+.note{font-size:13.5px;color:var(--mute);margin-top:18px}
+
+
+.btn.solid{background:var(--acc);border-color:var(--acc);margin-top:20px}
+.btn.solid:hover{border-color:#fff}
+.stages{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-top:28px}
+@media(max-width:900px){.stages{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+@media(max-width:520px){.stages{grid-template-columns:minmax(0,1fr)}}
+.st{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px}
+.st .L{font-family:var(--hd);font-size:34px;color:var(--acc-ink);line-height:1}
+.st h3{margin:6px 0 4px;font-size:19px}
+.st .n{font-size:13.5px;font-weight:600;color:var(--mute);margin-bottom:8px;display:block}
+.st ul{margin:0;padding-left:1.1em;color:var(--mute);font-size:14.5px}
+.dlg{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px 24px}
+.dlg .who{font-weight:600}
+.opt{margin:10px 0 0;padding:12px 14px;border-radius:10px;background:var(--grey);font-size:15.5px}
+.opt small{display:block;font-weight:600;margin-bottom:2px}
+.opt.good small{color:#1f8a4c}.opt.bad small{color:#c0392b}.opt.mid small{color:#b7791f}
+.ends{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.ends span{font-size:14px;padding:6px 12px;border-radius:20px;border:1px solid var(--line);background:var(--card);color:var(--mute)}
+.bar{grid-template-columns:140px minmax(0,1fr)}
+.formula{font-family:var(--hd);font-size:clamp(20px,2.4vw,26px);margin:6px 0 18px}
+/* statement anatomy */
+pre.code{background:var(--navy);color:#dfe8f3;border-radius:12px;padding:20px 22px;font:13.5px/1.55 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;overflow-x:auto;margin:0}
+pre.code .k{color:#8cc4ff}pre.code .c{color:#7f8da3}
+.anat{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:start;margin-top:28px}
+@media(max-width:860px){.anat{grid-template-columns:minmax(0,1fr)}}
+.issues{display:grid;gap:14px;margin-top:26px}
+.is{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 22px}
+@media(max-width:700px){.is{grid-template-columns:minmax(0,1fr)}}
+.is b{display:block;font-weight:600;margin-bottom:2px}
+.is span{color:var(--mute);font-size:15.5px}
+.is .fx b{color:var(--acc-ink)}
+footer{background:#0a1322;color:#93a1b5;padding:22px max(5vw,16px);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+footer a{color:#c8d1de;text-decoration:none;margin-left:18px}
+footer a:first-child{margin-left:0}
+.flow.four{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media(max-width:900px){.flow.four{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.flow.four{grid-template-columns:minmax(0,1fr)}}
+</style>
+<style id="totop-css">
+#totop{position:fixed;right:20px;bottom:20px;z-index:50;width:44px;height:44px;border-radius:50%;border:0;background:#007bff;color:#fff;display:grid;place-items:center;cursor:pointer;box-shadow:0 6px 18px #0a132259;opacity:0;visibility:hidden;transform:translateY(8px);transition:opacity .2s,transform .2s,visibility .2s}
+#totop.show{opacity:1;visibility:visible;transform:none}
+#totop:hover{background:#0062cc}
+#totop:focus-visible{outline:3px solid #fff;outline-offset:2px;box-shadow:0 0 0 6px #007bff}
+#totop svg{width:20px;height:20px}
+footer{padding-right:calc(max(5vw,16px) + 64px)}
+@media(max-width:600px){footer{padding-bottom:84px}}
+@media(prefers-reduced-motion:reduce){#totop{transition:none}}
+</style>
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-HDLQS746VY"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-HDLQS746VY');
+</script>
+</head>
+<body><header>
+ <div class="wrap">
+  <a class="logo" href="../../index.html#home">Shaaban <b>Ahmed</b></a>
+  <nav id="nav" aria-label="Main">
+   <button id="menu" aria-expanded="false" aria-controls="navlist" aria-label="Open menu">☰</button>
+   <ul id="navlist">
+    <li><a href="../../index.html#home">Home</a></li>
+    <li><a href="../../index.html#about">About</a></li>
+    <li><a class="on" href="../../index.html#portfolio">Portfolio</a></li>
+    <li><a href="../../index.html#contact">Contact</a></li>
+    <li><a href="../../blog.html">Blog</a></li>
+   </ul>
+  </nav>
+ </div>
+</header>
+
+<section id="top" class="band dark">
+ <div class="wrap">
+  <p class="crumb"><a href="../../index.html#portfolio">← Portfolio</a> · Supporting sample</p>
+  <div class="top">
+   <div>
+    <h1>SBI Feedback Builder: practising feedback that's specific, not vague</h1>
+    <ul class="meta">
+     <li><b>Context</b>Leadership program, automotive manufacturer</li>
+     <li><b>Year</b>2025</li>
+     <li><b>Format</b>Interactive eLearning, Articulate Storyline</li>
+    </ul>
+    <div class="badges">
+     <span class="me">Instructional design</span><span class="me">Visual design</span><span class="me">Storyline development</span>
+    </div>
+    <a class="btn solid" href="#top" hidden><!-- add demo link to href and remove hidden --><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" style="width:18px;height:18px;margin-right:9px;flex:none"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12-7.5a1 1 0 0 0 0-1.72l-12-7.5A1 1 0 0 0 7 4.5z"/></svg>Try the demo</a>
+   </div>
+   <img class="shotimg" src="img/sbi_builder_680.png?v=5" srcset="img/sbi_builder_680.png?v=5 680w, img/sbi_builder_1360.png?v=5 1360w" sizes="(max-width: 860px) 90vw, (max-width: 1310px) calc((90vw - 60px) / 2), 560px" alt="SBI Feedback Builder: the scenario about Ahmed, empty Situation, Behaviour and Impact boxes, and a bank of seven statements" width="680" height="381">
+  </div>
+ </div>
+</section>
+
+<section class="band">
+ <div class="wrap two">
+  <h2>What it is</h2>
+  <div>
+   <p class="big">Most feedback fails because it's vague: "you didn't follow through", "it looked unprofessional".</p>
+   <p>Managers practise the SBI model (Situation, Behaviour, Impact) by building feedback from a bank of statements across five realistic workplace situations. Three call for corrective feedback and two for positive feedback, because good feedback isn't only about what went wrong.</p>
+  </div>
+ </div>
+</section>
+
+<section class="band alt">
+ <div class="wrap">
+  <h2>How it works</h2>
+  <ol class="flow four" id="flow"></ol>
+  <div class="gal" id="gal"><figure><img class="shotimg" src="img/sbi_map_680.png?v=5" srcset="img/sbi_map_680.png?v=5 680w, img/sbi_map_1360.png?v=5 1360w" sizes="(max-width: 860px) 90vw, (max-width: 1310px) calc((90vw - 20px) / 2), 580px" alt="Office floor plan with an open workspace, three conference rooms and your office, a mission card at the top, a Status button, and a pop-up explaining that Ahmed interrupted two presenters" width="680" height="381" loading="lazy"><figcaption><b>Situations that need you.</b> Someone on the floor needs feedback, and you decide what to say.</figcaption></figure><figure><img class="shotimg" src="img/sbi_builder_680.png?v=5" srcset="img/sbi_builder_680.png?v=5 680w, img/sbi_builder_1360.png?v=5 1360w" sizes="(max-width: 860px) 90vw, (max-width: 1310px) calc((90vw - 20px) / 2), 580px" alt="Feedback Builder with the scenario about Ahmed, empty Situation, Behaviour and Impact boxes, seven statements to choose from, and a mastery bar" width="680" height="381" loading="lazy"><figcaption><b>Build the feedback.</b> Choose the best statement for Situation, Behaviour and Impact. Some are vague on purpose.</figcaption></figure><figure><img class="shotimg" src="img/sbi_feedback_680.png?v=5" srcset="img/sbi_feedback_680.png?v=5 680w, img/sbi_feedback_1360.png?v=5 1360w" sizes="(max-width: 860px) 90vw, (max-width: 1310px) calc((90vw - 20px) / 2), 580px" alt="Built feedback with a message explaining which parts were too general, and buttons to try another combination or go to the next situation" width="680" height="381" loading="lazy"><figcaption><b>Feedback on your feedback.</b> See which parts were too general, then try another combination.</figcaption></figure><figure><img class="shotimg" src="img/sbi_report_680.png?v=5" srcset="img/sbi_report_680.png?v=5 680w, img/sbi_report_1360.png?v=5 1360w" sizes="(max-width: 860px) 90vw, (max-width: 1310px) calc((90vw - 20px) / 2), 580px" alt="Feedback report listing Ahmed with a score of 5, Partially Effective impact and May Repeat likelihood, and four situations not started yet" width="680" height="381" loading="lazy"><figcaption><b>Track your progress.</b> Open the report anytime to see each person&rsquo;s status and how likely the behaviour is to happen again.</figcaption></figure></div>
+ </div>
+</section>
+
+<section class="band">
+ <div class="wrap">
+  <h2>Design details</h2>
+  <p class="lede">A simple drag-and-drop on the surface, with grading and feedback logic underneath.</p>
+  <div class="mgrid" id="mgrid"></div>
+  <a class="btn solid" href="#top" hidden><!-- add demo link to href and remove hidden --><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" style="width:18px;height:18px;margin-right:9px;flex:none"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12-7.5a1 1 0 0 0 0-1.72l-12-7.5A1 1 0 0 0 7 4.5z"/></svg>Try the demo</a>
+ </div>
+</section>
+
+<section id="next" class="band dark">
+ <div class="wrap next">
+  <div class="cards">
+   <a class="nc" href="../grow-model/index.html">
+    <img class="thumb" style="aspect-ratio:680/382" src="img/grow_header_680.png" srcset="img/grow_header_680.png 680w, img/grow_header_1360.png 1360w" sizes="(max-width: 560px) calc(100vw - 80px), 220px" alt="Course cover: The GROW Model of Coaching, with a team working around a laptop" width="680" height="382" loading="lazy">
+    <div><small>Next sample · Coaching scenario</small><h3>GROW: a coaching conversation, step by step</h3><p>Scenario-based practice of the GROW coaching model.</p></div>
+   </a>
+  </div>
+  <a class="btn" href="../../index.html#portfolio">← Back to portfolio</a>
+ </div>
+ <div class="wrap"><p class="note" style="color:#93a1b5">Screens redesigned for this portfolio.</p></div>
+</section>
+
+<footer>
+ <div class="wrap">
+  <span>© 2027 Shaaban Ahmed</span>
+  <span><a href="../../index.html#portfolio">Portfolio</a><a href="../../index.html#contact">Contact</a><a href="../../blog.html">Blog</a></span>
+ </div>
+</footer>
+
+
+<script>
+{
+const flow=[["Notice","Hover over a person on the office map to learn what happened."],["Invite","Drag them into your office to give feedback."],["Build","Choose the best statement for Situation, Behaviour and Impact."],["Improve","Read your feedback, then try another combination or move on."]];
+document.getElementById('flow').innerHTML=flow.map(([b,t])=>`<li><b>${b}</b>${t}</li>`).join('');
+const img='<svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="m3 18 6-5 4 3 3-2 5 4"/></svg>';
+const m=[
+ {lv:"Grading",t:"Every statement has a quality",li:["Seven statements per situation","Vague or judgmental wording scores lower"]},
+ {lv:"Feedback",t:"Built from your own choices",li:["Each statement carries its own message","They combine into one personal message","A statement in the wrong box gets a reminder of the model"]},
+ {lv:"Practice",t:"Practice, not a test",li:["Repeat any situation as often as you like","Open the report anytime to see scores and how likely the behaviour is to happen again"]}
+];
+document.getElementById('mgrid').innerHTML=m.map(x=>`<div class="mc"><span class="lv">${x.lv}</span><h3>${x.t}</h3><ul>${x.li.map(l=>`<li>${l}</li>`).join('')}</ul></div>`).join('');
+const nav=document.getElementById('nav'),btn=document.getElementById('menu');
+btn.addEventListener('click',()=>{const o=nav.classList.toggle('open');btn.setAttribute('aria-expanded',o);btn.textContent=o?'✕':'☰'});
+nav.querySelectorAll('ul a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');btn.setAttribute('aria-expanded',false);btn.textContent='☰'}));
+}
+</script>
+<button type="button" id="totop" aria-label="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+<script>(()=>{const b=document.getElementById('totop');const f=()=>b.classList.toggle('show',scrollY>600);addEventListener('scroll',f,{passive:true});f();
+b.addEventListener('click',()=>{const r=matchMedia('(prefers-reduced-motion: reduce)').matches;scrollTo({top:0,behavior:r?'auto':'smooth'});const t=document.querySelector('header a, a, button');if(t)t.focus({preventScroll:true})})})();</script>
+</body>
+</html>
