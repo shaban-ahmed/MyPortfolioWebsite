@@ -1,249 +1,142 @@
 <!DOCTYPE html>
 <html lang="ar" dir="ltr">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>تحديات مقال عناصر تصميم واجهة المستخدم</title>
-<meta name="description" content="تحديات عملية تساعدك تطبق مبادئ تصميم واجهة المستخدم الـ 7.">
-<link rel="canonical" href="https://shaabanahmed.com/blog/%D8%AA%D8%AD%D8%AF%D9%8A%D8%A7%D8%AA_%D9%85%D9%82%D8%A7%D9%84_%D8%B9%D9%86%D8%A7%D8%B5%D8%B1_%D8%AA%D8%B5%D9%85%D9%8A%D9%85_%D9%88%D8%A7%D8%AC%D9%87%D8%A9_%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%AE%D8%AF%D9%85.html">
-<meta property="og:type" content="article">
-<meta property="og:site_name" content="Shaaban Ahmed">
-<meta property="og:title" content="تحديات مقال عناصر تصميم واجهة المستخدم">
-<meta property="og:description" content="تحديات عملية تساعدك تطبق مبادئ تصميم واجهة المستخدم الـ 7.">
-<meta property="og:url" content="https://shaabanahmed.com/blog/%D8%AA%D8%AD%D8%AF%D9%8A%D8%A7%D8%AA_%D9%85%D9%82%D8%A7%D9%84_%D8%B9%D9%86%D8%A7%D8%B5%D8%B1_%D8%AA%D8%B5%D9%85%D9%8A%D9%85_%D9%88%D8%A7%D8%AC%D9%87%D8%A9_%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%AE%D8%AF%D9%85.html">
-<meta property="og:image" content="https://shaabanahmed.com/img/blog_ui_challenges.jpg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="627">
-<meta name="twitter:card" content="summary_large_image">
-<link rel="icon" type="image/png" href="../images/Sh-logo-blue.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&family=Inter:wght@400;500;600&family=IBM+Plex+Sans+Arabic:wght@400;600&display=swap" rel="stylesheet">
-<style>
-:root{color-scheme:light dark;
---navy:light-dark(#14233c,#0c1628);--navy2:light-dark(#1c3152,#132240);
---grey:light-dark(#eef1f4,#141b26);--bg:light-dark(#ffffff,#0f141d);
---ink:light-dark(#18202c,#e6eaf0);--mute:light-dark(#566173,#a3adbc);
---card:light-dark(#ffffff,#1a2230);--line:light-dark(#d9dee5,#2a3444);
---acc:#007bff;--acc-ink:light-dark(#0062cc,#6cb4ff);
---hd:'Oswald','Arial Narrow',sans-serif;--ar:'IBM Plex Sans Arabic',Tahoma,sans-serif}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:72px}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:var(--hd);font-weight:600;line-height:1.1;margin:0 0 .5em;letter-spacing:.01em}
-h2{font-size:clamp(30px,4vw,42px)}
-h3{font-size:22px;font-weight:500}
-p{margin:0 0 1em}
-a{color:var(--acc-ink)}
-a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
-.band{padding-block:clamp(48px,7vw,96px);padding-inline:max(5vw,16px)}
-.wrap{max-width:1180px;margin:0 auto}
-.dark{background:var(--navy);color:#eef2f7}
-.dark a{color:#8cc4ff}
-.alt{background:var(--grey)}
-.lede{color:var(--mute);max-width:60ch;font-size:17px}
-.dark .lede{color:#b9c4d4}
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
 
-/* nav */
-header{position:sticky;top:0;z-index:10;background:var(--navy);color:#fff;padding-inline:max(5vw,16px);border-bottom:1px solid #ffffff14}
-header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
-.logo{font-family:var(--hd);font-size:22px;color:#fff;text-decoration:none;letter-spacing:.02em}
-.logo b{color:var(--acc);font-weight:600}
-nav ul{display:flex;gap:28px;list-style:none;margin:0;padding:0}
-nav a{color:#dfe6ef;text-decoration:none;font-weight:500;font-size:15px;padding:10px 0}
-nav a:hover{color:#fff;box-shadow:inset 0 -2px var(--acc)}
-#menu{display:none;background:none;border:1px solid #ffffff40;color:#fff;border-radius:8px;width:44px;height:44px;font-size:20px;cursor:pointer}
-@media(max-width:760px){
- #menu{display:block}
- nav ul{display:none;position:absolute;left:0;right:0;top:64px;flex-direction:column;gap:0;background:var(--navy);padding:8px max(5vw,16px) 16px;border-bottom:3px solid var(--acc)}
- nav.open ul{display:flex}
- nav a{display:block;padding:14px 0;font-size:17px;border-bottom:1px solid #ffffff14}
-}
+    <title>تحديات مقال عناصر تصميم واجهة المستخدم</title>
+    <meta name="description" content="تحديات عملية تساعدك تطبق مبادئ تصميم واجهة المستخدم الـ 7.">
+    <link rel="canonical" href="https://shaabanahmed.com/blog/%D8%AA%D8%AD%D8%AF%D9%8A%D8%A7%D8%AA_%D9%85%D9%82%D8%A7%D9%84_%D8%B9%D9%86%D8%A7%D8%B5%D8%B1_%D8%AA%D8%B5%D9%85%D9%8A%D9%85_%D9%88%D8%A7%D8%AC%D9%87%D8%A9_%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%AE%D8%AF%D9%85.html">
+    <link rel="icon" type="image/png" href="../assets/img/site-icon.png">
 
+    <!-- The preview shown when the page is shared -->
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Shaaban Ahmed">
+    <meta property="og:title" content="تحديات مقال عناصر تصميم واجهة المستخدم">
+    <meta property="og:description" content="تحديات عملية تساعدك تطبق مبادئ تصميم واجهة المستخدم الـ 7.">
+    <meta property="og:url" content="https://shaabanahmed.com/blog/%D8%AA%D8%AD%D8%AF%D9%8A%D8%A7%D8%AA_%D9%85%D9%82%D8%A7%D9%84_%D8%B9%D9%86%D8%A7%D8%B5%D8%B1_%D8%AA%D8%B5%D9%85%D9%8A%D9%85_%D9%88%D8%A7%D8%AC%D9%87%D8%A9_%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%AE%D8%AF%D9%85.html">
+    <meta property="og:image" content="https://shaabanahmed.com/assets/img/blog/cover-ui-challenges.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="627">
+    <meta name="twitter:card" content="summary_large_image">
 
-/* blog */
-nav a[aria-current]{color:#fff;box-shadow:inset 0 -2px var(--acc)}
-@media(max-width:760px){nav a[aria-current]{box-shadow:none;color:#8cc4ff}}
-body{min-height:100vh;display:flex;flex-direction:column}
-main{flex:1}
-/* post */
-.col{max-width:720px;margin:0 auto}
-.back{display:inline-block;padding:8px 0;font-weight:500;text-decoration:none}
-.back:hover{text-decoration:underline}
-.top{padding-block:clamp(24px,3.5vw,44px)}
-.ar{font-family:var(--ar);direction:rtl;text-align:right}
-.top h1{font-family:var(--ar);font-weight:600;letter-spacing:0;line-height:1.45;font-size:clamp(28px,4vw,40px);margin:12px 0 8px}
-.by{color:#b9c4d4;margin:0;font-size:16px}
-.read{padding-block:clamp(24px,4vw,48px) clamp(40px,5vw,64px)}
-.fig{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--line);background:#fff;margin:0 0 1.6em}
-article{font-size:18px;line-height:1.95}
-article p{margin:0 0 1.1em}
-article h2{font-family:var(--ar);font-weight:600;letter-spacing:0;line-height:1.5;font-size:clamp(23px,3vw,27px);margin:1.4em 0 .7em}
-article ol{margin:0 0 1.6em;padding:0;padding-inline-start:1.9em}
-article li{margin-bottom:1.1em;padding-inline-start:.35em}
-article li::marker{color:var(--acc-ink);font-weight:600}
-article a{text-underline-offset:4px}
-article ul{margin:0 0 1.6em;padding:0;padding-inline-start:1.4em}
-article ul li::marker{color:var(--acc-ink)}
-article h3{font-family:var(--ar);font-weight:600;letter-spacing:0;line-height:1.5;font-size:21px;margin:1.4em 0 .3em}
-article h3 span{color:var(--acc-ink)}
-article blockquote{margin:0 0 1.4em;padding:14px 20px;background:var(--grey);border-radius:12px;font:500 17px/1.6 'IBM Plex Sans Arabic',Tahoma,sans-serif;text-align:left}
-.en{font-family:var(--ar);line-height:1.75}
-.top .en h1{line-height:1.3}
-.en h2,.en h3{line-height:1.4}
-.sm{width:auto;max-width:100%;margin-inline:auto}
-.q{font-family:'Amiri Quran',var(--ar);font-size:1.28em;line-height:2.2}
-.ref{white-space:nowrap}
-article .aq{font:inherit;text-align:start}
-.aq p:last-child{margin:0}
-article table{width:100%;border-collapse:collapse;margin:0 0 1.8em;font-size:16px;line-height:1.8}
-article th,article td{border:1px solid var(--line);padding:12px 14px;text-align:start;vertical-align:top}
-article th{background:var(--grey);font-weight:600}
-article td:first-child{width:30%;font-weight:600}
-article td ul{margin:0;padding-inline-start:1.1em}
-article td li{margin-bottom:.5em}
-@media(max-width:600px){article table{font-size:15px}article th,article td{padding:10px}}
-.end{background:var(--grey);border-radius:12px;padding:18px 22px}
-@media(max-width:600px){article{font-size:17px}}
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&amp;family=Inter:wght@400;500;600&amp;family=IBM+Plex+Sans+Arabic:wght@400;600&amp;display=swap">
 
-/* related posts */
-.rel{margin:2.2em 0 1em;padding-top:1.2em;border-top:1px solid var(--line)}
-.rel>h2{font-family:var(--ar);font-size:18px;font-weight:600;line-height:1.5;letter-spacing:0;margin:0 0 10px}
-.rel ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
-@media(max-width:620px){.rel ul{grid-template-columns:minmax(0,1fr);gap:12px}}
-.mini{position:relative;height:100%;min-height:96px;display:flex;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;box-shadow:0 1px 2px #14233c0a,0 6px 18px #14233c12;transition:transform .2s}
-.mini:hover{transform:translateY(-2px)}
-.mini .cover{position:absolute;inset-inline-start:0;top:0;width:156px;height:100%;border:0;object-fit:cover}
-.mini .txt{flex:1;margin-inline-start:156px;padding:8px 12px 9px}
-.mini time{display:block;font:12.5px/1.5 Inter,system-ui,sans-serif;color:var(--mute)}
-.rel[dir=rtl] .mini time,.rel[dir=rtl] .mini h3{text-align:right}
-.mini h3{font-family:var(--ar);font-size:14.5px;font-weight:600;line-height:1.5;letter-spacing:0;margin:1px 0 0}
-.mini h3 a{color:var(--ink);text-decoration:none}
-.mini h3 a::after{content:"";position:absolute;inset:0;border-radius:12px}
-.mini h3 a:focus-visible{outline:none}
-.mini h3 a:focus-visible::after{outline:3px solid var(--acc);outline-offset:-3px}
-.mini:hover h3 a{color:var(--acc-ink)}
-@media(max-width:350px){.mini .cover{width:120px}.mini .txt{margin-inline-start:120px}}
-@media(prefers-reduced-motion:reduce){.mini{transition:none}}
-/* end related */
-footer{background:#0a1322;color:#93a1b5;padding:22px max(5vw,16px);font-size:14px}
-footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
-footer a{color:#c8d1de;text-decoration:none;margin-left:18px}
-footer a:first-child{margin-left:0}
-</style>
-<style id="totop-css">
-#totop{position:fixed;right:20px;bottom:20px;z-index:50;width:44px;height:44px;border-radius:50%;border:0;background:#007bff;color:#fff;display:grid;place-items:center;cursor:pointer;box-shadow:0 6px 18px #0a132259;opacity:0;visibility:hidden;transform:translateY(8px);transition:opacity .2s,transform .2s,visibility .2s}
-#totop.show{opacity:1;visibility:visible;transform:none}
-#totop:hover{background:#0062cc}
-#totop:focus-visible{outline:3px solid #fff;outline-offset:2px;box-shadow:0 0 0 6px #007bff}
-#totop svg{width:20px;height:20px}
-footer{padding-right:calc(max(5vw,16px) + 64px)}
-@media(max-width:600px){footer{padding-bottom:84px}}
-@media(prefers-reduced-motion:reduce){#totop{transition:none}}
-</style>
-<!-- Global site tag (gtag.js) - Google Analytics -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-HDLQS746VY"></script>
-<script>
-window.dataLayer = window.dataLayer || [];
-function gtag(){dataLayer.push(arguments);}
-gtag('js', new Date());
-gtag('config', 'G-HDLQS746VY');
-</script>
-</head>
-<body>
+    <!-- Styles -->
+    <link rel="stylesheet" href="../assets/css/base.css">
+    <link rel="stylesheet" href="../assets/css/layout.css">
+    <link rel="stylesheet" href="../assets/css/components.css">
+    <link rel="stylesheet" href="../assets/css/blog.css">
 
-<header lang="en">
- <div class="wrap">
-  <a class="logo" href="../index.html#home">Shaaban <b>Ahmed</b></a>
-  <nav id="nav" aria-label="Main">
-   <button id="menu" aria-expanded="false" aria-controls="navlist" aria-label="Open menu">☰</button>
-   <ul id="navlist">
-    <li><a href="../index.html#home">Home</a></li>
-    <li><a href="../index.html#about">About</a></li>
-    <li><a href="../index.html#portfolio">Portfolio</a></li>
-    <li><a href="../index.html#contact">Contact</a></li>
-    <li><a href="../blog.html" aria-current="true">Blog</a></li>
-   </ul>
-  </nav>
- </div>
-</header>
+    <!-- Scripts -->
+    <script src="../assets/js/main.js" defer></script>
 
-<main>
-<section class="band dark top">
- <div class="col">
-  <a class="back" lang="en" dir="ltr" href="../blog.html">← Back to blog</a>
-  <div class="ar" dir="rtl">
-   <h1>تحديات مقال مبادئ تصميم واجهة المستخدم</h1>
-   <p class="by"><time datetime="2022-03-31">31 مارس 2022</time> <b>بقلم</b> شعبان أحمد</p>
-  </div>
- </div>
-</section>
-<section class="band read">
- <div class="col">
-  <article class="ar" dir="rtl">
-<p>دي التحديات الخاصة بمقال "مبادئ تصميم واجهة المستخدم - UI Principles &amp; eLearning". التحديات دي هتساعدك تطبق الـ 7 مبادئ اللي اتكلمت عنهم.</p>
-<p><a href="../blog/ui-design-principles.html">رابط المقال</a></p>
-<h2>ملاحظات مهمة قبل ما تبدأ التطبيق</h2>
-<ol>
-<li>الأفضل انك توقف قراءة وتعمل التحدي وبعدين ترجع تكمل، حابب تعملهم كلهم في الآخر مفيش مشكلة، معندكش وقت حابب تقرأ بس برضه مفيش مشكلة. لكن مهم جداً تطبقهم في تجربة التعلم اللى هتعملها بعد كده</li>
-<li>استخدم أي tool، ممكن Adobe XD أو PowerPoint أو Storyline. استخدم الأداة اللى أنت متمكن منها. الفكرة في تطبيق المبادئ مش استخدام tool معينة</li>
-</ol>
-<h2>التحديات</h2>
-<h3>التحدي الأول</h3>
-<p>باستخدام المبدأين (white space &amp; alignment) حسن شكل التصميم التالي</p>
-<img class="fig" src="../img/ui_challenge_1.jpg" alt="Design to improve in challenge 1" width="1440" height="611" loading="lazy">
-<h3>التحدي الثاني</h3>
-<p>باستخدام المبادئ اللى عرفتها لحد دلوقتي حسن شكل التصميم التالي</p>
-<img class="fig" src="../img/ui_challenge_2.jpg" alt="Design to improve in challenge 2" width="1440" height="611" loading="lazy">
-<h3>التحدي الثالث</h3>
-<p>باستخدام 4 ألوان أو أقل، حسن شكل التصميم التالي. هتلاقي تحت على اليمين اقتراح للألوان اللي ممكن تستخدمها.</p>
-<img class="fig" src="../img/ui_challenge_3.jpg" alt="Design to improve in challenge 3" width="1440" height="1042" loading="lazy">
-<h3>التحدي الرابع</h3>
-<p>باستخدام كل المبادئ اللي اتعلمتها وخصوصاً الـ visual hierarchy حسن شكل التصميم التالي</p>
-<img class="fig" src="../img/ui_challenge_4.jpg" alt="Design to improve in challenge 4" width="1440" height="810" loading="lazy">
-<p><a href="../blog/ui-design-principles.html">رابط المقال</a></p>
-  </article>
-  <section class="rel" lang="ar" dir="rtl">
-  <h2>مقالات ذات صلة</h2>
-  <ul>
-   <li><div class="mini">
-    <img loading="lazy" class="cover" src="../img/blog_ui_principles.jpg" alt="" width="1200" height="627">
-    <div class="txt">
-     <time lang="en" dir="ltr" datetime="2022-04-10">10 April 2022</time>
-     <h3 dir="rtl"><a href="../blog/ui-design-principles.html">أهم مبادئ تصميم واجهة المستخدم، وتطبيقها في الـ eLearning</a></h3>
-    </div>
-   </div></li>
-   <li><div class="mini">
-    <svg class="cover" preserveAspectRatio="xMidYMid slice" viewBox="0 33 640 334" aria-hidden="true"><rect width="640" height="400" fill="#14233c"/><circle cx="320" cy="200" r="150" fill="#1c3152"/><rect x="170" y="268" width="70" height="54" rx="8" fill="#fff"/><rect x="246" y="220" width="70" height="102" rx="8" fill="#c3d0e2"/><rect x="322" y="172" width="70" height="150" rx="8" fill="#7fbdff"/><rect x="398" y="124" width="70" height="198" rx="8" fill="#007bff"/><path d="M432 124V62" stroke="#fff" stroke-width="8" stroke-linecap="round"/><path d="M436 62h50l-13 17 13 17h-50z" fill="#fff"/><circle cx="205" cy="190" r="15" fill="#7fbdff"/><path d="M185 254v-22a20 20 0 0 1 40 0v22z" fill="#7fbdff"/></svg>
-    <div class="txt">
-     <time lang="en" dir="ltr" datetime="2022-02-20">20 February 2022</time>
-     <h3 dir="rtl"><a href="../blog/start-in-id-elearning.html">ازاي تبدأ في ID أو eLearning</a></h3>
-    </div>
-   </div></li>
-  </ul>
-  </section>
-  <a class="back" lang="en" dir="ltr" href="../blog.html">← Back to blog</a>
- </div>
-</section>
-</main>
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-HDLQS746VY"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-HDLQS746VY');
+    </script>
+  </head>
+  <body>
+    <!-- MENU: the same on every page. See README, "Change the menu or footer". -->
+    <header class="site-header" lang="en">
+      <div class="container site-header__inner">
+        <a class="site-logo" href="../index.html#home">Shaaban <b>Ahmed</b></a>
+        <nav class="site-nav" aria-label="Main">
+          <button class="site-nav__button" type="button" aria-expanded="false" aria-controls="menu-list" aria-label="Open menu">☰</button>
+          <ul class="site-nav__list" id="menu-list">
+            <li><a href="../index.html#home">Home</a></li>
+            <li><a href="../index.html#about">About</a></li>
+            <li><a href="../index.html#portfolio">Portfolio</a></li>
+            <li><a href="../index.html#contact">Contact</a></li>
+            <li><a href="../blog.html" aria-current="true">Blog</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <!-- END MENU -->
 
-<footer lang="en">
- <div class="wrap">
-  <span>© 2027 Shaaban Ahmed</span>
-  <span><a href="../index.html#portfolio">Portfolio</a><a href="../index.html#contact">Contact</a><a href="../blog.html">Blog</a></span>
- </div>
-</footer>
+    <main>
+      <section class="section section--dark article-header">
+        <div class="container container--narrow">
+          <a class="back-link" lang="en" dir="ltr" href="../blog.html">← Back to blog</a>
+          <div class="article-header__text" dir="rtl">
+            <h1>تحديات مقال مبادئ تصميم واجهة المستخدم</h1>
+            <p class="article-header__byline"><time datetime="2022-03-31">31 مارس 2022</time> <b>بقلم</b> شعبان أحمد</p>
+          </div>
+        </div>
+      </section>
 
-<script>
-{
-const nav=document.getElementById('nav'),btn=document.getElementById('menu');
-btn.addEventListener('click',()=>{const o=nav.classList.toggle('open');btn.setAttribute('aria-expanded',o);btn.textContent=o?'✕':'☰'});
-}
-</script>
-<button type="button" id="totop" aria-label="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
-<script>(()=>{const b=document.getElementById('totop');const f=()=>b.classList.toggle('show',scrollY>600);addEventListener('scroll',f,{passive:true});f();
-b.addEventListener('click',()=>{const r=matchMedia('(prefers-reduced-motion: reduce)').matches;scrollTo({top:0,behavior:r?'auto':'smooth'});const t=document.querySelector('header a, a, button');if(t)t.focus({preventScroll:true})})})();</script>
-</body>
+      <section class="section article-section">
+        <div class="container container--narrow">
+          <article class="article" dir="rtl">
+            <p>دي التحديات الخاصة بمقال "مبادئ تصميم واجهة المستخدم - UI Principles &amp; eLearning". التحديات دي هتساعدك تطبق الـ 7 مبادئ اللي اتكلمت عنهم.</p>
+            <p><a href="ui-design-principles.html">رابط المقال</a></p>
+            <h2>ملاحظات مهمة قبل ما تبدأ التطبيق</h2>
+            <ol>
+              <li>الأفضل انك توقف قراءة وتعمل التحدي وبعدين ترجع تكمل، حابب تعملهم كلهم في الآخر مفيش مشكلة، معندكش وقت حابب تقرأ بس برضه مفيش مشكلة. لكن مهم جداً تطبقهم في تجربة التعلم اللى هتعملها بعد كده</li>
+              <li>استخدم أي tool، ممكن Adobe XD أو PowerPoint أو Storyline. استخدم الأداة اللى أنت متمكن منها. الفكرة في تطبيق المبادئ مش استخدام tool معينة</li>
+            </ol>
+            <h2>التحديات</h2>
+            <h3>التحدي الأول</h3>
+            <p>باستخدام المبدأين (white space &amp; alignment) حسن شكل التصميم التالي</p>
+            <img class="article__image" src="../assets/img/blog/ui-challenge-1.jpg" alt="Design to improve in challenge 1" width="1440" height="611" loading="lazy">
+            <h3>التحدي الثاني</h3>
+            <p>باستخدام المبادئ اللى عرفتها لحد دلوقتي حسن شكل التصميم التالي</p>
+            <img class="article__image" src="../assets/img/blog/ui-challenge-2.jpg" alt="Design to improve in challenge 2" width="1440" height="611" loading="lazy">
+            <h3>التحدي الثالث</h3>
+            <p>باستخدام 4 ألوان أو أقل، حسن شكل التصميم التالي. هتلاقي تحت على اليمين اقتراح للألوان اللي ممكن تستخدمها.</p>
+            <img class="article__image" src="../assets/img/blog/ui-challenge-3.jpg" alt="Design to improve in challenge 3" width="1440" height="1042" loading="lazy">
+            <h3>التحدي الرابع</h3>
+            <p>باستخدام كل المبادئ اللي اتعلمتها وخصوصاً الـ visual hierarchy حسن شكل التصميم التالي</p>
+            <img class="article__image" src="../assets/img/blog/ui-challenge-4.jpg" alt="Design to improve in challenge 4" width="1440" height="810" loading="lazy">
+            <p><a href="ui-design-principles.html">رابط المقال</a></p>
+          </article>
+          <section class="related" lang="ar" dir="rtl">
+            <h2>مقالات ذات صلة</h2>
+            <ul>
+              <li>
+                <div class="card related-card">
+                  <img class="related-card__cover" loading="lazy" src="../assets/img/blog/cover-ui-principles.jpg" alt="" width="1200" height="627">
+                  <div class="related-card__body">
+                    <time lang="en" dir="ltr" datetime="2022-04-10">10 April 2022</time>
+                    <h3><a href="ui-design-principles.html">أهم مبادئ تصميم واجهة المستخدم، وتطبيقها في الـ eLearning</a></h3>
+                  </div>
+                </div>
+              </li>
+              <li>
+                <div class="card related-card">
+                  <img class="related-card__cover" src="../assets/img/blog/cover-start-in-id.svg" alt="" width="640" height="334" loading="lazy">
+                  <div class="related-card__body">
+                    <time lang="en" dir="ltr" datetime="2022-02-20">20 February 2022</time>
+                    <h3><a href="start-in-id-elearning.html">ازاي تبدأ في ID أو eLearning</a></h3>
+                  </div>
+                </div>
+              </li>
+            </ul>
+          </section>
+          <a class="back-link" lang="en" dir="ltr" href="../blog.html">← Back to blog</a>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER: the same on every page. See README, "Change the menu or footer". -->
+    <footer class="site-footer" lang="en">
+      <div class="container site-footer__inner">
+        <span>© 2027 Shaaban Ahmed</span>
+        <span><a href="../index.html#portfolio">Portfolio</a><a href="../index.html#contact">Contact</a><a href="../blog.html">Blog</a></span>
+      </div>
+    </footer>
+
+    <button class="back-to-top" type="button" aria-label="Back to top" lang="en">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7" /></svg>
+    </button>
+    <!-- END FOOTER -->
+  </body>
 </html>

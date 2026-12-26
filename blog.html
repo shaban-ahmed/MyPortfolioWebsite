@@ -1,321 +1,287 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Blog | Shaaban Ahmed</title>
-<meta name="description" content="Articles by Shaaban Ahmed about learning design, in Arabic and English.">
-<link rel="canonical" href="https://shaabanahmed.com/blog.html">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Shaaban Ahmed">
-<meta property="og:title" content="Blog | Shaaban Ahmed">
-<meta property="og:description" content="Articles by Shaaban Ahmed about learning design, in Arabic and English.">
-<meta property="og:url" content="https://shaabanahmed.com/blog.html">
-<meta property="og:image" content="https://shaabanahmed.com/me_jacket_720.jpg">
-<meta property="og:image:width" content="720">
-<meta property="og:image:height" content="720">
-<meta name="twitter:card" content="summary">
-<link rel="icon" type="image/png" href="images/Sh-logo-blue.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&family=Inter:wght@400;500;600&family=IBM+Plex+Sans+Arabic:wght@400;600&display=swap" rel="stylesheet">
-<style>
-:root{color-scheme:light dark;
---navy:light-dark(#14233c,#0c1628);--navy2:light-dark(#1c3152,#132240);
---grey:light-dark(#eef1f4,#141b26);--bg:light-dark(#ffffff,#0f141d);
---ink:light-dark(#18202c,#e6eaf0);--mute:light-dark(#566173,#a3adbc);
---card:light-dark(#ffffff,#1a2230);--line:light-dark(#d9dee5,#2a3444);
---acc:#007bff;--acc-ink:light-dark(#0062cc,#6cb4ff);
---hd:'Oswald','Arial Narrow',sans-serif;--ar:'IBM Plex Sans Arabic',Tahoma,sans-serif}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:72px}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:var(--hd);font-weight:600;line-height:1.1;margin:0 0 .5em;letter-spacing:.01em}
-h2{font-size:clamp(30px,4vw,42px)}
-h3{font-size:22px;font-weight:500}
-p{margin:0 0 1em}
-a{color:var(--acc-ink)}
-a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
-.band{padding-block:clamp(48px,7vw,96px);padding-inline:max(5vw,16px)}
-.wrap{max-width:1180px;margin:0 auto}
-.dark{background:var(--navy);color:#eef2f7}
-.dark a{color:#8cc4ff}
-.alt{background:var(--grey)}
-.lede{color:var(--mute);max-width:60ch;font-size:17px}
-.dark .lede{color:#b9c4d4}
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
 
-/* nav */
-header{position:sticky;top:0;z-index:10;background:var(--navy);color:#fff;padding-inline:max(5vw,16px);border-bottom:1px solid #ffffff14}
-header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
-.logo{font-family:var(--hd);font-size:22px;color:#fff;text-decoration:none;letter-spacing:.02em}
-.logo b{color:var(--acc);font-weight:600}
-nav ul{display:flex;gap:28px;list-style:none;margin:0;padding:0}
-nav a{color:#dfe6ef;text-decoration:none;font-weight:500;font-size:15px;padding:10px 0}
-nav a:hover{color:#fff;box-shadow:inset 0 -2px var(--acc)}
-#menu{display:none;background:none;border:1px solid #ffffff40;color:#fff;border-radius:8px;width:44px;height:44px;font-size:20px;cursor:pointer}
-@media(max-width:760px){
- #menu{display:block}
- nav ul{display:none;position:absolute;left:0;right:0;top:64px;flex-direction:column;gap:0;background:var(--navy);padding:8px max(5vw,16px) 16px;border-bottom:3px solid var(--acc)}
- nav.open ul{display:flex}
- nav a{display:block;padding:14px 0;font-size:17px;border-bottom:1px solid #ffffff14}
-}
+    <title>Blog | Shaaban Ahmed</title>
+    <meta name="description" content="Articles by Shaaban Ahmed about learning design, in Arabic and English.">
+    <link rel="canonical" href="https://shaabanahmed.com/blog.html">
+    <link rel="icon" type="image/png" href="assets/img/site-icon.png">
 
+    <!-- The preview shown when the page is shared -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Shaaban Ahmed">
+    <meta property="og:title" content="Blog | Shaaban Ahmed">
+    <meta property="og:description" content="Articles by Shaaban Ahmed about learning design, in Arabic and English.">
+    <meta property="og:url" content="https://shaabanahmed.com/blog.html">
+    <meta property="og:image" content="https://shaabanahmed.com/assets/img/home/portrait-jacket.jpg">
+    <meta property="og:image:width" content="720">
+    <meta property="og:image:height" content="720">
+    <meta name="twitter:card" content="summary">
 
-/* blog */
-nav a[aria-current]{color:#fff;box-shadow:inset 0 -2px var(--acc)}
-@media(max-width:760px){nav a[aria-current]{box-shadow:none;color:#8cc4ff}}
-body{min-height:100vh;display:flex;flex-direction:column}
-main{flex:1}
-.top{padding-block:clamp(36px,5vw,64px)}
-.top h1{font-size:clamp(40px,6vw,60px);margin-bottom:.25em}
-.top p{margin:0}
-.list{padding-block:clamp(32px,4vw,56px)}
-.posts{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
-@media(max-width:980px){.posts{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:620px){.posts{grid-template-columns:minmax(0,1fr)}}
-.post{position:relative;height:100%;display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;box-shadow:0 1px 2px #14233c0f,0 8px 24px #14233c14;transition:transform .2s}
-.post:hover{transform:translateY(-2px)}
-.cover{display:block;width:100%;height:auto;border-bottom:1px solid var(--line)}
-.body{flex:1;display:flex;flex-direction:column;padding:10px 20px 20px}
-.meta{display:flex;flex-wrap:wrap;gap:8px;align-items:center;min-height:28px;margin:16px 20px 0}
-.meta time{margin-inline-end:auto;color:var(--mute);font-size:14.5px}
-.nd{margin-inline-end:auto}
-.meta i{font-style:normal;font-size:13px;font-weight:500;padding:2px 10px;border-radius:20px;background:var(--grey);border:1px solid var(--line)}
-.post h2{font-size:22px;font-weight:500;line-height:1.25;margin:0 0 8px}
-.post h2 a{color:var(--ink);text-decoration:none}
-.post h2 a::after{content:"";position:absolute;inset:0;border-radius:12px}
-.post h2 a:focus-visible{outline:none}
-.post h2 a:focus-visible::after{outline:3px solid var(--acc);outline-offset:-3px}
-.post:hover h2 a{color:var(--acc-ink)}
-.post p{color:var(--mute);font-size:15.5px;flex:1;margin:0 0 12px}
-[lang=ar]{font-family:var(--ar);line-height:1.8}
-[lang=ar] h2{font-family:var(--ar);font-weight:600;line-height:1.5;letter-spacing:0;margin-bottom:6px}
-@media(prefers-reduced-motion:reduce){.post{transition:none}}
-/* compact layout + featured post */
-.top{padding-block:16px 18px}
-.top h1{font-size:clamp(32px,4vw,40px);margin-bottom:.15em}
-.top .lede{font-size:16px;max-width:92ch}
-.list{padding-block:22px 48px}
-.label{font-size:18px;font-weight:500;margin:0 0 8px}
-.start{background:var(--bg);padding-block:14px 28px;border-bottom:1px solid var(--line)}
-.posts{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
-.body{padding:6px 16px 14px}
-.meta{margin:10px 16px 0;min-height:24px}
-.meta time{font-size:13.5px}
-.meta i{font-size:12px;padding:1px 9px}
-.post h2,.post h3{font-family:var(--hd);font-size:18.5px;font-weight:500;line-height:1.3;margin:0 0 4px}
-.post h3 a{color:var(--ink);text-decoration:none}
-.post h3 a::after{content:"";position:absolute;inset:0;border-radius:12px}
-.post h3 a:focus-visible{outline:none}
-.post h3 a:focus-visible::after{outline:3px solid var(--acc);outline-offset:-3px}
-.post:hover h3 a{color:var(--acc-ink)}
-.post .body{font-family:var(--ar)}
-.post h3{font-family:var(--ar);font-size:17.5px;font-weight:600;line-height:1.5;letter-spacing:0}
-.post p{font-size:14.5px;line-height:1.55;margin:0}
-.post [lang=ar] p{line-height:1.7}
-@media(max-width:980px){.posts{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:620px){.posts{grid-template-columns:minmax(0,1fr)}}
-@media(min-width:701px) and (max-width:980px){.start .posts{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}}
-/* end compact */
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&amp;family=Inter:wght@400;500;600&amp;family=IBM+Plex+Sans+Arabic:wght@400;600&amp;display=swap">
 
-footer{background:#0a1322;color:#93a1b5;padding:22px max(5vw,16px);font-size:14px}
-footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
-footer a{color:#c8d1de;text-decoration:none;margin-left:18px}
-footer a:first-child{margin-left:0}
-</style>
-<style id="totop-css">
-#totop{position:fixed;right:20px;bottom:20px;z-index:50;width:44px;height:44px;border-radius:50%;border:0;background:#007bff;color:#fff;display:grid;place-items:center;cursor:pointer;box-shadow:0 6px 18px #0a132259;opacity:0;visibility:hidden;transform:translateY(8px);transition:opacity .2s,transform .2s,visibility .2s}
-#totop.show{opacity:1;visibility:visible;transform:none}
-#totop:hover{background:#0062cc}
-#totop:focus-visible{outline:3px solid #fff;outline-offset:2px;box-shadow:0 0 0 6px #007bff}
-#totop svg{width:20px;height:20px}
-footer{padding-right:calc(max(5vw,16px) + 64px)}
-@media(max-width:600px){footer{padding-bottom:84px}}
-@media(prefers-reduced-motion:reduce){#totop{transition:none}}
-</style>
-<!-- Global site tag (gtag.js) - Google Analytics -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-HDLQS746VY"></script>
-<script>
-window.dataLayer = window.dataLayer || [];
-function gtag(){dataLayer.push(arguments);}
-gtag('js', new Date());
-gtag('config', 'G-HDLQS746VY');
-</script>
-</head>
-<body>
+    <!-- Styles -->
+    <link rel="stylesheet" href="assets/css/base.css">
+    <link rel="stylesheet" href="assets/css/layout.css">
+    <link rel="stylesheet" href="assets/css/components.css">
+    <link rel="stylesheet" href="assets/css/blog.css">
 
-<header>
- <div class="wrap">
-  <a class="logo" href="index.html#home">Shaaban <b>Ahmed</b></a>
-  <nav id="nav" aria-label="Main">
-   <button id="menu" aria-expanded="false" aria-controls="navlist" aria-label="Open menu">☰</button>
-   <ul id="navlist">
-    <li><a href="index.html#home">Home</a></li>
-    <li><a href="index.html#about">About</a></li>
-    <li><a href="index.html#portfolio">Portfolio</a></li>
-    <li><a href="index.html#contact">Contact</a></li>
-    <li><a href="blog.html" aria-current="page">Blog</a></li>
-   </ul>
-  </nav>
- </div>
-</header>
+    <!-- Scripts -->
+    <script src="assets/js/main.js" defer></script>
 
-<main>
-<section class="band dark top">
- <div class="wrap">
-  <h1>Blog</h1>
-  <p class="lede">I love writing and helping others learn. Here I share my work and what I'm learning about learning design.</p>
- </div>
-</section>
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-HDLQS746VY"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-HDLQS746VY');
+    </script>
+  </head>
+  <body>
+    <!-- MENU: the same on every page. See README, "Change the menu or footer". -->
+    <header class="site-header">
+      <div class="container site-header__inner">
+        <a class="site-logo" href="index.html#home">Shaaban <b>Ahmed</b></a>
+        <nav class="site-nav" aria-label="Main">
+          <button class="site-nav__button" type="button" aria-expanded="false" aria-controls="menu-list" aria-label="Open menu">☰</button>
+          <ul class="site-nav__list" id="menu-list">
+            <li><a href="index.html#home">Home</a></li>
+            <li><a href="index.html#about">About</a></li>
+            <li><a href="index.html#portfolio">Portfolio</a></li>
+            <li><a href="index.html#contact">Contact</a></li>
+            <li><a href="blog.html" aria-current="page">Blog</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <!-- END MENU -->
 
-<!-- FEATURED: always 3 posts. To change one, swap its <li> with one from "All posts" below -->
-<section class="band start">
- <div class="wrap">
-  <h2 class="label">Featured</h2>
-  <ul class="posts">
-   <li><article class="post">
-    <svg class="cover" viewBox="0 33 640 334" aria-hidden="true"><rect width="640" height="400" fill="#14233c"/><circle cx="320" cy="200" r="150" fill="#1c3152"/><rect x="170" y="84" width="220" height="62" rx="12" fill="#fff"/><rect x="188" y="102" width="26" height="26" rx="7" fill="#007bff"/><rect x="230" y="102" width="130" height="9" rx="4.5" fill="#c3d0e2"/><rect x="230" y="119" width="84.5" height="9" rx="4.5" fill="#c3d0e2"/><rect x="170" y="162" width="220" height="62" rx="12" fill="#fff"/><rect x="188" y="180" width="26" height="26" rx="7" fill="#007bff"/><rect x="230" y="180" width="110" height="9" rx="4.5" fill="#c3d0e2"/><rect x="230" y="197" width="71.5" height="9" rx="4.5" fill="#c3d0e2"/><rect x="172" y="242" width="216" height="58" rx="12" fill="none" stroke="#7fbdff" stroke-width="4" stroke-dasharray="11 9"/><g transform="rotate(-7 400 262)"><rect x="300" y="226" width="200" height="62" rx="12" fill="#007bff"/><rect x="318" y="244" width="26" height="26" rx="7" fill="#fff"/><rect x="360" y="244" width="110" height="9" rx="4.5" fill="#fff"/><rect x="360" y="261" width="72" height="9" rx="4.5" fill="#7fbdff"/></g><path d="M462 268v58l14-13 11 23 13-6-11-23h20z" fill="#fff" stroke="#14233c" stroke-width="6" stroke-linejoin="round"/></svg>
-    <div class="meta"><time datetime="2025-07-15">15 July 2025</time><i>English</i></div>
-    <div class="body">
-     <h3><a href="blog/sbi-feedback-builder.html">SBI Feedback Builder Tool</a></h3>
-     <p>This approach helps learners actively apply the SBI model by constructing feedback themselves, with tailored feedback for each part in their attempt.</p>
-    </div>
-   </article></li>
-   <li><article class="post">
-    <svg class="cover" viewBox="0 33 640 334" aria-hidden="true"><rect width="640" height="400" fill="#14233c"/><circle cx="320" cy="200" r="150" fill="#1c3152"/><rect x="160" y="86" width="320" height="64" rx="12" fill="#007bff"/><circle cx="194" cy="118" r="17" fill="#fff"/><circle cx="194" cy="113" r="6" fill="#007bff"/><path d="M183 128a11 9 0 0 1 22 0z" fill="#007bff"/><rect x="228" y="113" width="190" height="10" rx="5.0" fill="#fff"/><rect x="160" y="166" width="320" height="64" rx="12" fill="#fff"/><circle cx="194" cy="198" r="17" fill="#007bff"/><circle cx="194" cy="193" r="6" fill="#fff"/><path d="M183 208a11 9 0 0 1 22 0z" fill="#fff"/><rect x="228" y="193" width="140" height="10" rx="5.0" fill="#c3d0e2"/><rect x="160" y="246" width="320" height="64" rx="12" fill="#fff"/><circle cx="194" cy="278" r="17" fill="#007bff"/><circle cx="194" cy="273" r="6" fill="#fff"/><path d="M183 288a11 9 0 0 1 22 0z" fill="#fff"/><rect x="228" y="273" width="92" height="10" rx="5.0" fill="#c3d0e2"/><path d="m452 102 5 10 11 1.600-8 7.800 2 11-10-5.200-10 5.200 2-11-8-7.800 11-1.600z" fill="#fff"/><circle cx="452" cy="198" r="12" fill="none" stroke="#007bff" stroke-width="4"/><path d="M452 192v6l5 3" fill="none" stroke="#007bff" stroke-width="3.500" stroke-linecap="round"/><circle cx="452" cy="278" r="12" fill="none" stroke="#007bff" stroke-width="4"/><path d="M452 272v6l5 3" fill="none" stroke="#007bff" stroke-width="3.500" stroke-linecap="round"/></svg>
-    <div class="meta"><time datetime="2025-02-12">12 February 2025</time><i>Arabic</i></div>
-    <div class="body" lang="ar" dir="rtl">
-     <h3><a href="blog/self-leaderboard.html">Self-Leaderboard</a></h3>
-     <p>الـ leaderboard مش لازم تكون بين مجموعة من المتعلمين؛ ممكن تكون بين محاولات المتعلم نفسه.</p>
-    </div>
-   </article></li>
-   <li><article class="post">
-    <svg class="cover" viewBox="0 33 640 334" aria-hidden="true"><rect width="640" height="400" fill="#14233c"/><circle cx="320" cy="200" r="150" fill="#1c3152"/><path d="M180 290h210a42 42 0 0 0 0-84H262a42 42 0 0 1 0-84h170" fill="none" stroke="#fff" stroke-width="26" stroke-linecap="round"/><path d="M180 290h210a42 42 0 0 0 0-84H262a42 42 0 0 1 0-84h170" fill="none" stroke="#007bff" stroke-width="5" stroke-dasharray="14 12"/><circle cx="178" cy="290" r="24" fill="#007bff" stroke="#14233c" stroke-width="7"/><circle cx="178" cy="290" r="8" fill="#fff"/><path d="M330 206c-24-29-32-40-32-54a32 32 0 0 1 64 0c0 14-8 25-32 54z" fill="#7fbdff" stroke="#14233c" stroke-width="6"/><circle cx="330" cy="153" r="11" fill="#14233c"/><path d="M448 128V60" stroke="#7fbdff" stroke-width="9" stroke-linecap="round"/><path d="M452 60h54l-14 19 14 19h-54z" fill="#007bff"/></svg>
-    <div class="meta"><time datetime="2021-06-13">13 June 2021</time><i>Arabic</i></div>
-    <div class="body" lang="ar" dir="rtl">
-     <h3><a href="blog/learning-journey.html">هل التعلم هو حضور كورس وبس، ولا رحلة محتاجة تصميم؟</a></h3>
-     <p>التعلم مش مجرد حدث، هو رحلة بتحتاج وقت وصبر ورغبة وتطبيق</p>
-    </div>
-   </article></li>
-  </ul>
- </div>
-</section>
-<!-- END FEATURED -->
+    <main>
+      <section class="section section--dark blog-header">
+        <div class="container">
+          <h1>Blog</h1>
+          <p class="intro">I love writing and helping others learn. Here I share my work and what I'm learning about learning design.</p>
+        </div>
+      </section>
 
-<section class="band alt list">
- <div class="wrap">
-  <h2 class="label">All posts</h2>
-  <ul class="posts">
-   <li><article class="post">
-    <img class="cover" src="img/blog_language_identity.jpg" alt="" width="1200" height="627">
-    <div class="meta"><time datetime="2026-10-21">21 October 2026</time><i>Arabic</i></div>
-    <div class="body" lang="ar" dir="rtl">
-     <h3><a href="blog/language-identity-learning.html">عن اللغة والهوية والتفكير والتعليم</a></h3>
-     <p>اللغة مش مجرد وسيلة تواصل زي ما البعض بيقول، لكنها كمان وعاء للثقافة والتراث، وأداة للتفكير والتعبير عن المعرفة</p>
-    </div>
-   </article></li>
-   <li><article class="post">
-    <img class="cover" src="img/blog_motivation.jpg" alt="" width="1200" height="627">
-    <div class="meta"><time datetime="2024-11-23">23 November 2024</time><i>Arabic</i></div>
-    <div class="body" lang="ar" dir="rtl">
-     <h3><a href="blog/%D9%86%D8%B8%D8%B1%D9%8A%D8%A9_%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%8A%D8%A7%D8%AC%D8%A7%D8%AA_%D8%A7%D9%84%D8%AB%D9%84%D8%A7%D8%AB_%D9%81%D9%8A_%D8%A7%D9%84%D8%AA%D8%AD%D9%81%D9%8A%D8%B2.html">التحفيز: نظرية الاحتياجات الثلاث</a></h3>
-     <p>ازاي ممكن نستفيد من نظرية الدوافع دي في التصميم التعليمي بشكل عام</p>
-    </div>
-   </article></li>
-   <li><article class="post">
-    <img class="cover" src="img/blog_revelation.jpg" alt="" width="1200" height="627">
-    <div class="meta"><time datetime="2023-06-10">10 June 2023</time><i>Arabic</i></div>
-    <div class="body" lang="ar" dir="rtl">
-     <h3><a href="blog/revelation-science-curriculum.html">كيف ننطلق من الوحي في المناهج التعليمية؟ منهج العلوم نموذجاً</a></h3>
-     <p>هاخد بعض النماذج من كتاب العلوم الصف الخامس الابتدائي (الترم التاني) كمثال</p>
-    </div>
-   </article></li>
-   <li><article class="post">
-    <img class="cover" src="img/blog_ui_principles.jpg" alt="" width="1200" height="627">
-    <div class="meta"><time datetime="2022-04-10">10 April 2022</time><i>Arabic</i></div>
-    <div class="body" lang="ar" dir="rtl">
-     <h3><a href="blog/ui-design-principles.html">أهم مبادئ تصميم واجهة المستخدم، وتطبيقها في الـ eLearning</a></h3>
-     <p>أهم 7 مبادئ، وإزاي تطبقهم وكمان 4 تحديات تعملها عشان تطبق المبادئ دي</p>
-    </div>
-   </article></li>
-   <li><article class="post">
-    <img class="cover" src="img/blog_ui_challenges.jpg" alt="" width="1200" height="627">
-    <div class="meta"><time datetime="2022-03-31">31 March 2022</time><i>Arabic</i></div>
-    <div class="body" lang="ar" dir="rtl">
-     <h3><a href="blog/%D8%AA%D8%AD%D8%AF%D9%8A%D8%A7%D8%AA_%D9%85%D9%82%D8%A7%D9%84_%D8%B9%D9%86%D8%A7%D8%B5%D8%B1_%D8%AA%D8%B5%D9%85%D9%8A%D9%85_%D9%88%D8%A7%D8%AC%D9%87%D8%A9_%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%AE%D8%AF%D9%85.html">تحديات مقال مبادئ تصميم واجهة المستخدم</a></h3>
-     <p>التحديات دي هتساعدك تطبق الـ 7 مبادئ اللي اتكلمت عنهم</p>
-    </div>
-   </article></li>
-   <li><article class="post">
-    <svg class="cover" viewBox="0 33 640 334" aria-hidden="true"><rect width="640" height="400" fill="#14233c"/><circle cx="320" cy="200" r="150" fill="#1c3152"/><rect x="170" y="268" width="70" height="54" rx="8" fill="#fff"/><rect x="246" y="220" width="70" height="102" rx="8" fill="#c3d0e2"/><rect x="322" y="172" width="70" height="150" rx="8" fill="#7fbdff"/><rect x="398" y="124" width="70" height="198" rx="8" fill="#007bff"/><path d="M432 124V62" stroke="#fff" stroke-width="8" stroke-linecap="round"/><path d="M436 62h50l-13 17 13 17h-50z" fill="#fff"/><circle cx="205" cy="190" r="15" fill="#7fbdff"/><path d="M185 254v-22a20 20 0 0 1 40 0v22z" fill="#7fbdff"/></svg>
-    <div class="meta"><time datetime="2022-02-20">20 February 2022</time><i>Arabic</i></div>
-    <div class="body" lang="ar" dir="rtl">
-     <h3><a href="blog/start-in-id-elearning.html">ازاي تبدأ في ID أو eLearning</a></h3>
-     <p>قائمة بسيطة بالحاجات الأساسية من وجهة نظري</p>
-    </div>
-   </article></li>
-   <li><article class="post">
-    <img class="cover" src="img/blog_objectives.jpg" alt="" width="1200" height="627">
-    <div class="meta"><time datetime="2021-08-11">11 August 2021</time><i>Arabic</i></div>
-    <div class="body" lang="ar" dir="rtl">
-     <h3><a href="blog/learning-objectives-guide.html">الأهداف التعليمية؛ ما هي، أهميتها، وكيف تكتبها؟</a></h3>
-     <p>فى المقال ده هتعرف يعني ايه أهداف تعليمية، أهمية كتابتها، وازاي تستخدم ABCD Model و Bloom's Taxonomy فى كتابة الأهداف التعليمية؟</p>
-    </div>
-   </article></li>
-   <li><article class="post">
-    <svg class="cover" viewBox="0 33 640 334" aria-hidden="true"><rect width="640" height="400" fill="#14233c"/><circle cx="320" cy="200" r="150" fill="#1c3152"/><rect x="150" y="92" width="270" height="212" rx="14" fill="#fff"/><rect x="178" y="134" width="30" height="140" rx="6" fill="#007bff"/><rect x="224" y="162" width="30" height="112" rx="6" fill="#007bff"/><rect x="270" y="190" width="30" height="84" rx="6" fill="#7fbdff"/><rect x="316" y="218" width="30" height="56" rx="6" fill="#c3d0e2"/><rect x="362" y="238" width="30" height="36" rx="6" fill="#c3d0e2"/><path d="m440 268 52 54" stroke="#7fbdff" stroke-width="20" stroke-linecap="round"/><circle cx="396" cy="222" r="60" fill="#eaf3ff" stroke="#14233c" stroke-width="22"/><circle cx="396" cy="222" r="60" fill="none" stroke="#7fbdff" stroke-width="11"/><path d="M379 207a17 17 0 1 1 25 15c-6 3-8 7-8 13" fill="none" stroke="#007bff" stroke-width="9" stroke-linecap="round"/><circle cx="396" cy="252" r="6" fill="#007bff"/></svg>
-    <div class="meta"><time datetime="2021-07-29">29 July 2021</time><i>Arabic</i></div>
-    <div class="body" lang="ar" dir="rtl">
-     <h3><a href="blog/training-and-performance.html">هل التدريب هيحل مشكلة الأداء؟</a></h3>
-     <p>مش كل مشكلة أداء حلها تدريب أو تجربة تعلم، عشان تحل مشكلة ضعف الأداء اعرف الأول ايه أسبابها</p>
-    </div>
-   </article></li>
-   <li><article class="post">
-    <img class="cover" src="img/blog_whyscript.jpg" alt="" width="1200" height="627">
-    <div class="meta"><time datetime="2021-07-06">6 July 2021</time><i>Arabic</i></div>
-    <div class="body" lang="ar" dir="rtl">
-     <h3><a href="blog/%D8%A3%D9%87%D9%85%D9%8A%D8%A9_%D9%83%D8%AA%D8%A7%D8%A8%D8%A9_%D8%A7%D8%B3%D9%83%D8%B1%D9%8A%D8%A8%D8%AA%20_%D9%84%D9%84%D9%83%D9%88%D8%B1%D8%B3%D8%A7%D8%AA_%D8%A7%D9%84%D8%A3%D9%88%D9%86%D9%84%D8%A7%D9%8A%D9%86.html">أهمية كتابة اسكريبت للكورسات الأونلاين</a></h3>
-     <p>ليه مهم نكتب اسكربت؟ ايه اللي ممكن يحصل نتيجة الارتجال سواء للمتعلم أو للشركة أو للمصمم التعليمي؟</p>
-    </div>
-   </article></li>
-   <li><article class="post">
-    <img class="cover" src="img/blog_how2script.jpg" alt="" width="1200" height="627">
-    <div class="meta"><time datetime="2021-06-27">27 June 2021</time><i>Arabic</i></div>
-    <div class="body" lang="ar" dir="rtl">
-     <h3><a href="blog/%D8%A7%D8%B2%D8%A7%D9%8A_%D8%AA%D9%83%D8%AA%D8%A8_%D8%A7%D8%B3%D9%83%D8%B1%D9%8A%D8%A8%D8%AA_%D9%81%D9%8A%D8%AF%D9%8A%D9%88_%D8%AA%D8%B9%D9%84%D9%8A%D9%85%D9%8A.html">ازاي تكتب اسكريبت فيديو تعليمي</a></h3>
-     <p>المشكلة فى كتابة الاسكربت مش هي هتقول ايه، ولكن هتقولها ازاي. في المقال ده هتعرف ايه الخطوات اللي تقدر تمشي عليها عشان تكتب اسكربت جيد.</p>
-    </div>
-   </article></li>
-   <li><article class="post">
-    <img class="cover" src="img/blog_whyLOs.jpg" alt="" width="1200" height="627">
-    <div class="meta"><time datetime="2021-06-25">25 June 2021</time><i>Arabic</i></div>
-    <div class="body" lang="ar" dir="rtl">
-     <h3><a href="blog/%D9%84%D9%8A%D9%87_%D8%AA%D9%83%D8%AA%D8%A8_%D8%A3%D9%87%D8%AF%D8%A7%D9%81_%D8%AA%D8%B9%D9%84%D9%8A%D9%85%D9%8A%D8%A9%D8%9F.html">ليه تكتب أهداف تعليمية؟!</a></h3>
-     <p>ليه مهم نكتب أهداف تعليمية وهتفرق فى ايه، ما نعمل المحتوى علطول وخلاص؟! فى البوست ده هتعرف 6 أسباب لأهمية كتابة الـ learning objectives.</p>
-    </div>
-   </article></li>
-  </ul>
- </div>
-</section>
-</main>
+      <!-- FEATURED: always 3 posts. To change one, swap its <li> with one from "All posts" below -->
+      <section class="section blog-featured">
+        <div class="container">
+          <h2 class="blog-title">Featured</h2>
+          <ul class="post-grid">
+            <li>
+              <article class="card post-card">
+                <img class="post-card__cover" src="assets/img/blog/cover-sbi.svg" alt="" width="640" height="334">
+                <div class="post-card__meta">
+                  <time datetime="2025-07-15">15 July 2025</time>
+                  <span class="tag">English</span>
+                </div>
+                <div class="post-card__body">
+                  <h3><a href="blog/sbi-feedback-builder.html">SBI Feedback Builder Tool</a></h3>
+                  <p>This approach helps learners actively apply the SBI model by constructing feedback themselves, with tailored feedback for each part in their attempt.</p>
+                </div>
+              </article>
+            </li>
+            <li>
+              <article class="card post-card">
+                <img class="post-card__cover" src="assets/img/blog/cover-leaderboard.svg" alt="" width="640" height="334">
+                <div class="post-card__meta">
+                  <time datetime="2025-02-12">12 February 2025</time>
+                  <span class="tag">Arabic</span>
+                </div>
+                <div class="post-card__body" lang="ar" dir="rtl">
+                  <h3><a href="blog/self-leaderboard.html">Self-Leaderboard</a></h3>
+                  <p>الـ leaderboard مش لازم تكون بين مجموعة من المتعلمين؛ ممكن تكون بين محاولات المتعلم نفسه.</p>
+                </div>
+              </article>
+            </li>
+            <li>
+              <article class="card post-card">
+                <img class="post-card__cover" src="assets/img/blog/cover-learning-journey.svg" alt="" width="640" height="334">
+                <div class="post-card__meta">
+                  <time datetime="2021-06-13">13 June 2021</time>
+                  <span class="tag">Arabic</span>
+                </div>
+                <div class="post-card__body" lang="ar" dir="rtl">
+                  <h3><a href="blog/learning-journey.html">هل التعلم هو حضور كورس وبس، ولا رحلة محتاجة تصميم؟</a></h3>
+                  <p>التعلم مش مجرد حدث، هو رحلة بتحتاج وقت وصبر ورغبة وتطبيق</p>
+                </div>
+              </article>
+            </li>
+          </ul>
+        </div>
+      </section>
 
-<footer>
- <div class="wrap">
-  <span>© 2027 Shaaban Ahmed</span>
-  <span><a href="index.html#portfolio">Portfolio</a><a href="index.html#contact">Contact</a><a href="blog.html">Blog</a></span>
- </div>
-</footer>
+      <!-- END FEATURED -->
+      <section class="section section--grey blog-all">
+        <div class="container">
+          <h2 class="blog-title">All posts</h2>
+          <ul class="post-grid">
+            <li>
+              <article class="card post-card">
+                <img class="post-card__cover" src="assets/img/blog/cover-language-identity.jpg" alt="" width="1200" height="627">
+                <div class="post-card__meta">
+                  <time datetime="2026-10-21">21 October 2026</time>
+                  <span class="tag">Arabic</span>
+                </div>
+                <div class="post-card__body" lang="ar" dir="rtl">
+                  <h3><a href="blog/language-identity-learning.html">عن اللغة والهوية والتفكير والتعليم</a></h3>
+                  <p>اللغة مش مجرد وسيلة تواصل زي ما البعض بيقول، لكنها كمان وعاء للثقافة والتراث، وأداة للتفكير والتعبير عن المعرفة</p>
+                </div>
+              </article>
+            </li>
+            <li>
+              <article class="card post-card">
+                <img class="post-card__cover" src="assets/img/blog/cover-motivation.jpg" alt="" width="1200" height="627">
+                <div class="post-card__meta">
+                  <time datetime="2024-11-23">23 November 2024</time>
+                  <span class="tag">Arabic</span>
+                </div>
+                <div class="post-card__body" lang="ar" dir="rtl">
+                  <h3><a href="blog/%D9%86%D8%B8%D8%B1%D9%8A%D8%A9_%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%8A%D8%A7%D8%AC%D8%A7%D8%AA_%D8%A7%D9%84%D8%AB%D9%84%D8%A7%D8%AB_%D9%81%D9%8A_%D8%A7%D9%84%D8%AA%D8%AD%D9%81%D9%8A%D8%B2.html">التحفيز: نظرية الاحتياجات الثلاث</a></h3>
+                  <p>ازاي ممكن نستفيد من نظرية الدوافع دي في التصميم التعليمي بشكل عام</p>
+                </div>
+              </article>
+            </li>
+            <li>
+              <article class="card post-card">
+                <img class="post-card__cover" src="assets/img/blog/cover-revelation.jpg" alt="" width="1200" height="627">
+                <div class="post-card__meta">
+                  <time datetime="2023-06-10">10 June 2023</time>
+                  <span class="tag">Arabic</span>
+                </div>
+                <div class="post-card__body" lang="ar" dir="rtl">
+                  <h3><a href="blog/revelation-science-curriculum.html">كيف ننطلق من الوحي في المناهج التعليمية؟ منهج العلوم نموذجاً</a></h3>
+                  <p>هاخد بعض النماذج من كتاب العلوم الصف الخامس الابتدائي (الترم التاني) كمثال</p>
+                </div>
+              </article>
+            </li>
+            <li>
+              <article class="card post-card">
+                <img class="post-card__cover" src="assets/img/blog/cover-ui-principles.jpg" alt="" width="1200" height="627">
+                <div class="post-card__meta">
+                  <time datetime="2022-04-10">10 April 2022</time>
+                  <span class="tag">Arabic</span>
+                </div>
+                <div class="post-card__body" lang="ar" dir="rtl">
+                  <h3><a href="blog/ui-design-principles.html">أهم مبادئ تصميم واجهة المستخدم، وتطبيقها في الـ eLearning</a></h3>
+                  <p>أهم 7 مبادئ، وإزاي تطبقهم وكمان 4 تحديات تعملها عشان تطبق المبادئ دي</p>
+                </div>
+              </article>
+            </li>
+            <li>
+              <article class="card post-card">
+                <img class="post-card__cover" src="assets/img/blog/cover-ui-challenges.jpg" alt="" width="1200" height="627">
+                <div class="post-card__meta">
+                  <time datetime="2022-03-31">31 March 2022</time>
+                  <span class="tag">Arabic</span>
+                </div>
+                <div class="post-card__body" lang="ar" dir="rtl">
+                  <h3><a href="blog/%D8%AA%D8%AD%D8%AF%D9%8A%D8%A7%D8%AA_%D9%85%D9%82%D8%A7%D9%84_%D8%B9%D9%86%D8%A7%D8%B5%D8%B1_%D8%AA%D8%B5%D9%85%D9%8A%D9%85_%D9%88%D8%A7%D8%AC%D9%87%D8%A9_%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%AE%D8%AF%D9%85.html">تحديات مقال مبادئ تصميم واجهة المستخدم</a></h3>
+                  <p>التحديات دي هتساعدك تطبق الـ 7 مبادئ اللي اتكلمت عنهم</p>
+                </div>
+              </article>
+            </li>
+            <li>
+              <article class="card post-card">
+                <img class="post-card__cover" src="assets/img/blog/cover-start-in-id.svg" alt="" width="640" height="334">
+                <div class="post-card__meta">
+                  <time datetime="2022-02-20">20 February 2022</time>
+                  <span class="tag">Arabic</span>
+                </div>
+                <div class="post-card__body" lang="ar" dir="rtl">
+                  <h3><a href="blog/start-in-id-elearning.html">ازاي تبدأ في ID أو eLearning</a></h3>
+                  <p>قائمة بسيطة بالحاجات الأساسية من وجهة نظري</p>
+                </div>
+              </article>
+            </li>
+            <li>
+              <article class="card post-card">
+                <img class="post-card__cover" src="assets/img/blog/cover-objectives.jpg" alt="" width="1200" height="627">
+                <div class="post-card__meta">
+                  <time datetime="2021-08-11">11 August 2021</time>
+                  <span class="tag">Arabic</span>
+                </div>
+                <div class="post-card__body" lang="ar" dir="rtl">
+                  <h3><a href="blog/learning-objectives-guide.html">الأهداف التعليمية؛ ما هي، أهميتها، وكيف تكتبها؟</a></h3>
+                  <p>فى المقال ده هتعرف يعني ايه أهداف تعليمية، أهمية كتابتها، وازاي تستخدم ABCD Model و Bloom's Taxonomy فى كتابة الأهداف التعليمية؟</p>
+                </div>
+              </article>
+            </li>
+            <li>
+              <article class="card post-card">
+                <img class="post-card__cover" src="assets/img/blog/cover-training-performance.svg" alt="" width="640" height="334">
+                <div class="post-card__meta">
+                  <time datetime="2021-07-29">29 July 2021</time>
+                  <span class="tag">Arabic</span>
+                </div>
+                <div class="post-card__body" lang="ar" dir="rtl">
+                  <h3><a href="blog/training-and-performance.html">هل التدريب هيحل مشكلة الأداء؟</a></h3>
+                  <p>مش كل مشكلة أداء حلها تدريب أو تجربة تعلم، عشان تحل مشكلة ضعف الأداء اعرف الأول ايه أسبابها</p>
+                </div>
+              </article>
+            </li>
+            <li>
+              <article class="card post-card">
+                <img class="post-card__cover" src="assets/img/blog/cover-why-script.jpg" alt="" width="1200" height="627">
+                <div class="post-card__meta">
+                  <time datetime="2021-07-06">6 July 2021</time>
+                  <span class="tag">Arabic</span>
+                </div>
+                <div class="post-card__body" lang="ar" dir="rtl">
+                  <h3><a href="blog/%D8%A3%D9%87%D9%85%D9%8A%D8%A9_%D9%83%D8%AA%D8%A7%D8%A8%D8%A9_%D8%A7%D8%B3%D9%83%D8%B1%D9%8A%D8%A8%D8%AA%20_%D9%84%D9%84%D9%83%D9%88%D8%B1%D8%B3%D8%A7%D8%AA_%D8%A7%D9%84%D8%A3%D9%88%D9%86%D9%84%D8%A7%D9%8A%D9%86.html">أهمية كتابة اسكريبت للكورسات الأونلاين</a></h3>
+                  <p>ليه مهم نكتب اسكربت؟ ايه اللي ممكن يحصل نتيجة الارتجال سواء للمتعلم أو للشركة أو للمصمم التعليمي؟</p>
+                </div>
+              </article>
+            </li>
+            <li>
+              <article class="card post-card">
+                <img class="post-card__cover" src="assets/img/blog/cover-how-to-script.jpg" alt="" width="1200" height="627">
+                <div class="post-card__meta">
+                  <time datetime="2021-06-27">27 June 2021</time>
+                  <span class="tag">Arabic</span>
+                </div>
+                <div class="post-card__body" lang="ar" dir="rtl">
+                  <h3><a href="blog/%D8%A7%D8%B2%D8%A7%D9%8A_%D8%AA%D9%83%D8%AA%D8%A8_%D8%A7%D8%B3%D9%83%D8%B1%D9%8A%D8%A8%D8%AA_%D9%81%D9%8A%D8%AF%D9%8A%D9%88_%D8%AA%D8%B9%D9%84%D9%8A%D9%85%D9%8A.html">ازاي تكتب اسكريبت فيديو تعليمي</a></h3>
+                  <p>المشكلة فى كتابة الاسكربت مش هي هتقول ايه، ولكن هتقولها ازاي. في المقال ده هتعرف ايه الخطوات اللي تقدر تمشي عليها عشان تكتب اسكربت جيد.</p>
+                </div>
+              </article>
+            </li>
+            <li>
+              <article class="card post-card">
+                <img class="post-card__cover" src="assets/img/blog/cover-why-objectives.jpg" alt="" width="1200" height="627">
+                <div class="post-card__meta">
+                  <time datetime="2021-06-25">25 June 2021</time>
+                  <span class="tag">Arabic</span>
+                </div>
+                <div class="post-card__body" lang="ar" dir="rtl">
+                  <h3><a href="blog/%D9%84%D9%8A%D9%87_%D8%AA%D9%83%D8%AA%D8%A8_%D8%A3%D9%87%D8%AF%D8%A7%D9%81_%D8%AA%D8%B9%D9%84%D9%8A%D9%85%D9%8A%D8%A9%D8%9F.html">ليه تكتب أهداف تعليمية؟!</a></h3>
+                  <p>ليه مهم نكتب أهداف تعليمية وهتفرق فى ايه، ما نعمل المحتوى علطول وخلاص؟! فى البوست ده هتعرف 6 أسباب لأهمية كتابة الـ learning objectives.</p>
+                </div>
+              </article>
+            </li>
+          </ul>
+        </div>
+      </section>
+    </main>
 
-<script>
-{
-const nav=document.getElementById('nav'),btn=document.getElementById('menu');
-btn.addEventListener('click',()=>{const o=nav.classList.toggle('open');btn.setAttribute('aria-expanded',o);btn.textContent=o?'✕':'☰'});
-}
-</script>
-<button type="button" id="totop" aria-label="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
-<script>(()=>{const b=document.getElementById('totop');const f=()=>b.classList.toggle('show',scrollY>600);addEventListener('scroll',f,{passive:true});f();
-b.addEventListener('click',()=>{const r=matchMedia('(prefers-reduced-motion: reduce)').matches;scrollTo({top:0,behavior:r?'auto':'smooth'});const t=document.querySelector('header a, a, button');if(t)t.focus({preventScroll:true})})})();</script>
-</body>
+    <!-- FOOTER: the same on every page. See README, "Change the menu or footer". -->
+    <footer class="site-footer">
+      <div class="container site-footer__inner">
+        <span>© 2027 Shaaban Ahmed</span>
+        <span><a href="index.html#portfolio">Portfolio</a><a href="index.html#contact">Contact</a><a href="blog.html">Blog</a></span>
+      </div>
+    </footer>
+
+    <button class="back-to-top" type="button" aria-label="Back to top">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7" /></svg>
+    </button>
+    <!-- END FOOTER -->
+  </body>
 </html>

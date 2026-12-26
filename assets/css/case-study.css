@@ -1,0 +1,1340 @@
+/* ==========================================================================
+   SAMPLE PAGES
+   Used by every page in the portfolio folder.
+   The first parts are shared. Parts for one page only are at the end.
+   ========================================================================== */
+
+/* These pages use slightly smaller headings and spacing than the homepage */
+:root {
+  --size-h2: clamp(28px, 3.6vw, 38px);
+  --size-h3: 21px;
+  --space-section: clamp(44px, 6vw, 84px);
+}
+
+/* --------------------------------------------------------------------------
+   Text
+   -------------------------------------------------------------------------- */
+.intro {
+  max-width: 64ch;
+  font-size: 17.5px;
+}
+
+.small-note {
+  margin-top: 18px;
+}
+
+/* The large sentence at the start of a section */
+.key-message {
+  max-width: 34ch;
+  margin: 0 0 0.8em;
+  font-family: var(--font-heading);
+  font-size: clamp(22px, 2.6vw, 28px);
+  font-weight: 500;
+  line-height: 1.25;
+}
+
+/* A grey line of extra detail */
+.detail {
+  margin-top: 8px;
+  color: var(--color-text-muted);
+  font-size: 13.5px;
+}
+
+/* A pale blue box */
+.callout {
+  margin-top: 20px;
+  padding: 16px 20px;
+  border-radius: 12px;
+  background: var(--color-pale-blue);
+  font-size: 15.5px;
+}
+
+.gallery + .callout {
+  margin-top: 28px;
+}
+
+.callout b {
+  font-weight: 600;
+}
+
+/* --------------------------------------------------------------------------
+   Page header: title and facts on one side, picture on the other
+   case-header              two equal columns
+   case-header--compact     smaller picture
+   case-header--video       one column on tablets
+   -------------------------------------------------------------------------- */
+.breadcrumb {
+  margin: 0 0 18px;
+  color: var(--color-on-dark-muted);
+  font-size: 14.5px;
+}
+
+.breadcrumb a {
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.case-header {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(24px, 5vw, 60px);
+  align-items: center;
+}
+
+.case-header--compact {
+  grid-template-columns: 1fr 400px;
+}
+
+.case-header h1 {
+  margin-bottom: 0.45em;
+  font-size: clamp(34px, 4.6vw, 52px);
+  line-height: 1.05;
+}
+
+.case-header__summary {
+  max-width: 46ch;
+  margin: 0 0 22px;
+  color: var(--color-on-dark-soft);
+  font-size: clamp(17px, 1.8vw, 19px);
+}
+
+.case-header__facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 28px;
+  margin: 0 0 22px;
+  padding: 0;
+  list-style: none;
+}
+
+.case-header__facts li {
+  color: var(--color-on-dark-muted);
+  font-size: 15px;
+}
+
+.case-header__facts b {
+  display: block;
+  color: #fff;
+  font-size: 15.5px;
+  font-weight: 600;
+}
+
+.skill-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.skill-list span {
+  padding: 5px 12px;
+  border-radius: 20px;
+  background: #1d3a61;
+  color: #a9d1ff;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* The blue button under the skills, such as "Try the demo" */
+.demo-button {
+  margin-top: 20px;
+}
+
+.demo-button:hover {
+  border-color: #fff;
+}
+
+.demo-button svg {
+  flex: none;
+  width: 18px;
+  height: 18px;
+  margin-right: 9px;
+}
+
+.demo-button[hidden] {
+  display: none;
+}
+
+@media (max-width: 860px) {
+  .case-header {
+    grid-template-columns: 1fr 300px;
+  }
+
+  .case-header--compact {
+    grid-template-columns: 1fr 280px;
+  }
+
+  .case-header--video {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 700px) {
+  .case-header {
+    grid-template-columns: 1fr;
+  }
+
+  .case-header--compact .screenshot {
+    max-width: 400px;
+    justify-self: end;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Pictures
+   -------------------------------------------------------------------------- */
+.screenshot {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--color-border);
+  border-radius: 12px;
+  background: #f3f5f8;
+}
+
+/* For the picture in the dark page header */
+.screenshot--on-dark {
+  border-color: #ffffff22;
+}
+
+.screenshot--raised {
+  box-shadow: 0 20px 50px #00000055;
+}
+
+/* A group of pictures with captions
+   gallery            three columns
+   gallery--two       two columns
+   gallery--screens   three columns, two on tablets */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.gallery figure {
+  margin: 0;
+}
+
+.gallery figcaption {
+  margin-top: 10px;
+  color: var(--color-text-muted);
+  font-size: 14.5px;
+}
+
+.gallery figcaption b {
+  color: var(--color-text);
+  font-weight: 600;
+}
+
+.gallery--two {
+  grid-template-columns: repeat(2, 1fr);
+  row-gap: 24px;
+}
+
+.gallery--screens {
+  gap: 22px;
+  margin-top: 28px;
+}
+
+.gallery--screens figcaption {
+  font-size: 15px;
+}
+
+@media (max-width: 900px) {
+  .gallery--screens {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 860px) {
+  .gallery:not(.gallery--screens) {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .gallery--screens {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Section with the heading on the left and the content on the right
+   -------------------------------------------------------------------------- */
+.side-heading {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  gap: clamp(20px, 5vw, 64px);
+}
+
+.side-heading p {
+  max-width: 66ch;
+}
+
+@media (max-width: 900px) {
+  .side-heading {
+    grid-template-columns: 1fr;
+    row-gap: 20px;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   My role: two boxes. The first one has a blue line on top.
+   -------------------------------------------------------------------------- */
+.role-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+
+.role-card {
+  padding: 24px;
+}
+
+.role-card--mine {
+  border-top: 3px solid var(--color-accent);
+}
+
+.role-card h3 {
+  margin-bottom: 12px;
+}
+
+.role-card ul {
+  margin: 0;
+  padding-left: 1.1em;
+  color: var(--color-text-muted);
+}
+
+.role-card li {
+  margin-bottom: 6px;
+}
+
+@media (max-width: 620px) {
+  .role-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Process: numbered steps. "Step 1", "Step 2" are added automatically.
+   -------------------------------------------------------------------------- */
+.process {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 10px;
+  margin: 30px 0 40px;
+  padding: 0;
+  list-style: none;
+  counter-reset: step;
+}
+
+.process li {
+  padding: 14px 14px 16px;
+  border-radius: 10px;
+  background: var(--color-pale-blue);
+  color: var(--color-text-muted);
+  font-size: 14.5px;
+}
+
+.process li::before {
+  content: "Step " counter(step);
+  counter-increment: step;
+  display: block;
+  margin-bottom: 4px;
+  color: var(--color-link);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.process b {
+  display: block;
+  margin-bottom: 4px;
+  color: var(--color-text);
+  font-size: 15.5px;
+  font-weight: 600;
+}
+
+.process--four {
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.process--four li {
+  border: 1px solid var(--color-pale-blue-border);
+}
+
+@media (max-width: 900px) {
+  .process {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .process--four {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 520px) {
+  .process {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Measures: three cards with a blue label
+   -------------------------------------------------------------------------- */
+.measure-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-top: 30px;
+}
+
+.measure-card {
+  padding: 24px;
+}
+
+.measure-card__label {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--color-link);
+  font-size: 13.5px;
+  font-weight: 600;
+}
+
+.measure-card ul {
+  margin: 0;
+  padding-left: 1.1em;
+  color: var(--color-text-muted);
+  font-size: 15.5px;
+}
+
+.measure-card li {
+  margin-bottom: 6px;
+}
+
+/* One card under the other, beside a code sample */
+.measure-grid--stacked {
+  grid-template-columns: 1fr;
+  margin-top: 0;
+}
+
+@media (max-width: 860px) {
+  .measure-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Two equal columns
+   -------------------------------------------------------------------------- */
+.two-columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  align-items: start;
+  margin-top: 28px;
+}
+
+@media (max-width: 860px) {
+  .two-columns {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Lists with a blue line on the left
+   -------------------------------------------------------------------------- */
+
+/* What it shows */
+.takeaways {
+  display: grid;
+  gap: 14px;
+  max-width: 70ch;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.takeaways li {
+  padding: 2px 0 2px 18px;
+  border-left: 4px solid var(--color-accent);
+}
+
+.takeaways b {
+  display: block;
+  font-weight: 600;
+}
+
+.takeaways span {
+  color: var(--color-text-muted);
+}
+
+/* Honest limit */
+.limit {
+  max-width: 70ch;
+  padding: 4px 0 4px 22px;
+  border-left: 4px solid var(--color-accent);
+}
+
+.limit p:not(.key-message) {
+  color: var(--color-text-muted);
+}
+
+.limit p:last-child {
+  margin: 0;
+}
+
+/* --------------------------------------------------------------------------
+   Next sample: the dark section at the end of each page
+   -------------------------------------------------------------------------- */
+.next-projects {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 24px;
+  align-items: center;
+}
+
+.next-projects__list {
+  display: grid;
+  gap: 16px;
+}
+
+.next-card {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 22px;
+  align-items: center;
+  padding: 18px;
+  border: 1px solid #ffffff1f;
+  border-radius: 14px;
+  background: var(--color-navy-light);
+  color: var(--color-on-dark);
+  text-decoration: none;
+}
+
+.next-card:hover {
+  border-color: var(--color-accent);
+}
+
+.next-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 10;
+  border: 1px solid #ffffff22;
+  border-radius: 12px;
+  background: #f3f5f8;
+  object-fit: cover;
+  object-position: left top;
+}
+
+/* For a full course screen, which is wider than the other pictures */
+.next-card .next-card__image--wide {
+  aspect-ratio: 680 / 381;
+}
+
+.next-card__label {
+  display: block;
+  margin-bottom: 4px;
+  color: var(--color-on-dark-link);
+  font-size: 13.5px;
+  font-weight: 600;
+}
+
+.next-card h3 {
+  margin: 0 0 6px;
+  font-size: 23px;
+}
+
+.next-card p {
+  margin: 0;
+  color: var(--color-on-dark-muted);
+  font-size: 15px;
+}
+
+@media (max-width: 1024px) {
+  .next-projects {
+    grid-template-columns: 1fr;
+  }
+
+  .next-projects > .button {
+    justify-self: end;
+  }
+}
+
+@media (max-width: 760px) {
+  .next-projects > .button {
+    justify-self: stretch;
+  }
+}
+
+@media (max-width: 560px) {
+  .next-card {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Pop-up windows: the large picture and the demo
+   -------------------------------------------------------------------------- */
+.dialog {
+  max-width: 96vw;
+  max-height: 94vh;
+  padding: 0;
+  border: 0;
+  border-radius: 14px;
+  background: var(--color-card);
+  color: var(--color-text);
+  overflow: hidden;
+}
+
+.dialog::backdrop {
+  background: #0a1322cc;
+}
+
+.dialog__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 12px 10px 20px;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.dialog__header h3 {
+  margin: 0;
+  font-size: 20px;
+}
+
+.dialog__close {
+  flex: none;
+  width: 44px;
+  height: 44px;
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  background: var(--color-card);
+  color: var(--color-text);
+  font-size: 20px;
+  cursor: pointer;
+}
+
+/* The page behind an open window does not scroll */
+body:has(dialog[open]) {
+  overflow: hidden;
+}
+
+/* --------------------------------------------------------------------------
+   Large picture window: CLEAR page, customer service page
+   -------------------------------------------------------------------------- */
+
+/* The small picture that opens the window */
+.zoom-button {
+  position: relative;
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  border-radius: 12px;
+  background: none;
+  font: inherit;
+  cursor: zoom-in;
+}
+
+.zoom-button:focus-visible {
+  outline-offset: 3px;
+}
+
+.zoom-button img {
+  background: #e6f0fb;
+}
+
+.zoom-button span {
+  position: absolute;
+  right: 10px;
+  bottom: 10px;
+  padding: 4px 10px;
+  border-radius: 20px;
+  background: var(--color-navy);
+  color: #fff;
+  font-size: 13px;
+  font-weight: 500;
+  opacity: 0.92;
+}
+
+.zoom-button:hover span,
+.zoom-button:focus-visible span {
+  background: var(--color-accent);
+  opacity: 1;
+}
+
+/* A full-width map. In the window, a click zooms in and dragging moves it. */
+.zoom-button--wide span {
+  padding: 6px 14px;
+  font-size: 14px;
+}
+
+.gallery .zoom-button img {
+  aspect-ratio: 2 / 1;
+  object-fit: contain;
+}
+
+.map-figure {
+  margin: 28px 0 0;
+}
+
+.map-figure .detail {
+  margin-top: 10px;
+}
+
+.image-viewer {
+  width: fit-content;
+}
+
+.image-viewer[open] {
+  display: flex;
+  flex-direction: column;
+}
+
+.image-viewer__hint {
+  margin-left: auto;
+  color: var(--color-text-muted);
+  font-size: 13.5px;
+}
+
+.image-viewer__body {
+  background: #e6f0fb;
+  overflow: hidden;
+}
+
+.image-viewer__body img {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  max-height: calc(94vh - 66px); /* window height minus its title bar */
+  margin: auto;
+}
+
+/* image-viewer.js adds is-wide, is-zoomed and is-dragging */
+.image-viewer.is-wide {
+  width: 96vw;
+}
+
+.is-wide .image-viewer__body {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  min-height: 0;
+}
+
+.is-wide .image-viewer__body img {
+  cursor: zoom-in;
+}
+
+.is-wide .image-viewer__body.is-zoomed {
+  display: block;
+  overflow: auto;
+  cursor: grab;
+}
+
+.is-wide .image-viewer__body.is-zoomed img {
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  cursor: inherit;
+}
+
+.is-wide .image-viewer__body.is-dragging {
+  cursor: grabbing;
+}
+
+/* --------------------------------------------------------------------------
+   xAPI page and Spanish page: code sample and issue list
+   -------------------------------------------------------------------------- */
+.code-sample {
+  margin: 0;
+  padding: 20px 22px;
+  border-radius: 12px;
+  background: var(--color-navy);
+  color: #dfe8f3;
+  font: 13.5px/1.55 var(--font-code);
+  overflow-x: auto;
+}
+
+.code-sample--small {
+  font-size: 12.5px;
+}
+
+.code-sample__key {
+  color: var(--color-on-dark-link);
+}
+
+.code-sample__comment {
+  color: #7f8da3;
+}
+
+.issue-list {
+  display: grid;
+  gap: 14px;
+  margin-top: 26px;
+}
+
+.issue {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+  padding: 18px 22px;
+}
+
+.issue b {
+  display: block;
+  margin-bottom: 2px;
+  font-weight: 600;
+}
+
+.issue span {
+  color: var(--color-text-muted);
+  font-size: 15.5px;
+}
+
+.issue__action b {
+  color: var(--color-link);
+}
+
+@media (max-width: 700px) {
+  .issue {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Spanish page only
+   -------------------------------------------------------------------------- */
+.gallery--tall .screenshot {
+  aspect-ratio: 1140 / 1579;
+}
+
+/* --------------------------------------------------------------------------
+   GROW page only: the demo window
+   -------------------------------------------------------------------------- */
+.demo-dialog iframe {
+  display: block;
+  width: min(96vw, calc((94vh - 66px) * 1366 / 768));
+  aspect-ratio: 1366 / 768;
+  border: 0;
+  background: #000;
+}
+
+/* --------------------------------------------------------------------------
+   Customer service page only
+   -------------------------------------------------------------------------- */
+.subsection-title {
+  margin: 36px 0 6px;
+}
+
+.subsection-title + .detail {
+  margin: 0 0 16px;
+}
+
+/* --------------------------------------------------------------------------
+   CLEAR page only
+   -------------------------------------------------------------------------- */
+
+/* The five steps, one card for each letter */
+.clear-steps-title {
+  margin-top: 8px;
+}
+
+.clear-steps {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 12px;
+  margin-top: 28px;
+}
+
+.clear-step {
+  padding: 18px;
+}
+
+.clear-step__letter {
+  color: var(--color-link);
+  font-family: var(--font-heading);
+  font-size: 34px;
+  line-height: 1;
+}
+
+.clear-step h3 {
+  margin: 6px 0 4px;
+  font-size: 19px;
+}
+
+.clear-step__count {
+  display: block;
+  margin-bottom: 8px;
+  color: var(--color-text-muted);
+  font-size: 13.5px;
+  font-weight: 600;
+}
+
+.clear-step ul {
+  margin: 0;
+  padding-left: 1.1em;
+  color: var(--color-text-muted);
+  font-size: 14.5px;
+}
+
+/* The conversation with its three choices */
+.dialogue {
+  padding: 22px 24px;
+}
+
+.dialogue b {
+  font-weight: 600;
+}
+
+.dialogue__prompt {
+  margin: 0 0 4px;
+}
+
+.dialogue .callout {
+  margin-top: 12px;
+}
+
+.choice {
+  margin: 10px 0 0;
+  padding: 12px 14px;
+  border-radius: 10px;
+  background: var(--color-section-grey);
+  font-size: 15.5px;
+}
+
+.choice small {
+  display: block;
+  margin-bottom: 2px;
+  font-weight: 600;
+}
+
+.choice--good small {
+  color: #1f8a4c;
+}
+
+.choice--bad small {
+  color: #c0392b;
+}
+
+.choice--detour small {
+  color: #b7791f;
+}
+
+.mistakes-title {
+  margin-top: 34px;
+}
+
+.mistake-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 18px;
+}
+
+.mistake-list span {
+  padding: 6px 12px;
+  border: 1px solid var(--color-border);
+  border-radius: 20px;
+  background: var(--color-card);
+  color: var(--color-text-muted);
+  font-size: 14px;
+}
+
+/* The score formula and its bars */
+.score-formula {
+  margin: 6px 0 18px;
+  font-family: var(--font-heading);
+  font-size: clamp(20px, 2.4vw, 26px);
+}
+
+/* The length of the bar is set in the HTML: style="--score: 85%" */
+.score-bar {
+  display: grid;
+  grid-template-columns: 140px 1fr;
+  gap: 10px;
+  align-items: center;
+  margin: 4px 0 16px;
+  color: var(--color-text-muted);
+  font-size: 13.5px;
+}
+
+.score-bar__track {
+  height: 8px;
+  border-radius: 4px;
+  background: var(--color-section-grey);
+  overflow: hidden;
+}
+
+.score-bar__track::after {
+  content: "";
+  display: block;
+  width: var(--score);
+  height: 100%;
+  background: var(--color-accent);
+}
+
+@media (max-width: 900px) {
+  .clear-steps {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 520px) {
+  .clear-steps {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Transformational leadership page only
+   -------------------------------------------------------------------------- */
+
+/* Header with the module list beside the title */
+.case-header--modules {
+  grid-template-columns: 1fr minmax(0, 440px);
+}
+
+.case-header--modules .course-outline {
+  width: 100%;
+  max-width: 440px;
+  justify-self: end;
+}
+
+/* Phones and small tablets: the module list goes below the title */
+@media (max-width: 860px) {
+  .case-header--modules {
+    grid-template-columns: 1fr;
+  }
+
+  .case-header--modules .course-outline {
+    justify-self: start;
+  }
+}
+
+/* Inside a module: text on the left, module content on the right */
+.module-layout {
+  display: grid;
+  grid-template-columns: 1fr 560px;
+  gap: 40px;
+  align-items: start;
+}
+
+.module-facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 18px 0 22px;
+  padding: 0;
+  list-style: none;
+}
+
+.module-facts li {
+  padding: 10px 14px;
+  border: 1px solid var(--color-border);
+  border-radius: 10px;
+  font-size: 14px;
+}
+
+.module-facts b {
+  display: block;
+  color: var(--color-accent);
+  font-family: var(--font-heading);
+  font-size: 26px;
+  line-height: 1.1;
+}
+
+.framework-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 14px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.framework-list li {
+  padding: 4px 10px;
+  border: 1px solid var(--color-border);
+  border-radius: 999px;
+  font-size: 13px;
+}
+
+/* A copy of the course screen. It keeps its light colours in dark mode. */
+.course-outline {
+  border: 1px solid #d5dbe3;
+  border-radius: 12px;
+  background: var(--color-card);
+  color: #1d2733;
+  font-size: 14.5px;
+  overflow: hidden;
+}
+
+.section--dark .course-outline {
+  background: #fff;
+}
+
+.course-outline b {
+  font-weight: 600;
+}
+
+.course-outline__title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 14px;
+  border-bottom: 1px solid #d5dbe3;
+  background: #f2f4f7;
+  color: #4a5668;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.course-outline__group {
+  padding: 6px 14px;
+  background: #e8f1ff;
+  color: #0b4fa0;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.course-outline__module {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 14px;
+  border-bottom: 1px solid #e6eaef;
+}
+
+.course-outline__module:last-child {
+  border-bottom: 0;
+}
+
+/* The green circle with a tick */
+.course-outline__done {
+  position: relative;
+  flex: none;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #1f8a4c;
+}
+
+.course-outline__done::after {
+  content: "";
+  position: absolute;
+  top: 3px;
+  left: 5px;
+  width: 4px;
+  height: 7px;
+  border: solid #fff;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+
+/* The parts that open and close */
+.course-outline summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 9px 14px;
+  border-bottom: 1px solid #e6eaef;
+  background: #f7f8fa;
+  font-weight: 700;
+  list-style: none;
+  cursor: pointer;
+}
+
+.course-outline summary::-webkit-details-marker {
+  display: none;
+}
+
+.course-outline summary::after {
+  content: "+";
+  color: #6a7686;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1;
+}
+
+.course-outline details[open] > summary::after {
+  content: "−";
+}
+
+.course-outline summary:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: -2px;
+}
+
+.course-outline__item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 14px 8px 26px;
+  border-bottom: 1px solid #eef1f4;
+}
+
+.course-outline__item small {
+  display: block;
+  color: #6a7686;
+  font-size: 12px;
+}
+
+.course-outline__type {
+  flex: none;
+  padding: 2px 7px;
+  border-radius: 5px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.course-outline__type--video {
+  background: #e8f1ff;
+  color: #0b4fa0;
+}
+
+.course-outline__type--activity {
+  background: #e7f6ee;
+  color: #1f7a45;
+}
+
+.course-outline__type--quiz {
+  background: #fff2df;
+  color: #94570b;
+}
+
+.course-outline__more {
+  padding: 8px 14px 8px 26px;
+  border-bottom: 1px solid #eef1f4;
+  color: #6a7686;
+  font-size: 13px;
+  font-style: italic;
+}
+
+/* The three activities: a white frame with a picture or a form inside */
+.activity-frame {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 300px;
+  padding: 10px;
+  border: 1px solid #d5dbe3;
+  border-radius: 12px;
+  background: #fff;
+  overflow: hidden;
+}
+
+.activity-frame img {
+  width: auto;
+  max-width: 100%;
+  max-height: 100%;
+  border-radius: 6px;
+}
+
+.activity-frame--full {
+  padding: 8px;
+}
+
+.activity-frame--full img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.activity-frame--form {
+  height: auto;
+  min-height: 300px;
+  padding: 18px;
+}
+
+.activity-example {
+  display: block;
+  margin-top: 6px;
+  color: #6a7686;
+  font-size: 13px;
+}
+
+/* The small form in the third activity */
+.reflection-form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 100%;
+  max-width: 330px;
+  padding: 12px 14px;
+  border: 1px solid #d5dbe3;
+  border-radius: 8px;
+  background: #fff;
+  box-shadow: 0 2px 10px #1d27331a;
+  color: #1d2733;
+}
+
+.reflection-form h4 {
+  margin: 0;
+  font-size: 15.5px;
+}
+
+.reflection-form ol {
+  display: grid;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: question;
+}
+
+.reflection-form li {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  font-size: 13px;
+  line-height: 1.35;
+}
+
+.reflection-form li::before {
+  content: counter(question);
+  counter-increment: question;
+  display: flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #e8f1ff;
+  color: #0b4fa0;
+  font-size: 11.5px;
+  font-weight: 700;
+}
+
+.reflection-form__answer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 10px;
+  border: 1px dashed #b9c4d4;
+  border-radius: 8px;
+  color: #8a95a5;
+  font-size: 12.5px;
+}
+
+.reflection-form__answer span:last-child {
+  padding: 3px 10px;
+  border-radius: 6px;
+  background: var(--color-accent);
+  color: #fff;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+@media (max-width: 900px) {
+  .module-layout {
+    grid-template-columns: 1fr;
+  }
+}

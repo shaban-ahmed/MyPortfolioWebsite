@@ -1,228 +1,141 @@
 <!DOCTYPE html>
 <html lang="ar" dir="ltr">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>إزاي تكتب اسكربت فيديو تعليمي</title>
-<meta name="description" content="ازاي تكتب اسكريبت فيديو تعليمي، خطوة بخطوة.">
-<link rel="canonical" href="https://shaabanahmed.com/blog/%D8%A7%D8%B2%D8%A7%D9%8A_%D8%AA%D9%83%D8%AA%D8%A8_%D8%A7%D8%B3%D9%83%D8%B1%D9%8A%D8%A8%D8%AA_%D9%81%D9%8A%D8%AF%D9%8A%D9%88_%D8%AA%D8%B9%D9%84%D9%8A%D9%85%D9%8A.html">
-<meta property="og:type" content="article">
-<meta property="og:site_name" content="Shaaban Ahmed">
-<meta property="og:title" content="إزاي تكتب اسكربت فيديو تعليمي">
-<meta property="og:description" content="ازاي تكتب اسكريبت فيديو تعليمي، خطوة بخطوة.">
-<meta property="og:url" content="https://shaabanahmed.com/blog/%D8%A7%D8%B2%D8%A7%D9%8A_%D8%AA%D9%83%D8%AA%D8%A8_%D8%A7%D8%B3%D9%83%D8%B1%D9%8A%D8%A8%D8%AA_%D9%81%D9%8A%D8%AF%D9%8A%D9%88_%D8%AA%D8%B9%D9%84%D9%8A%D9%85%D9%8A.html">
-<meta property="og:image" content="https://shaabanahmed.com/img/blog_how2script.jpg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="627">
-<meta name="twitter:card" content="summary_large_image">
-<link rel="icon" type="image/png" href="../images/Sh-logo-blue.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&family=Inter:wght@400;500;600&family=IBM+Plex+Sans+Arabic:wght@400;600&display=swap" rel="stylesheet">
-<style>
-:root{color-scheme:light dark;
---navy:light-dark(#14233c,#0c1628);--navy2:light-dark(#1c3152,#132240);
---grey:light-dark(#eef1f4,#141b26);--bg:light-dark(#ffffff,#0f141d);
---ink:light-dark(#18202c,#e6eaf0);--mute:light-dark(#566173,#a3adbc);
---card:light-dark(#ffffff,#1a2230);--line:light-dark(#d9dee5,#2a3444);
---acc:#007bff;--acc-ink:light-dark(#0062cc,#6cb4ff);
---hd:'Oswald','Arial Narrow',sans-serif;--ar:'IBM Plex Sans Arabic',Tahoma,sans-serif}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:72px}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:var(--hd);font-weight:600;line-height:1.1;margin:0 0 .5em;letter-spacing:.01em}
-h2{font-size:clamp(30px,4vw,42px)}
-h3{font-size:22px;font-weight:500}
-p{margin:0 0 1em}
-a{color:var(--acc-ink)}
-a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
-.band{padding-block:clamp(48px,7vw,96px);padding-inline:max(5vw,16px)}
-.wrap{max-width:1180px;margin:0 auto}
-.dark{background:var(--navy);color:#eef2f7}
-.dark a{color:#8cc4ff}
-.alt{background:var(--grey)}
-.lede{color:var(--mute);max-width:60ch;font-size:17px}
-.dark .lede{color:#b9c4d4}
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
 
-/* nav */
-header{position:sticky;top:0;z-index:10;background:var(--navy);color:#fff;padding-inline:max(5vw,16px);border-bottom:1px solid #ffffff14}
-header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
-.logo{font-family:var(--hd);font-size:22px;color:#fff;text-decoration:none;letter-spacing:.02em}
-.logo b{color:var(--acc);font-weight:600}
-nav ul{display:flex;gap:28px;list-style:none;margin:0;padding:0}
-nav a{color:#dfe6ef;text-decoration:none;font-weight:500;font-size:15px;padding:10px 0}
-nav a:hover{color:#fff;box-shadow:inset 0 -2px var(--acc)}
-#menu{display:none;background:none;border:1px solid #ffffff40;color:#fff;border-radius:8px;width:44px;height:44px;font-size:20px;cursor:pointer}
-@media(max-width:760px){
- #menu{display:block}
- nav ul{display:none;position:absolute;left:0;right:0;top:64px;flex-direction:column;gap:0;background:var(--navy);padding:8px max(5vw,16px) 16px;border-bottom:3px solid var(--acc)}
- nav.open ul{display:flex}
- nav a{display:block;padding:14px 0;font-size:17px;border-bottom:1px solid #ffffff14}
-}
+    <title>إزاي تكتب اسكربت فيديو تعليمي</title>
+    <meta name="description" content="ازاي تكتب اسكريبت فيديو تعليمي، خطوة بخطوة.">
+    <link rel="canonical" href="https://shaabanahmed.com/blog/%D8%A7%D8%B2%D8%A7%D9%8A_%D8%AA%D9%83%D8%AA%D8%A8_%D8%A7%D8%B3%D9%83%D8%B1%D9%8A%D8%A8%D8%AA_%D9%81%D9%8A%D8%AF%D9%8A%D9%88_%D8%AA%D8%B9%D9%84%D9%8A%D9%85%D9%8A.html">
+    <link rel="icon" type="image/png" href="../assets/img/site-icon.png">
 
+    <!-- The preview shown when the page is shared -->
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Shaaban Ahmed">
+    <meta property="og:title" content="إزاي تكتب اسكربت فيديو تعليمي">
+    <meta property="og:description" content="ازاي تكتب اسكريبت فيديو تعليمي، خطوة بخطوة.">
+    <meta property="og:url" content="https://shaabanahmed.com/blog/%D8%A7%D8%B2%D8%A7%D9%8A_%D8%AA%D9%83%D8%AA%D8%A8_%D8%A7%D8%B3%D9%83%D8%B1%D9%8A%D8%A8%D8%AA_%D9%81%D9%8A%D8%AF%D9%8A%D9%88_%D8%AA%D8%B9%D9%84%D9%8A%D9%85%D9%8A.html">
+    <meta property="og:image" content="https://shaabanahmed.com/assets/img/blog/cover-how-to-script.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="627">
+    <meta name="twitter:card" content="summary_large_image">
 
-/* blog */
-nav a[aria-current]{color:#fff;box-shadow:inset 0 -2px var(--acc)}
-@media(max-width:760px){nav a[aria-current]{box-shadow:none;color:#8cc4ff}}
-body{min-height:100vh;display:flex;flex-direction:column}
-main{flex:1}
-/* post */
-.col{max-width:720px;margin:0 auto}
-.back{display:inline-block;padding:8px 0;font-weight:500;text-decoration:none}
-.back:hover{text-decoration:underline}
-.top{padding-block:clamp(24px,3.5vw,44px)}
-.ar{font-family:var(--ar);direction:rtl;text-align:right}
-.top h1{font-family:var(--ar);font-weight:600;letter-spacing:0;line-height:1.45;font-size:clamp(28px,4vw,40px);margin:12px 0 8px}
-.by{color:#b9c4d4;margin:0;font-size:16px}
-.read{padding-block:clamp(24px,4vw,48px) clamp(40px,5vw,64px)}
-.fig{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--line);background:#fff;margin:0 0 1.6em}
-article{font-size:18px;line-height:1.95}
-article p{margin:0 0 1.1em}
-article h2{font-family:var(--ar);font-weight:600;letter-spacing:0;line-height:1.5;font-size:clamp(23px,3vw,27px);margin:1.4em 0 .7em}
-article ol{margin:0 0 1.6em;padding:0;padding-inline-start:1.9em}
-article li{margin-bottom:1.1em;padding-inline-start:.35em}
-article li::marker{color:var(--acc-ink);font-weight:600}
-article a{text-underline-offset:4px}
-.end{background:var(--grey);border-radius:12px;padding:18px 22px}
-@media(max-width:600px){article{font-size:17px}}
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&amp;family=Inter:wght@400;500;600&amp;family=IBM+Plex+Sans+Arabic:wght@400;600&amp;display=swap">
 
-/* related posts */
-.rel{margin:2.2em 0 1em;padding-top:1.2em;border-top:1px solid var(--line)}
-.rel>h2{font-family:var(--ar);font-size:18px;font-weight:600;line-height:1.5;letter-spacing:0;margin:0 0 10px}
-.rel ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
-@media(max-width:620px){.rel ul{grid-template-columns:minmax(0,1fr);gap:12px}}
-.mini{position:relative;height:100%;min-height:96px;display:flex;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;box-shadow:0 1px 2px #14233c0a,0 6px 18px #14233c12;transition:transform .2s}
-.mini:hover{transform:translateY(-2px)}
-.mini .cover{position:absolute;inset-inline-start:0;top:0;width:156px;height:100%;border:0;object-fit:cover}
-.mini .txt{flex:1;margin-inline-start:156px;padding:8px 12px 9px}
-.mini time{display:block;font:12.5px/1.5 Inter,system-ui,sans-serif;color:var(--mute)}
-.rel[dir=rtl] .mini time,.rel[dir=rtl] .mini h3{text-align:right}
-.mini h3{font-family:var(--ar);font-size:14.5px;font-weight:600;line-height:1.5;letter-spacing:0;margin:1px 0 0}
-.mini h3 a{color:var(--ink);text-decoration:none}
-.mini h3 a::after{content:"";position:absolute;inset:0;border-radius:12px}
-.mini h3 a:focus-visible{outline:none}
-.mini h3 a:focus-visible::after{outline:3px solid var(--acc);outline-offset:-3px}
-.mini:hover h3 a{color:var(--acc-ink)}
-@media(max-width:350px){.mini .cover{width:120px}.mini .txt{margin-inline-start:120px}}
-@media(prefers-reduced-motion:reduce){.mini{transition:none}}
-/* end related */
-footer{background:#0a1322;color:#93a1b5;padding:22px max(5vw,16px);font-size:14px}
-footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
-footer a{color:#c8d1de;text-decoration:none;margin-left:18px}
-footer a:first-child{margin-left:0}
-</style>
-<style id="totop-css">
-#totop{position:fixed;right:20px;bottom:20px;z-index:50;width:44px;height:44px;border-radius:50%;border:0;background:#007bff;color:#fff;display:grid;place-items:center;cursor:pointer;box-shadow:0 6px 18px #0a132259;opacity:0;visibility:hidden;transform:translateY(8px);transition:opacity .2s,transform .2s,visibility .2s}
-#totop.show{opacity:1;visibility:visible;transform:none}
-#totop:hover{background:#0062cc}
-#totop:focus-visible{outline:3px solid #fff;outline-offset:2px;box-shadow:0 0 0 6px #007bff}
-#totop svg{width:20px;height:20px}
-footer{padding-right:calc(max(5vw,16px) + 64px)}
-@media(max-width:600px){footer{padding-bottom:84px}}
-@media(prefers-reduced-motion:reduce){#totop{transition:none}}
-</style>
-<!-- Global site tag (gtag.js) - Google Analytics -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-HDLQS746VY"></script>
-<script>
-window.dataLayer = window.dataLayer || [];
-function gtag(){dataLayer.push(arguments);}
-gtag('js', new Date());
-gtag('config', 'G-HDLQS746VY');
-</script>
-</head>
-<body>
+    <!-- Styles -->
+    <link rel="stylesheet" href="../assets/css/base.css">
+    <link rel="stylesheet" href="../assets/css/layout.css">
+    <link rel="stylesheet" href="../assets/css/components.css">
+    <link rel="stylesheet" href="../assets/css/blog.css">
 
-<header lang="en">
- <div class="wrap">
-  <a class="logo" href="../index.html#home">Shaaban <b>Ahmed</b></a>
-  <nav id="nav" aria-label="Main">
-   <button id="menu" aria-expanded="false" aria-controls="navlist" aria-label="Open menu">☰</button>
-   <ul id="navlist">
-    <li><a href="../index.html#home">Home</a></li>
-    <li><a href="../index.html#about">About</a></li>
-    <li><a href="../index.html#portfolio">Portfolio</a></li>
-    <li><a href="../index.html#contact">Contact</a></li>
-    <li><a href="../blog.html" aria-current="true">Blog</a></li>
-   </ul>
-  </nav>
- </div>
-</header>
+    <!-- Scripts -->
+    <script src="../assets/js/main.js" defer></script>
 
-<main>
-<section class="band dark top">
- <div class="col">
-  <a class="back" lang="en" dir="ltr" href="../blog.html">← Back to blog</a>
-  <div class="ar" dir="rtl">
-   <h1>ازاي تكتب اسكريبت فيديو تعليمي</h1>
-   <p class="by"><time datetime="2021-06-27">27 يونيو 2021</time> <b>بقلم</b> شعبان أحمد</p>
-  </div>
- </div>
-</section>
-<section class="band read">
- <div class="col">
-  <article class="ar" dir="rtl">
-<p>من أكتر الأسئلة اللي اتسألتها كمصمم تعليمي سواء من الـ SMEs أو من التيم: ازاي أكتب اسكربت، أنا مش عارف أكتب أو أقول ايه؟</p>
-<p>الحقيقة ان المشكلة فى كتابة الاسكربت مش هي هتقول ايه، ولكن هتقولها ازاي.. وعشان كده أول نصيحة بقولها لأي حد بيسألني السؤال ده "اكتب الكلام كأنك بتقوله لحد صاحبك أو زي ما بتكلمني دلوقتي، وبعدين نبقى نشوف هنعمل ايه"</p>
-<p>النصيحة دي فى حد ذاتها هتخليك تكتب، وممكن تكتشف إن كتابتك كويسة جداً وده شفته قبل كده، وممكن يكون فيه بعض الحاجات اللى محتاج تعرفها عشان تحسن كتابتك.. وفي كل الأحوال أي اسكربت هتكتبه لو شفته بعد فترة هيكون فيه تعديلات محتاج تعملها (مهما كنت برنس فى كتابة الاسكربت)..</p>
-<h2>بس بالاضافة للحاجة البسيطة دي، ايه الخطوات اللي ممكن تمشي عليها عشان تكتب اسكربت جيد؟</h2>
-<ol>
-<li>فى المجال التعليمي أنت المفروض عندك هدف = Objective لكل فيديو (آه لكل فيديو مش بس لكل وحدة أو chapter) وبالتالي أنت كل حاجة هتكتبها هدفها هو تحقيق الـ learning objective للفيديو ده. يبقى أول حاجة حدد الهدف التعليمي للفيديو.</li>
-<li>جمع ونظم المحتوى للفيديو، ممكن تكون أنت اللى بتبحث بنفسك عن المحتوى لكن غالباً بيكون فيه SME (خبير مادة تعليمية) بيديك المحتوى ده.. دورك هنا انك تقرأ المحتوى وتنظمه فى شكل نقاط او خطوات بحيث تكون عارف انك هتتكلم عن نقطة 1 وبعدين 2 وهكذا.</li>
-<li>مهم تعرف الـ structure لأي اسكربت: أي اسكربت بيكون مكون من مقدمة intro، ومحتوى body، وخاتمة closure.. بس خد الـ structure ده (تفصيلي أكتر وهيكون أحسن)</li>
-</ol>
-<img class="fig" src="../img/blog_script-structure.png" alt="Scriptwriting structure: Hook, Overview, Body, Summary, Closure" width="1249" height="512">
-<p>ده الـ structure اللي أنا شخصياً بمشي عليه ف كتابة أي اسكربت واللي بشرحه لأي حد بيسأل ازاي يكتب اسكربت وشفت منه نتائج كويسة جداً. تعالي بقى نشوف كل واحدة من دول بالمختصر المفيد.</p>
-<h2>عناصر/مكونات الاسكربت (Script Structure)</h2>
-<ol>
-<li><b>الـ Hook:</b> دي أول جملة بتتقال فى الاسكربت وهي اللى بتشد انتباه المستمع وتخليه يكمل أو ميكملش، وممكن تكون سؤال، اقتباس quote، قصة صغيرة جداً، أو معلومة غريبة (بس عن الموضوع مش أي حاجة وخلاص عشان بشوف ده كتير).</li>
-<li><b>الـ overview:</b> هنا أنت بتقول بشكل سريع الفيديو ده عبارة عن ايه.. أنت بتقدم للموضوع، الفيديو بيتكلم عن ايه وأنا كمتعلم هستفيد منه ايه. ممكن بطريقة مباشرة أو غير مباشرة. وخلي بالك أنت ممكن تكون عملت ده بشكل كافي مع الـ hook لو كانت قصة أو معلومة طويلة شويه، ففي الحالة دي مش هيكون فيه داعي تطول فيها (جملة تنقل بيها للمحتوى وخلاص).</li>
-<li><b>الـ body:</b> ده جزء المحتوى أو المعلومات واللى هو أهم جزء من ناحية الـ learning لأن مش هينفع تعمل hook و overview جامدة، وفى الآخر ميكونش فيه محتوى يفيد المتعلم.. هنا طريقتك فى الكتابة بتعتمد على نوع المحتوى نفسه، فممكن تكون بتعلم خطوات حل المشكلات مثلاً فأنت هنا هتتكلم عن الخطوات كلها كمقدمة وبعدين تمسك نقطة نقطة وتتكلم فيها.. ممكن برضه تبقى case study داخل الفيديو وأنت بتقولها كلها وبعدين تـ reflect على خطوات حل المشكلات.. ممكن يكون كلام سردي مفيش نقاط محددة وده غالباً مع موضوع نظري اوي بتوضحه للمتعلم عشان يبدأ يغير تفكيره.. <br> <br> أياً كان الموضوع أنت هنا بتقسم المحتوى نفسه لمجموعة نقاط أو أفكار رئيسية وبتبدأ تتكلم عن كل نقطة. فيه هنا بعض الـ sequence methods اللي الناس بتستخدمها لكن انا مش حابب اتكلم عنها عشان عمري ما استخدمتها ومش بفضلها، أنا بفضل اني أقرأ المحتوى واشوف أنا ممكن أوصله ازاي بأبسط طريقة.</li>
-<li><b>الـ summary:</b> هنا أنت بتلخص اللى اتقال فى الفيديو (ده لو كان الفيديو طويل أو بتكتب مقال) لكن في الفيديوهات اللى 5 دقايق تقريباً ممكن متكتبش ملخص، وتنقل علطول للخاتمة.. الملخص مفيهوش كلام كتير انت بس بتقول أنك اتكلمت عن 123.. أو فى الفيديو ده أنت اتعلمت كذا كذا..</li>
-<li><b>الـ closure:</b> من وجهة نظري، الخاتمة هي أكتر حاجة بتعلق فى ذهن المشاهد أو المتعلم. وده لأنها آخر جزء فى الفيديو ومنها هعرف كمتعلم أنا محتاج أعمل ايه بالظبط، أو ايه اللى أنا محتاج أعيد التفكير فيه.. برضه هنا أنت ممكن تضيف <b>CTA=Call To Action</b> يعني حاجة المتعلم يعملها (مش like و subscribe لو سمحت) أنت بتقوله حاجة يعملها تفيده. مثلا ممكن تقوله فيه template حمله وطبق اللى اتعلمته، أو هات ورقة وقلم وفكر هتعمل ايه دلوقتي، أو اقرأ المقال أو الكتاب الفلاني أو شوف كورس كذا عشان تعرف معلومات أكتر عن الموضوع... الأفكار كتير هنا.. وبرضه مش شرط يكون فيه CTA فى الفيديو التعليمي.</li>
-</ol>
-<p class="end">ده كده الـ structure اللى تقدر تمشي عليه فى كتابة أي اسكربت.. وبرضه تقدر تستخدمه فى كتابة المقالات، لكن زي ما قلت "قبل ما تكتب حدد الـ objective ونظم المحتوى".. ودلوقتي عايزك تجيب اسكربت كتبته من فترة تطبق عليه الخطوات دي، ولو تقدر تشارك معايا الاسكربت قبل وبعد هكون سعيد جداً بده.. أتمنى يكون المقال مفيد، وشكرا أنك وصلت لحد هنا..</p>
-  </article>
-  <section class="rel" lang="ar" dir="rtl">
-  <h2>مقالات ذات صلة</h2>
-  <ul>
-   <li><div class="mini">
-    <img loading="lazy" class="cover" style="object-position:100% 50%" src="../img/blog_whyscript.jpg" alt="" width="1200" height="627">
-    <div class="txt">
-     <time lang="en" dir="ltr" datetime="2021-07-06">6 July 2021</time>
-     <h3 dir="rtl"><a href="../blog/%D8%A3%D9%87%D9%85%D9%8A%D8%A9_%D9%83%D8%AA%D8%A7%D8%A8%D8%A9_%D8%A7%D8%B3%D9%83%D8%B1%D9%8A%D8%A8%D8%AA%20_%D9%84%D9%84%D9%83%D9%88%D8%B1%D8%B3%D8%A7%D8%AA_%D8%A7%D9%84%D8%A3%D9%88%D9%86%D9%84%D8%A7%D9%8A%D9%86.html">أهمية كتابة اسكريبت للكورسات الأونلاين</a></h3>
-    </div>
-   </div></li>
-   <li><div class="mini">
-    <img loading="lazy" class="cover" style="object-position:85% 50%" src="../img/blog_objectives.jpg" alt="" width="1200" height="627">
-    <div class="txt">
-     <time lang="en" dir="ltr" datetime="2021-08-11">11 August 2021</time>
-     <h3 dir="rtl"><a href="../blog/learning-objectives-guide.html">الأهداف التعليمية؛ ما هي، أهميتها، وكيف تكتبها؟</a></h3>
-    </div>
-   </div></li>
-  </ul>
-  </section>
-  <a class="back" lang="en" dir="ltr" href="../blog.html">← Back to blog</a>
- </div>
-</section>
-</main>
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-HDLQS746VY"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-HDLQS746VY');
+    </script>
+  </head>
+  <body>
+    <!-- MENU: the same on every page. See README, "Change the menu or footer". -->
+    <header class="site-header" lang="en">
+      <div class="container site-header__inner">
+        <a class="site-logo" href="../index.html#home">Shaaban <b>Ahmed</b></a>
+        <nav class="site-nav" aria-label="Main">
+          <button class="site-nav__button" type="button" aria-expanded="false" aria-controls="menu-list" aria-label="Open menu">☰</button>
+          <ul class="site-nav__list" id="menu-list">
+            <li><a href="../index.html#home">Home</a></li>
+            <li><a href="../index.html#about">About</a></li>
+            <li><a href="../index.html#portfolio">Portfolio</a></li>
+            <li><a href="../index.html#contact">Contact</a></li>
+            <li><a href="../blog.html" aria-current="true">Blog</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <!-- END MENU -->
 
-<footer lang="en">
- <div class="wrap">
-  <span>© 2027 Shaaban Ahmed</span>
-  <span><a href="../index.html#portfolio">Portfolio</a><a href="../index.html#contact">Contact</a><a href="../blog.html">Blog</a></span>
- </div>
-</footer>
+    <main>
+      <section class="section section--dark article-header">
+        <div class="container container--narrow">
+          <a class="back-link" lang="en" dir="ltr" href="../blog.html">← Back to blog</a>
+          <div class="article-header__text" dir="rtl">
+            <h1>ازاي تكتب اسكريبت فيديو تعليمي</h1>
+            <p class="article-header__byline"><time datetime="2021-06-27">27 يونيو 2021</time> <b>بقلم</b> شعبان أحمد</p>
+          </div>
+        </div>
+      </section>
 
-<script>
-{
-const nav=document.getElementById('nav'),btn=document.getElementById('menu');
-btn.addEventListener('click',()=>{const o=nav.classList.toggle('open');btn.setAttribute('aria-expanded',o);btn.textContent=o?'✕':'☰'});
-}
-</script>
-<button type="button" id="totop" aria-label="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
-<script>(()=>{const b=document.getElementById('totop');const f=()=>b.classList.toggle('show',scrollY>600);addEventListener('scroll',f,{passive:true});f();
-b.addEventListener('click',()=>{const r=matchMedia('(prefers-reduced-motion: reduce)').matches;scrollTo({top:0,behavior:r?'auto':'smooth'});const t=document.querySelector('header a, a, button');if(t)t.focus({preventScroll:true})})})();</script>
-</body>
+      <section class="section article-section">
+        <div class="container container--narrow">
+          <article class="article" dir="rtl">
+            <p>من أكتر الأسئلة اللي اتسألتها كمصمم تعليمي سواء من الـ SMEs أو من التيم: ازاي أكتب اسكربت، أنا مش عارف أكتب أو أقول ايه؟</p>
+            <p>الحقيقة ان المشكلة فى كتابة الاسكربت مش هي هتقول ايه، ولكن هتقولها ازاي.. وعشان كده أول نصيحة بقولها لأي حد بيسألني السؤال ده "اكتب الكلام كأنك بتقوله لحد صاحبك أو زي ما بتكلمني دلوقتي، وبعدين نبقى نشوف هنعمل ايه"</p>
+            <p>النصيحة دي فى حد ذاتها هتخليك تكتب، وممكن تكتشف إن كتابتك كويسة جداً وده شفته قبل كده، وممكن يكون فيه بعض الحاجات اللى محتاج تعرفها عشان تحسن كتابتك.. وفي كل الأحوال أي اسكربت هتكتبه لو شفته بعد فترة هيكون فيه تعديلات محتاج تعملها (مهما كنت برنس فى كتابة الاسكربت)..</p>
+            <h2>بس بالاضافة للحاجة البسيطة دي، ايه الخطوات اللي ممكن تمشي عليها عشان تكتب اسكربت جيد؟</h2>
+            <ol>
+              <li>فى المجال التعليمي أنت المفروض عندك هدف = Objective لكل فيديو (آه لكل فيديو مش بس لكل وحدة أو chapter) وبالتالي أنت كل حاجة هتكتبها هدفها هو تحقيق الـ learning objective للفيديو ده. يبقى أول حاجة حدد الهدف التعليمي للفيديو.</li>
+              <li>جمع ونظم المحتوى للفيديو، ممكن تكون أنت اللى بتبحث بنفسك عن المحتوى لكن غالباً بيكون فيه SME (خبير مادة تعليمية) بيديك المحتوى ده.. دورك هنا انك تقرأ المحتوى وتنظمه فى شكل نقاط او خطوات بحيث تكون عارف انك هتتكلم عن نقطة 1 وبعدين 2 وهكذا.</li>
+              <li>مهم تعرف الـ structure لأي اسكربت: أي اسكربت بيكون مكون من مقدمة intro، ومحتوى body، وخاتمة closure.. بس خد الـ structure ده (تفصيلي أكتر وهيكون أحسن)</li>
+            </ol>
+            <img class="article__image" src="../assets/img/blog/script-structure.png" alt="Scriptwriting structure: Hook, Overview, Body, Summary, Closure" width="1249" height="512">
+            <p>ده الـ structure اللي أنا شخصياً بمشي عليه ف كتابة أي اسكربت واللي بشرحه لأي حد بيسأل ازاي يكتب اسكربت وشفت منه نتائج كويسة جداً. تعالي بقى نشوف كل واحدة من دول بالمختصر المفيد.</p>
+            <h2>عناصر/مكونات الاسكربت (Script Structure)</h2>
+            <ol>
+              <li><b>الـ Hook:</b> دي أول جملة بتتقال فى الاسكربت وهي اللى بتشد انتباه المستمع وتخليه يكمل أو ميكملش، وممكن تكون سؤال، اقتباس quote، قصة صغيرة جداً، أو معلومة غريبة (بس عن الموضوع مش أي حاجة وخلاص عشان بشوف ده كتير).</li>
+              <li><b>الـ overview:</b> هنا أنت بتقول بشكل سريع الفيديو ده عبارة عن ايه.. أنت بتقدم للموضوع، الفيديو بيتكلم عن ايه وأنا كمتعلم هستفيد منه ايه. ممكن بطريقة مباشرة أو غير مباشرة. وخلي بالك أنت ممكن تكون عملت ده بشكل كافي مع الـ hook لو كانت قصة أو معلومة طويلة شويه، ففي الحالة دي مش هيكون فيه داعي تطول فيها (جملة تنقل بيها للمحتوى وخلاص).</li>
+              <li><b>الـ body:</b> ده جزء المحتوى أو المعلومات واللى هو أهم جزء من ناحية الـ learning لأن مش هينفع تعمل hook و overview جامدة، وفى الآخر ميكونش فيه محتوى يفيد المتعلم.. هنا طريقتك فى الكتابة بتعتمد على نوع المحتوى نفسه، فممكن تكون بتعلم خطوات حل المشكلات مثلاً فأنت هنا هتتكلم عن الخطوات كلها كمقدمة وبعدين تمسك نقطة نقطة وتتكلم فيها.. ممكن برضه تبقى case study داخل الفيديو وأنت بتقولها كلها وبعدين تـ reflect على خطوات حل المشكلات.. ممكن يكون كلام سردي مفيش نقاط محددة وده غالباً مع موضوع نظري اوي بتوضحه للمتعلم عشان يبدأ يغير تفكيره.. <br> <br> أياً كان الموضوع أنت هنا بتقسم المحتوى نفسه لمجموعة نقاط أو أفكار رئيسية وبتبدأ تتكلم عن كل نقطة. فيه هنا بعض الـ sequence methods اللي الناس بتستخدمها لكن انا مش حابب اتكلم عنها عشان عمري ما استخدمتها ومش بفضلها، أنا بفضل اني أقرأ المحتوى واشوف أنا ممكن أوصله ازاي بأبسط طريقة.</li>
+              <li><b>الـ summary:</b> هنا أنت بتلخص اللى اتقال فى الفيديو (ده لو كان الفيديو طويل أو بتكتب مقال) لكن في الفيديوهات اللى 5 دقايق تقريباً ممكن متكتبش ملخص، وتنقل علطول للخاتمة.. الملخص مفيهوش كلام كتير انت بس بتقول أنك اتكلمت عن 123.. أو فى الفيديو ده أنت اتعلمت كذا كذا..</li>
+              <li><b>الـ closure:</b> من وجهة نظري، الخاتمة هي أكتر حاجة بتعلق فى ذهن المشاهد أو المتعلم. وده لأنها آخر جزء فى الفيديو ومنها هعرف كمتعلم أنا محتاج أعمل ايه بالظبط، أو ايه اللى أنا محتاج أعيد التفكير فيه.. برضه هنا أنت ممكن تضيف <b>CTA=Call To Action</b> يعني حاجة المتعلم يعملها (مش like و subscribe لو سمحت) أنت بتقوله حاجة يعملها تفيده. مثلا ممكن تقوله فيه template حمله وطبق اللى اتعلمته، أو هات ورقة وقلم وفكر هتعمل ايه دلوقتي، أو اقرأ المقال أو الكتاب الفلاني أو شوف كورس كذا عشان تعرف معلومات أكتر عن الموضوع... الأفكار كتير هنا.. وبرضه مش شرط يكون فيه CTA فى الفيديو التعليمي.</li>
+            </ol>
+            <p class="callout">ده كده الـ structure اللى تقدر تمشي عليه فى كتابة أي اسكربت.. وبرضه تقدر تستخدمه فى كتابة المقالات، لكن زي ما قلت "قبل ما تكتب حدد الـ objective ونظم المحتوى".. ودلوقتي عايزك تجيب اسكربت كتبته من فترة تطبق عليه الخطوات دي، ولو تقدر تشارك معايا الاسكربت قبل وبعد هكون سعيد جداً بده.. أتمنى يكون المقال مفيد، وشكرا أنك وصلت لحد هنا..</p>
+          </article>
+          <section class="related" lang="ar" dir="rtl">
+            <h2>مقالات ذات صلة</h2>
+            <ul>
+              <li>
+                <div class="card related-card">
+                  <img class="related-card__cover" loading="lazy" style="object-position: 100% 50%" src="../assets/img/blog/cover-why-script.jpg" alt="" width="1200" height="627">
+                  <div class="related-card__body">
+                    <time lang="en" dir="ltr" datetime="2021-07-06">6 July 2021</time>
+                    <h3><a href="%D8%A3%D9%87%D9%85%D9%8A%D8%A9_%D9%83%D8%AA%D8%A7%D8%A8%D8%A9_%D8%A7%D8%B3%D9%83%D8%B1%D9%8A%D8%A8%D8%AA%20_%D9%84%D9%84%D9%83%D9%88%D8%B1%D8%B3%D8%A7%D8%AA_%D8%A7%D9%84%D8%A3%D9%88%D9%86%D9%84%D8%A7%D9%8A%D9%86.html">أهمية كتابة اسكريبت للكورسات الأونلاين</a></h3>
+                  </div>
+                </div>
+              </li>
+              <li>
+                <div class="card related-card">
+                  <img class="related-card__cover" loading="lazy" style="object-position: 85% 50%" src="../assets/img/blog/cover-objectives.jpg" alt="" width="1200" height="627">
+                  <div class="related-card__body">
+                    <time lang="en" dir="ltr" datetime="2021-08-11">11 August 2021</time>
+                    <h3><a href="learning-objectives-guide.html">الأهداف التعليمية؛ ما هي، أهميتها، وكيف تكتبها؟</a></h3>
+                  </div>
+                </div>
+              </li>
+            </ul>
+          </section>
+          <a class="back-link" lang="en" dir="ltr" href="../blog.html">← Back to blog</a>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER: the same on every page. See README, "Change the menu or footer". -->
+    <footer class="site-footer" lang="en">
+      <div class="container site-footer__inner">
+        <span>© 2027 Shaaban Ahmed</span>
+        <span><a href="../index.html#portfolio">Portfolio</a><a href="../index.html#contact">Contact</a><a href="../blog.html">Blog</a></span>
+      </div>
+    </footer>
+
+    <button class="back-to-top" type="button" aria-label="Back to top" lang="en">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7" /></svg>
+    </button>
+    <!-- END FOOTER -->
+  </body>
 </html>

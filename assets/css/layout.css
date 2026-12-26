@@ -1,0 +1,229 @@
+/* ==========================================================================
+   LAYOUT
+   The parts around the content: page, sections, menu, footer.
+   Every page loads this file.
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   Page: keeps the footer at the bottom of short pages
+   -------------------------------------------------------------------------- */
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main {
+  flex: 1;
+}
+
+/* --------------------------------------------------------------------------
+   Sections: full-width bands with a centred container inside
+   -------------------------------------------------------------------------- */
+.section {
+  padding-block: var(--space-section);
+  padding-inline: var(--space-side);
+}
+
+.section--grey {
+  background: var(--color-section-grey);
+}
+
+.section--dark {
+  background: var(--color-navy);
+  color: var(--color-on-dark);
+}
+
+/* :where() keeps this rule weak, so buttons and cards can set their own colour */
+:where(.section--dark) a {
+  color: var(--color-on-dark-link);
+}
+
+.container {
+  width: 100%;
+  max-width: var(--width-page);
+  margin: 0 auto;
+}
+
+.container--narrow {
+  max-width: var(--width-article);
+}
+
+/* --------------------------------------------------------------------------
+   Header and menu
+   -------------------------------------------------------------------------- */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  padding-inline: var(--space-side);
+  border-bottom: 1px solid #ffffff14;
+  background: var(--color-navy);
+  color: #fff;
+}
+
+.site-header__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: var(--height-menu);
+}
+
+.site-logo {
+  color: #fff;
+  font-family: var(--font-heading);
+  font-size: 22px;
+  letter-spacing: 0.02em;
+  text-decoration: none;
+}
+
+.site-logo b {
+  color: var(--color-accent);
+  font-weight: 600;
+}
+
+.site-nav__list {
+  display: flex;
+  gap: 28px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.site-nav a {
+  padding: 10px 0;
+  color: #dfe6ef;
+  font-size: 15px;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.site-nav a:hover,
+.site-nav a[aria-current] {
+  color: #fff;
+  box-shadow: inset 0 -2px var(--color-accent);
+}
+
+.site-nav__button {
+  display: none; /* shown on phones only, see below */
+  width: 44px;
+  height: 44px;
+  border: 1px solid #ffffff40;
+  border-radius: 8px;
+  background: none;
+  color: #fff;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+@media (max-width: 760px) {
+  .site-nav__button {
+    display: block;
+  }
+
+  .site-nav__list {
+    display: none;
+    position: absolute;
+    top: var(--height-menu);
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    gap: 0;
+    padding: 8px var(--space-side) 16px;
+    border-bottom: 3px solid var(--color-accent);
+    background: var(--color-navy);
+  }
+
+  /* main.js adds "is-open" when the menu button is pressed */
+  .site-nav.is-open .site-nav__list {
+    display: flex;
+  }
+
+  .site-nav a {
+    display: block;
+    padding: 14px 0;
+    border-bottom: 1px solid #ffffff14;
+    font-size: 17px;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Footer
+   -------------------------------------------------------------------------- */
+.site-footer {
+  padding: 22px var(--space-side);
+  padding-right: calc(var(--space-side) + 64px); /* room for the up button */
+  background: var(--color-footer);
+  color: var(--color-on-dark-faint);
+  font-size: 14px;
+}
+
+.site-footer__inner {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.site-footer a {
+  margin-left: 18px;
+  color: #c8d1de;
+  text-decoration: none;
+}
+
+.site-footer a:first-child {
+  margin-left: 0;
+}
+
+@media (max-width: 600px) {
+  .site-footer {
+    padding-bottom: 84px;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Up button: main.js adds "is-visible" after some scrolling
+   -------------------------------------------------------------------------- */
+.back-to-top {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 50;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border: 0;
+  border-radius: 50%;
+  background: var(--color-accent);
+  box-shadow: 0 6px 18px #0a132259;
+  color: #fff;
+  cursor: pointer;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(8px);
+  transition:
+    opacity 0.2s,
+    transform 0.2s,
+    visibility 0.2s;
+}
+
+.back-to-top.is-visible {
+  opacity: 1;
+  visibility: visible;
+  transform: none;
+}
+
+.back-to-top:hover {
+  background: var(--color-accent-dark);
+}
+
+.back-to-top:focus-visible {
+  outline: 3px solid #fff;
+  box-shadow: 0 0 0 6px var(--color-accent);
+}
+
+.back-to-top svg {
+  width: 20px;
+  height: 20px;
+}
