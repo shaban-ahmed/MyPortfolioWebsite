@@ -176,6 +176,8 @@ footer{padding-right:calc(max(5vw,16px) + 64px)}
 @media(prefers-reduced-motion:reduce){#totop{transition:none}}
 #sent.ok{color:light-dark(#137a3a,#7fd9a0);font-weight:600}#sent.err{color:light-dark(#b3261e,#ff9a92);font-weight:600}
 </style>
+<style id="contacticons">.links li{display:flex;align-items:center;gap:12px}.links .cic{flex:none;display:inline-flex;color:#a9d1ff}.sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}</style>
+<style id="layout26">.wkp{display:block}@media(max-width:700px){.hero .wrap{text-align:center}.hero .me{justify-self:center}.hero .line{margin-inline:auto}.hero .btns{justify-content:center;flex-wrap:nowrap;gap:10px}.hero .btns .btn{padding:0 16px;white-space:nowrap}}@media(min-width:701px) and (max-width:1024px){.hero .wrap{grid-template-columns:minmax(0,1fr) clamp(200px,30vw,360px)}.hero .me{order:0;max-width:100%;justify-self:end}}@supports (font-size:1cqi){@media(min-width:701px) and (max-width:1024px){.hero .wrap>div{container-type:inline-size}.hero h1{white-space:nowrap;font-size:min(64px,10.6cqi)}}}@media(max-width:980px){.about .wrap{grid-template-columns:minmax(0,1fr)}.about .wk{aspect-ratio:3/2;object-position:50% 50%}}</style>
 <!-- Global site tag (gtag.js) - Google Analytics -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-HDLQS746VY"></script>
 <script>
@@ -209,7 +211,7 @@ gtag('config', 'G-HDLQS746VY');
   <div>
    <p class="hi">Hi, I'm Shaaban Ahmed</p>
    <h1>Instructional Designer</h1>
-   <p class="line">I build branching scenarios and simulations, and measure their impact with xAPI data.</p>
+   <p class="line">I build branching scenarios and simulations, and measure their impact&nbsp;with&nbsp;xAPI&nbsp;data.</p>
    <div class="btns">
     <a class="btn p" href="#portfolio">See case studies</a>
     <a class="btn s" href="#contact">Get in touch</a>
@@ -230,7 +232,7 @@ gtag('config', 'G-HDLQS746VY');
 
 <section id="about" class="band alt about">
  <div class="wrap">
-  <img class="wk" src="about.jpg" alt="Shaaban at a flip chart, explaining a task analysis table with tasks, objectives and evaluation during a training session" width="670" height="670">
+  <picture class="wkp"><source media="(max-width: 980px)" srcset="about_wide.jpg" width="840" height="560"><img class="wk" src="about.jpg" alt="Shaaban at a flip chart, explaining a task analysis table with tasks, objectives and evaluation during a training session" width="670" height="670"></picture>
   <div class="txt">
    <h2>About me</h2>
    <p>I'm an instructional designer who builds branching scenarios and simulations, and measures what changes. Since 2019, I've designed and developed learning in Arabic and English for organisations across the Middle East and Europe, from global companies, NGOs and government programs to leaders in finance and real estate.</p>
@@ -259,9 +261,9 @@ gtag('config', 'G-HDLQS746VY');
    <h2>Contact</h2>
    <p class="lede">Planning a scenario, a simulation or an xAPI rollout? Tell me what people need to do differently, and we'll start there.</p>
    <ul class="links">
-    <li><b>Email</b><a href="mailto:contact@shaabanahmed.com">contact@shaabanahmed.com</a></li>
-    <li><b>LinkedIn</b><a href="https://www.linkedin.com/in/shaaban-ahmed" target="_blank" rel="noopener">linkedin.com/in/shaaban-ahmed</a></li>
-    <li><b>Based in</b>Cairo, Egypt · working remotely</li>
+    <li><span class="cic"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span class="sr">Email: </span></span><a href="mailto:contact@shaabanahmed.com">contact@shaabanahmed.com</a></li>
+    <li><span class="cic"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 11v5.5"/><path d="M8 7.6v.01"/><path d="M12 16.5V11"/><path d="M12 13.5a2.5 2.5 0 0 1 5 0v3"/></svg><span class="sr">LinkedIn: </span></span><a href="https://www.linkedin.com/in/shaaban-ahmed" target="_blank" rel="noopener">linkedin.com/in/shaaban-ahmed</a></li>
+    <li><span class="cic"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 21s-7-6.2-7-11a7 7 0 1 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span class="sr">Location: </span></span>Cairo, Egypt · working remotely</li>
    </ul>
   </div>
   <form id="form" action="https://formspree.io/f/xjvjeqrp" method="POST">
@@ -296,7 +298,7 @@ const leads=[
   p:"Leaders knew the competency model. The client needed to see them act on it.",
   d:"Every decision traces back to a behaviour the client cares about, for managers and unit leaders.",
   m:"Every choice moves a score, and each simulation ends with a report the learner can act on.",
-  r:"Instructional design and scoring logic. Build by the team."},
+  r:"Instructional design and scoring logic. Built by the team."},
  {slug:"xapi-at-scale",img:"lead_xapi_hd.png",full:"lead_xapi_full.png",alt:"xAPI Statement Generator form and the statement it generates, with dummy values",tag:"Case study 2 · Financial-sector training academy · 2026",t:"xAPI at scale: 200+ custom statements mapped to a competency framework",
   p:"The client wanted to know which competencies each learner practised, not just who finished.",
   d:"A statement generator and a validator I built with AI, so no developer typed JSON by hand.",
@@ -338,5 +340,6 @@ finally{btn.disabled=false}});
 <button type="button" id="totop" aria-label="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
 <script>(()=>{const b=document.getElementById('totop');const f=()=>b.classList.toggle('show',scrollY>600);addEventListener('scroll',f,{passive:true});f();
 b.addEventListener('click',()=>{const r=matchMedia('(prefers-reduced-motion: reduce)').matches;scrollTo({top:0,behavior:r?'auto':'smooth'});const t=document.querySelector('header a, a, button');if(t)t.focus({preventScroll:true})})})();</script>
+<script id="statsbars">(function(){var b=document.querySelector(".stats");if(!b)return;function f(){var s=b.querySelectorAll("span");for(var i=0;i<s.length;i++){s[i].style.borderRightColor="";var n=s[i+1];if(n&&n.offsetTop>s[i].offsetTop+2)s[i].style.borderRightColor="transparent";}}f();addEventListener("resize",f);if(document.fonts)document.fonts.ready.then(f);})();</script>
 </body>
 </html>
