@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>xAPI at scale · Shaaban Ahmed</title>
+    <meta name="description" content="Case study: 200+ custom xAPI statements mapped to a competency framework, with a statement generator, validators and LRS testing.">
+    <link rel="canonical" href="https://shaabanahmed.com/portfolio/xapi-at-scale/">
+    <link rel="icon" type="image/png" href="../../assets/img/site-icon.png">
+
+    <!-- The preview shown when the page is shared -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Shaaban Ahmed">
+    <meta property="og:title" content="xAPI at scale · Shaaban Ahmed">
+    <meta property="og:description" content="Case study: 200+ custom xAPI statements mapped to a competency framework, with a statement generator, validators and LRS testing.">
+    <meta property="og:url" content="https://shaabanahmed.com/portfolio/xapi-at-scale/">
+    <meta property="og:image" content="https://shaabanahmed.com/assets/img/home/case-xapi.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="746">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&amp;family=Inter:wght@400;500;600&amp;display=swap">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="../../assets/css/base.css">
+    <link rel="stylesheet" href="../../assets/css/layout.css">
+    <link rel="stylesheet" href="../../assets/css/components.css">
+    <link rel="stylesheet" href="../../assets/css/case-study.css">
+
+    <!-- Scripts -->
+    <script src="../../assets/js/main.js" defer></script>
+    <script src="../../assets/js/demo-video.js" defer></script>
+
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-HDLQS746VY"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-HDLQS746VY');
+    </script>
+  </head>
+  <body>
+    <!-- MENU: the same on every page. See README, "Change the menu or footer". -->
+    <header class="site-header">
+      <div class="container site-header__inner">
+        <a class="site-logo" href="../../index.html#home">Shaaban <b>Ahmed</b></a>
+        <nav class="site-nav" aria-label="Main">
+          <button class="site-nav__button" type="button" aria-expanded="false" aria-controls="menu-list" aria-label="Open menu">☰</button>
+          <ul class="site-nav__list" id="menu-list">
+            <li><a href="../../index.html#home">Home</a></li>
+            <li><a href="../../index.html#about">About</a></li>
+            <li><a href="../../index.html#portfolio" aria-current="true">Portfolio</a></li>
+            <li><a href="../../index.html#contact">Contact</a></li>
+            <li><a href="../../blog.html">Blog</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <!-- END MENU -->
+
+    <main>
+      <section class="section section--dark" id="top">
+        <div class="container">
+          <p class="breadcrumb"><a href="../../index.html#portfolio">← Portfolio</a> · Case study 2 of 3</p>
+          <div class="case-header case-header--video">
+            <div>
+              <h1>xAPI at scale: 200+ custom statements mapped to a competency framework</h1>
+              <ul class="case-header__facts">
+                <li><b>Sector</b>Financial-sector training academy</li>
+                <li><b>Year</b>2026</li>
+                <li><b>Scope</b>4 certificate programs · 6 hours · 200+ learning items</li>
+              </ul>
+              <div class="skill-list">
+                <span>xAPI implementation</span>
+                <span>Tools built with AI</span>
+                <span>Quality lead</span>
+              </div>
+            </div>
+            <video class="screenshot screenshot--on-dark screenshot--raised" src="img/demo.mp4" poster="img/poster.png" width="1880" height="1176" muted loop playsinline preload="auto" aria-label="Screen recording of the xAPI Statement Generator with dummy data: the fields are filled in, the statement is generated, and the Copy button shows copied."></video>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container side-heading">
+          <h2>The problem</h2>
+          <div>
+            <p class="key-message">The client didn't want to know who finished. They wanted to know which competencies each learner practised.</p>
+            <p>Their data strategy required every learning item, whether a video, an activity or an assessment, to send its own xAPI statement, linked to the item's code and to the competency it builds: the competency code, its description and the assessment criterion.</p>
+            <p>That meant 200+ hand-built statements across four programs, written by several developers in Articulate Storyline. One wrong field and the item disappears from the client's competency reports. Writing JSON by hand at that scale was slow and error-prone.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--grey">
+        <div class="container side-heading">
+          <h2>My role</h2>
+          <div class="role-grid">
+            <div class="card role-card role-card--mine">
+              <h3>What I did</h3>
+              <ul>
+                <li>Turned the client's data strategy into a statement specification</li>
+                <li>Built a statement generator and a validator for each program, with AI</li>
+                <li>Onboarded the developers on the tools and the rules</li>
+                <li>Tested every package end to end in the LRS and the LMS</li>
+                <li>Diagnosed reporting issues with the client and wrote the fix plan</li>
+                <li>Official quality lead, and project lead inside the team</li>
+              </ul>
+            </div>
+            <div class="card role-card">
+              <h3>What the team did</h3>
+              <ul>
+                <li>Built the courses in Articulate Storyline</li>
+                <li>Added the generated statements to the course triggers</li>
+              </ul>
+              <p class="detail">Filmed and motion video came from production partners.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <h2>How it works</h2>
+          <p class="intro">A pipeline that takes a statement from the client's data strategy to a verified record in the LRS, without anyone typing JSON by hand.</p>
+          <ol class="process">
+            <li><b>Data strategy</b>The client's rules: verbs, codes, competency fields</li>
+            <li><b>Statement spec</b>One agreed format for all 200+ items</li>
+            <li><b>Generator</b>Developers fill a form and copy a ready statement</li>
+            <li><b>Storyline trigger</b>The statement goes into the course</li>
+            <li><b>Validator</b>Each program checked against the spec and item codes</li>
+            <li><b>LRS + LMS test</b>Every package tested end to end</li>
+          </ol>
+          <div class="gallery">
+            <figure>
+              <img class="screenshot" src="img/g-gen.png" alt="Generated xAPI statement with dummy values and the copied confirmation" width="1200" height="784" loading="lazy">
+              <figcaption><b>Statement Generator.</b> A form built with AI: choose the verb, enter the item and competency, copy the statement.</figcaption>
+            </figure>
+            <figure>
+              <img class="screenshot" src="img/g-val.png" alt="Validator showing one error: a wrong learning object code, with the expected and received values" width="1200" height="784" loading="lazy">
+              <figcaption><b>Validator.</b> One for each program: it checks every field against the spec, flags what's wrong, and shows the correct value.</figcaption>
+            </figure>
+            <figure>
+              <img class="screenshot" src="img/g-lrs.png" alt="LRS statement list with dummy data: verb, item code, time and competency code for each statement" width="1200" height="784" loading="lazy">
+              <figcaption><b>LRS check.</b> Every package tested in the LRS, with Storyline's default statements filtered out and the statement viewer set up to read clearly.</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--grey">
+        <div class="container">
+          <h2>What each statement carries</h2>
+          <p class="intro">Every statement answers three questions: who, did what, and to what, inside which competency.</p>
+          <div class="two-columns">
+            <div class="measure-grid measure-grid--stacked">
+              <div class="card measure-card">
+                <span class="measure-card__label">Who and did what</span>
+                <h3>Four verbs</h3>
+                <ul>
+                  <li>watched, for videos</li>
+                  <li>completed, for activities and screens</li>
+                  <li>passed or failed, for assessments</li>
+                </ul>
+              </div>
+              <div class="card measure-card">
+                <span class="measure-card__label">To what</span>
+                <h3>The learning item</h3>
+                <ul>
+                  <li>A unique item code for each of the 200+ items</li>
+                  <li>The item's name</li>
+                </ul>
+              </div>
+              <div class="card measure-card">
+                <span class="measure-card__label">Inside which competency</span>
+                <h3>The client's framework</h3>
+                <ul>
+                  <li>Competency code and description</li>
+                  <li>Assessment criterion</li>
+                  <li>Program name</li>
+                </ul>
+              </div>
+            </div>
+            <pre class="code-sample code-sample--small" aria-label="Sample xAPI statement with dummy values" role="region">{
+  <span class="code-sample__key">"verb"</span>: { "display": { "en-US": "completed" } },
+  <span class="code-sample__key">"object"</span>: {
+    "id": "urn:articulate:LO-0123",
+    "definition": { "name": { "en-US": "LO-0123" } }
+  },
+  <span class="code-sample__key">"context"</span>: {
+    "contextActivities": {
+      "parent": [{      <span class="code-sample__comment">// competency</span>
+        "definition": {
+          "name": { "en-US": "COMP-01.2" },
+          "description": {
+            "en-US": "<bdi dir="rtl">التواصل مع العملاء بوضوح واحترام</bdi>"
+          }
+        }
+      }],
+      "grouping": [{    <span class="code-sample__comment">// course</span>
+        "definition": {
+          "name": { "en-US": "<bdi dir="rtl">أساسيات خدمة العملاء</bdi>" }
+        }
+      }],
+      "category": [{    <span class="code-sample__comment">// objective</span>
+        "definition": {
+          "name": { "en-US": "<bdi dir="rtl">الاستماع الفعّال</bdi>" },
+          "description": {
+            "en-US": "<bdi dir="rtl">يطبّق الاستماع الفعّال مع العميل</bdi>"
+          }
+        }
+      }]
+    }
+  }
+}</pre>
+          </div>
+          <p class="detail">Shortened for reading. Codes and names are dummy values. The client's data strategy is not shown.</p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <h2>Testing and troubleshooting</h2>
+          <p class="intro">Building the statements was half the work. Making sure the right records reached the client's LRS was the other half.</p>
+          <div class="issue-list">
+            <div class="card issue">
+              <div>
+                <b>Extra statements in the LRS</b>
+                <span>Storyline sends default statements that hid the custom ones</span>
+              </div>
+              <div class="issue__action">
+                <b>What I did</b>
+                <span>Filtered them out in the LRS so reports show only the agreed statements</span>
+              </div>
+            </div>
+            <div class="card issue">
+              <div>
+                <b>"Watched" sent at the wrong moment</b>
+                <span>Some videos reported when the learner confirmed an answer, others at the end of the timeline</span>
+              </div>
+              <div class="issue__action">
+                <b>What I did</b>
+                <span>Agreed one trigger rule and applied it across all programs</span>
+              </div>
+            </div>
+            <div class="card issue">
+              <div>
+                <b>Completion rules differed between developers</b>
+                <span>The same type of activity completed in different ways</span>
+              </div>
+              <div class="issue__action">
+                <b>What I did</b>
+                <span>One standard, checked by the validator before release</span>
+              </div>
+            </div>
+          </div>
+          <div class="callout"><b>Lesson I now apply from day one:</b> agree the trigger rules, the LRS filters and the LMS–LRS connection with the client before production starts, and pilot one module end to end.</div>
+        </div>
+      </section>
+
+      <section class="section section--grey">
+        <div class="container side-heading">
+          <h2>Honest limit</h2>
+          <div class="limit">
+            <p class="key-message">I made sure the data arrived right. The client owned what happened to it next.</p>
+            <p>The analysis and reporting on top of the LRS sat with the client's team, so this project shows the collection side of xAPI, not the dashboards.</p>
+            <p>I built the analytics side in my own project: see <a href="../spanish-learning-analytics/index.html">Spanish learning analytics</a>.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--dark" id="next">
+        <div class="container next-projects">
+          <div class="next-projects__list">
+            <a class="next-card" href="../spanish-learning-analytics/index.html">
+              <img src="../../assets/img/next/spanish-480.png" srcset="../../assets/img/next/spanish-240.png 240w, ../../assets/img/next/spanish-480.png 480w, ../../assets/img/next/spanish-720.png 720w" sizes="(max-width: 560px) calc(100vw - 80px), 220px" alt="Spanish learning dashboard with study time and effort by month" width="480" height="300" loading="lazy">
+              <div>
+                <small class="next-card__label">Related · Personal project</small>
+                <h3>Spanish learning analytics: from xAPI to a live dashboard</h3>
+                <p>My own learning logged as xAPI statements, stored in an LRS, synced with Python and turned into a dashboard.</p>
+              </div>
+            </a>
+            <a class="next-card" href="../customer-service-sales-scenarios/index.html">
+              <img src="../../assets/img/next/customer-service-480.png" srcset="../../assets/img/next/customer-service-240.png 240w, ../../assets/img/next/customer-service-480.png 480w, ../../assets/img/next/customer-service-720.png 720w" sizes="(max-width: 560px) calc(100vw - 80px), 220px" alt="Arabic phone complaint scene with the LAST steps and three responses to choose from" width="480" height="300" loading="lazy">
+              <div>
+                <small class="next-card__label">Next case study · Financial-sector training academy</small>
+                <h3>Arabic branching scenarios for customer service and sales</h3>
+                <p>Spot the error, handle a live phone complaint with the LAST model, and diagnose four customer types.</p>
+              </div>
+            </a>
+          </div>
+          <a class="button button--outline" href="../../index.html#portfolio">← Back to portfolio</a>
+        </div>
+        <div class="container">
+          <p class="small-note">Screens recreated with dummy data.</p>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER: the same on every page. See README, "Change the menu or footer". -->
+    <footer class="site-footer">
+      <div class="container site-footer__inner">
+        <span>© 2027 Shaaban Ahmed</span>
+        <span><a href="../../index.html#portfolio">Portfolio</a><a href="../../index.html#contact">Contact</a><a href="../../blog.html">Blog</a></span>
+      </div>
+    </footer>
+
+    <button class="back-to-top" type="button" aria-label="Back to top">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7" /></svg>
+    </button>
+    <!-- END FOOTER -->
+  </body>
+</html>

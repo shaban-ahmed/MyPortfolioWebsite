@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Spanish learning analytics · Personal project · Shaaban Ahmed</title>
+    <meta name="description" content="Personal project: Spanish learning logged as xAPI statements, stored in an LRS and shown on a live dashboard.">
+    <link rel="canonical" href="https://shaabanahmed.com/portfolio/spanish-learning-analytics/">
+    <link rel="icon" type="image/png" href="../../assets/img/site-icon.png">
+
+    <!-- The preview shown when the page is shared -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Shaaban Ahmed">
+    <meta property="og:title" content="Spanish learning analytics · Personal project · Shaaban Ahmed">
+    <meta property="og:description" content="Personal project: Spanish learning logged as xAPI statements, stored in an LRS and shown on a live dashboard.">
+    <meta property="og:url" content="https://shaabanahmed.com/portfolio/spanish-learning-analytics/">
+    <meta property="og:image" content="https://shaabanahmed.com/portfolio/spanish-learning-analytics/img/hdr.png">
+    <meta property="og:image:width" content="1880">
+    <meta property="og:image:height" content="1144">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&amp;family=Inter:wght@400;500;600&amp;display=swap">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="../../assets/css/base.css">
+    <link rel="stylesheet" href="../../assets/css/layout.css">
+    <link rel="stylesheet" href="../../assets/css/components.css">
+    <link rel="stylesheet" href="../../assets/css/case-study.css">
+
+    <!-- Scripts -->
+    <script src="../../assets/js/main.js" defer></script>
+
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-HDLQS746VY"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-HDLQS746VY');
+    </script>
+  </head>
+  <body>
+    <!-- MENU: the same on every page. See README, "Change the menu or footer". -->
+    <header class="site-header">
+      <div class="container site-header__inner">
+        <a class="site-logo" href="../../index.html#home">Shaaban <b>Ahmed</b></a>
+        <nav class="site-nav" aria-label="Main">
+          <button class="site-nav__button" type="button" aria-expanded="false" aria-controls="menu-list" aria-label="Open menu">☰</button>
+          <ul class="site-nav__list" id="menu-list">
+            <li><a href="../../index.html#home">Home</a></li>
+            <li><a href="../../index.html#about">About</a></li>
+            <li><a href="../../index.html#portfolio" aria-current="true">Portfolio</a></li>
+            <li><a href="../../index.html#contact">Contact</a></li>
+            <li><a href="../../blog.html">Blog</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <!-- END MENU -->
+
+    <main>
+      <section class="section section--dark" id="top">
+        <div class="container">
+          <p class="breadcrumb"><a href="../../index.html#portfolio">← Portfolio</a> · Personal project</p>
+          <div class="case-header">
+            <div>
+              <h1>Spanish learning analytics: from xAPI to a live dashboard</h1>
+              <ul class="case-header__facts">
+                <li><b>Type</b>Personal project</li>
+                <li><b>Year</b>2026</li>
+                <li><b>Stack</b>xAPI · Veracity LRS · Android</li>
+                <li><b>Scale</b>4 learning sources · 2 capture tools · own xAPI extensions</li>
+              </ul>
+              <div class="skill-list">
+                <span>Learning analytics design</span>
+                <span>xAPI data model</span>
+                <span>Built with AI</span>
+              </div>
+              <a class="button button--primary demo-button" href="https://shaabanahmed.com/spanish-learning-analytics/" target="_blank" rel="noopener">See the live dashboard →</a>
+            </div>
+            <img class="screenshot screenshot--on-dark screenshot--raised" src="img/hdr.png" alt="Spanish learning dashboard: totals for study time, active days and sessions, effort by learning format, and effort by month" width="1880" height="1144">
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container side-heading">
+          <h2>The question</h2>
+          <div>
+            <p class="key-message">Apps told me my streak and my minutes. They couldn't tell me whether my Spanish was improving.</p>
+            <p>I was learning with several tools at once: Language Transfer, SpanishDict, Anki and AI practice. Each kept its own data, and none of it answered the questions that mattered: what I studied, how I studied, how much time I really invested, and how my ability was developing.</p>
+            <p>So I treated my own learning as a learning technology project, and built one place where all of it is recorded in the same open standard.</p>
+            <p>It's the same problem organisations face with many learning platforms: owning the data across all of them, instead of relying on each platform's own reports.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--grey">
+        <div class="container side-heading">
+          <h2>My role</h2>
+          <div class="role-grid">
+            <div class="card role-card role-card--mine">
+              <h3>What I designed and built</h3>
+              <ul>
+                <li>The whole system and its xAPI data model, including my own extensions</li>
+                <li>The Learning Logger, then an Android app that automated logging for Language Transfer lessons</li>
+                <li>The pipeline from the LRS to the dashboard</li>
+                <li>The dashboard, tested and shipped release by release</li>
+              </ul>
+            </div>
+            <div class="card role-card">
+              <h3>How I built it</h3>
+              <ul>
+                <li>AI-assisted development: I directed the build and tested every release; AI wrote the code</li>
+                <li>Started with manual logging, then automated it where it mattered most: Language Transfer lessons</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <h2>How it works</h2>
+          <p class="intro">Every learning session, from any tool, ends up as an xAPI statement in one LRS, and on one dashboard.</p>
+          <ol class="process">
+            <li><b>Learn</b>Language Transfer, SpanishDict, Anki and AI practice</li>
+            <li><b>Capture</b>Learning Logger and Android app</li>
+            <li><b>xAPI statement</b>One shared format, with my own CEFR extensions</li>
+            <li><b>Veracity LRS</b>Every statement stored in one place</li>
+            <li><b>Sync</b>Statements pulled from the LRS</li>
+            <li><b>Dashboard</b>Published on my website</li>
+          </ol>
+          <div class="gallery gallery--tall">
+            <figure>
+              <img class="screenshot" src="img/spanish_android_two_760.png" srcset="img/spanish_android_two_380.png 380w, img/spanish_android_two_760.png 760w, img/spanish_android_two_1140.png 1140w" sizes="(max-width: 860px) 90vw, (max-width: 1310px) calc((90vw - 40px) / 3), 380px" alt="Two Android app screens: the Language Transfer player with Lesson 46 synced, and the Save this practice session? message for Lesson 47" width="760" height="1053" loading="lazy">
+              <figcaption><b>Android app.</b> A Language Transfer player that records each confirmed lesson session automatically, even offline.</figcaption>
+            </figure>
+            <figure>
+              <img class="screenshot" src="img/spanish_logger_760.png" srcset="img/spanish_logger_380.png 380w, img/spanish_logger_760.png 760w, img/spanish_logger_1140.png 1140w" sizes="(max-width: 860px) 90vw, (max-width: 1310px) calc((90vw - 40px) / 3), 380px" alt="Full Spanish Learning Logger form, with resource, duration, study date, activity, learning format and the send button" width="760" height="1053" loading="lazy">
+              <figcaption><b>Learning Logger.</b> A quick form that logs study sessions from any other tool as xAPI statements.</figcaption>
+            </figure>
+            <figure>
+              <img class="screenshot" src="img/spanish_dashboard_760.png" srcset="img/spanish_dashboard_380.png 380w, img/spanish_dashboard_760.png 760w, img/spanish_dashboard_1140.png 1140w" sizes="(max-width: 860px) 90vw, (max-width: 1310px) calc((90vw - 40px) / 3), 380px" alt="Dashboard line chart answering Is my Spanish improving?, with accuracy over time for six skills" width="760" height="1053" loading="lazy">
+              <figcaption><b>Dashboard.</b> Study time, resources, methods and CEFR progress, all in one place, with one question: is my Spanish improving?</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--grey">
+        <div class="container">
+          <h2>What the data separates</h2>
+          <p class="intro">The data model records three things separately: what I did, how I studied, and where my Spanish is. Keeping them apart lets me ask which methods actually lead to progress.</p>
+          <div class="two-columns">
+            <div class="measure-grid measure-grid--stacked">
+              <div class="card measure-card">
+                <span class="measure-card__label">Activity</span>
+                <h3>What and how long</h3>
+                <ul>
+                  <li>Which tool and which lesson or deck</li>
+                  <li>Time spent in each session</li>
+                </ul>
+              </div>
+              <div class="card measure-card">
+                <span class="measure-card__label">Method</span>
+                <h3>How I studied</h3>
+                <ul>
+                  <li>Learning format, such as guided instruction</li>
+                  <li>Resource used, such as Language Transfer</li>
+                </ul>
+              </div>
+              <div class="card measure-card">
+                <span class="measure-card__label">Capability</span>
+                <h3>Where my Spanish is</h3>
+                <ul>
+                  <li>CEFR level assessed against the target</li>
+                  <li>Source of each assessment recorded</li>
+                  <li>Tracked over time in the dashboard</li>
+                </ul>
+              </div>
+            </div>
+            <pre class="code-sample" aria-label="A real xAPI statement sent by the Android app, trimmed" role="region">{
+  <span class="code-sample__key">"actor"</span>: { "name": "Shaaban" },
+  <span class="code-sample__key">"verb"</span>: {
+    "id": ".../verbs/studied",
+    "display": { "en-US": "studied" }
+  },
+  <span class="code-sample__key">"object"</span>: {
+    "id": ".../activities/language-transfer/lesson-46",
+    "definition": {
+      "name": { "en-US": "Language Transfer — Lesson 46" },
+      "type": ".../activity-types/learning-session"
+    }
+  },
+  <span class="code-sample__key">"result"</span>: {
+    "duration": "PT707S",
+    "extensions": {
+      ".../extensions/primary-format": "Guided Instruction",
+      ".../extensions/resource": "Language Transfer"
+    }
+  },
+  <span class="code-sample__key">"timestamp"</span>: "2026-12-11T15:37:00Z"
+}</pre>
+          </div>
+          <p class="detail">A real statement sent by the Android app, trimmed. The verb, activity type and extensions are my own.</p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <h2>Design decisions</h2>
+          <p class="intro">The same questions I deal with in client xAPI work, answered for one learner: what counts as a statement, when it is sent, and what stays private.</p>
+          <div class="issue-list">
+            <div class="card issue">
+              <div>
+                <b>One statement per real session</b>
+                <span>Opening a lesson isn't learning</span>
+              </div>
+              <div class="issue__action">
+                <b>What I decided</b>
+                <span>Only a confirmed listening session sends a "studied" statement; marking a lesson complete sends nothing by itself</span>
+              </div>
+            </div>
+            <div class="card issue">
+              <div>
+                <b>No duplicates</b>
+                <span>Retries and offline syncs can send the same session twice</span>
+              </div>
+              <div class="issue__action">
+                <b>What I decided</b>
+                <span>Each statement keeps a unique ID, and confirmed statements are never resent or changed</span>
+              </div>
+            </div>
+            <div class="card issue">
+              <div>
+                <b>Learning offline</b>
+                <span>Lessons often happen without a connection</span>
+              </div>
+              <div class="issue__action">
+                <b>What I decided</b>
+                <span>Statements queue on the phone and sync when the connection returns</span>
+              </div>
+            </div>
+            <div class="card issue">
+              <div>
+                <b>Privacy by default</b>
+                <span>A public dashboard shouldn't expose raw records</span>
+              </div>
+              <div class="issue__action">
+                <b>What I decided</b>
+                <span>Credentials stay in secrets, and the sync publishes only the fields the dashboard needs</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--grey">
+        <div class="container side-heading">
+          <h2>Why capability is measured separately</h2>
+          <div class="limit">
+            <p class="key-message">Time studied shows engagement, not ability.</p>
+            <p>So the system records CEFR assessments as their own measure, and tracks them against my target level over time.</p>
+            <p>Over time, this shows whether my Spanish is improving, and whether the resources I use are linked to that improvement.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--dark" id="next">
+        <div class="container next-projects">
+          <div class="next-projects__list">
+            <a class="next-card" href="../xapi-at-scale/index.html">
+              <img src="../../assets/img/next/xapi-480.png" srcset="../../assets/img/next/xapi-240.png 240w, ../../assets/img/next/xapi-480.png 480w, ../../assets/img/next/xapi-720.png 720w" sizes="(max-width: 560px) calc(100vw - 80px), 220px" alt="xAPI Statement Generator form with dummy values" width="480" height="300" loading="lazy">
+              <div>
+                <small class="next-card__label">Case study 2 · Financial-sector training academy</small>
+                <h3>xAPI at scale: 200+ custom statements mapped to a competency framework</h3>
+                <p>The same standard, in client work: a statement generator, validators and end-to-end LRS testing.</p>
+              </div>
+            </a>
+            <a class="next-card" href="../clear-coaching-scenario/index.html">
+              <img src="../../assets/img/next/clear-480.png" srcset="../../assets/img/next/clear-240.png 240w, ../../assets/img/next/clear-480.png 480w, ../../assets/img/next/clear-720.png 720w" sizes="(max-width: 560px) calc(100vw - 80px), 220px" alt="Session Effectiveness result screen: 90% overall, with Path Efficiency, Decision Quality and Duration Efficiency scores" width="480" height="300" loading="lazy">
+              <div>
+                <small class="next-card__label">Related · Coaching scenario</small>
+                <h3>CLEAR: coaching a new team leader, one conversation at a time</h3>
+                <p>12 decision points, recovery paths and a session effectiveness report.</p>
+              </div>
+            </a>
+          </div>
+          <a class="button button--outline" href="../../index.html#portfolio">← Back to portfolio</a>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER: the same on every page. See README, "Change the menu or footer". -->
+    <footer class="site-footer">
+      <div class="container site-footer__inner">
+        <span>© 2027 Shaaban Ahmed</span>
+        <span><a href="../../index.html#portfolio">Portfolio</a><a href="../../index.html#contact">Contact</a><a href="../../blog.html">Blog</a></span>
+      </div>
+    </footer>
+
+    <button class="back-to-top" type="button" aria-label="Back to top">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7" /></svg>
+    </button>
+    <!-- END FOOTER -->
+  </body>
+</html>

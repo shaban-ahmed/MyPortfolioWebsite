@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ar" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Self-Leaderboard</title>
+    <meta name="description" content="الـ leaderboard مش لازم تكون بين مجموعة من المتعلمين؛ ممكن تكون بين محاولات المتعلم نفسه.">
+    <link rel="canonical" href="https://shaabanahmed.com/blog/self-leaderboard.html">
+    <link rel="icon" type="image/png" href="../assets/img/site-icon.png">
+
+    <!-- The preview shown when the page is shared -->
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Shaaban Ahmed">
+    <meta property="og:title" content="Self-Leaderboard">
+    <meta property="og:description" content="الـ leaderboard مش لازم تكون بين مجموعة من المتعلمين؛ ممكن تكون بين محاولات المتعلم نفسه.">
+    <meta property="og:url" content="https://shaabanahmed.com/blog/self-leaderboard.html">
+    <meta property="og:image" content="https://shaabanahmed.com/assets/img/home/portrait-jacket.jpg">
+    <meta property="og:image:width" content="720">
+    <meta property="og:image:height" content="720">
+    <meta name="twitter:card" content="summary">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&amp;family=Inter:wght@400;500;600&amp;family=IBM+Plex+Sans+Arabic:wght@400;600&amp;display=swap">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="../assets/css/base.css">
+    <link rel="stylesheet" href="../assets/css/layout.css">
+    <link rel="stylesheet" href="../assets/css/components.css">
+    <link rel="stylesheet" href="../assets/css/blog.css">
+
+    <!-- Scripts -->
+    <script src="../assets/js/main.js" defer></script>
+
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-HDLQS746VY"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-HDLQS746VY');
+    </script>
+  </head>
+  <body>
+    <!-- MENU: the same on every page. See README, "Change the menu or footer". -->
+    <header class="site-header" lang="en">
+      <div class="container site-header__inner">
+        <a class="site-logo" href="../index.html#home">Shaaban <b>Ahmed</b></a>
+        <nav class="site-nav" aria-label="Main">
+          <button class="site-nav__button" type="button" aria-expanded="false" aria-controls="menu-list" aria-label="Open menu">☰</button>
+          <ul class="site-nav__list" id="menu-list">
+            <li><a href="../index.html#home">Home</a></li>
+            <li><a href="../index.html#about">About</a></li>
+            <li><a href="../index.html#portfolio">Portfolio</a></li>
+            <li><a href="../index.html#contact">Contact</a></li>
+            <li><a href="../blog.html" aria-current="true">Blog</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <!-- END MENU -->
+
+    <main>
+      <section class="section section--dark article-header">
+        <div class="container container--narrow">
+          <a class="back-link" lang="en" dir="ltr" href="../blog.html">← Back to blog</a>
+          <div class="article-header__text" dir="rtl">
+            <h1>Self-Leaderboard</h1>
+            <p class="article-header__byline"><time datetime="2025-02-12">12 فبراير 2025</time> <b>بقلم</b> شعبان أحمد</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section article-section">
+        <div class="container container--narrow">
+          <article class="article" dir="rtl">
+            <p>الـ leaderboard مش لازم تكون بين مجموعة من المتعلمين؛ ممكن تكون بين محاولات المتعلم نفسه. وده عن طريق إنك تسجل كل محاولات المتعلم والوقت المستغرق أو الدرجة (أو وحدة القياس اللي هتستخدمها) لكل محاولة وتعرضها كـ leaderboard.</p>
+            <h2>مثال عملي:</h2>
+            <p>في خدمة العملاء فيه مقياس اسمه Average Handle Time (AHT)، وده الوقت المستغرق في معالجة طلب العميل.</p>
+            <p>فلو صممت سيناريو متفرع (Branching Scenario)، تقدر تسجل الوقت المستغرق في كل محاولة، وفي النهاية تعرضهم كـ leaderboard.</p>
+            <p>ممكن تطور الفكرة أكتر وبدل سيناريو واحد، يكون عندك 5 سيناريوهات لـ 5 عملاء، وتسجل الوقت اللي استغرقه المتعلم في التعامل مع كل عميل، وتعرض النتائج دي في النهاية.</p>
+            <p>الفكرة دي مفيدة جداً إنها بتساعد المتعلم يراقب أداءه ويشوف مدى تقدمه، وكمان مفيدة للتحفيز الذاتي بحيث المتعلم يقارن نفسه بنفسه مش بالآخرين (وده مهم للمتعلمين اللي مش بيفضلوا المنافسة مع الآخرين)</p>
+            <p>تقدر كمان تزود عمق التجربة عن طريق إضافة reflection بحيث تطلب من المتعلم يفكر ويحلل ويناقش ايه اللي عمله مختلف في كل محاولة عشان يكون الـ score جيد أو غير جيد.</p>
+            <p>مجرد فكرة لكن ممكن تغير كتير من جودة التفاعل لتجربة التعلم!!</p>
+            <p>أنا سميت الفكرة دي بالـ self-leaderboard عشان مش عارف تسمية منهجية ليها، لو ليها تسمية منهجية ممكن تشاركها.</p>
+          </article>
+          <section class="related" lang="ar" dir="rtl">
+            <h2>مقالات ذات صلة</h2>
+            <ul>
+              <li>
+                <div class="card related-card">
+                  <img class="related-card__cover" loading="lazy" style="object-position: 70% 50%" src="../assets/img/blog/cover-motivation.jpg" alt="" width="1200" height="627">
+                  <div class="related-card__body">
+                    <time lang="en" dir="ltr" datetime="2024-11-23">23 November 2024</time>
+                    <h3><a href="%D9%86%D8%B8%D8%B1%D9%8A%D8%A9_%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%8A%D8%A7%D8%AC%D8%A7%D8%AA_%D8%A7%D9%84%D8%AB%D9%84%D8%A7%D8%AB_%D9%81%D9%8A_%D8%A7%D9%84%D8%AA%D8%AD%D9%81%D9%8A%D8%B2.html">التحفيز: نظرية الاحتياجات الثلاث</a></h3>
+                  </div>
+                </div>
+              </li>
+              <li>
+                <div class="card related-card">
+                  <img class="related-card__cover" src="../assets/img/blog/cover-sbi.svg" alt="" width="640" height="334" loading="lazy">
+                  <div class="related-card__body">
+                    <time lang="en" dir="ltr" datetime="2025-07-15">15 July 2025</time>
+                    <h3 lang="en" dir="ltr"><a href="sbi-feedback-builder.html">SBI Feedback Builder Tool</a></h3>
+                  </div>
+                </div>
+              </li>
+            </ul>
+          </section>
+          <a class="back-link" lang="en" dir="ltr" href="../blog.html">← Back to blog</a>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER: the same on every page. See README, "Change the menu or footer". -->
+    <footer class="site-footer" lang="en">
+      <div class="container site-footer__inner">
+        <span>© 2027 Shaaban Ahmed</span>
+        <span><a href="../index.html#portfolio">Portfolio</a><a href="../index.html#contact">Contact</a><a href="../blog.html">Blog</a></span>
+      </div>
+    </footer>
+
+    <button class="back-to-top" type="button" aria-label="Back to top" lang="en">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7" /></svg>
+    </button>
+    <!-- END FOOTER -->
+  </body>
+</html>

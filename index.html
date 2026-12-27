@@ -1,347 +1,393 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <!-- Global site tag (gtag.js) - Google Analytics -->
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Shaaban Ahmed | Instructional Designer</title>
+    <meta name="description" content="Shaaban Ahmed is an instructional designer who builds branching scenarios and simulations, with xAPI data to measure their impact.">
+    <link rel="canonical" href="https://shaabanahmed.com/">
+    <link rel="icon" type="image/png" href="assets/img/site-icon.png">
+
+    <!-- The preview shown when the page is shared -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Shaaban Ahmed">
+    <meta property="og:title" content="Shaaban Ahmed | Instructional Designer">
+    <meta property="og:description" content="Shaaban Ahmed is an instructional designer who builds branching scenarios and simulations, with xAPI data to measure their impact.">
+    <meta property="og:url" content="https://shaabanahmed.com/">
+    <meta property="og:image" content="https://shaabanahmed.com/assets/img/home/portrait-jacket.jpg">
+    <meta property="og:image:width" content="720">
+    <meta property="og:image:height" content="720">
+    <meta name="twitter:card" content="summary">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&amp;family=Inter:wght@400;500;600&amp;family=IBM+Plex+Sans+Arabic:wght@400;600&amp;display=swap">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="assets/css/base.css">
+    <link rel="stylesheet" href="assets/css/layout.css">
+    <link rel="stylesheet" href="assets/css/components.css">
+    <link rel="stylesheet" href="assets/css/home.css">
+
+    <!-- Scripts -->
+    <script src="assets/js/main.js" defer></script>
+    <script src="assets/js/contact-form.js" defer></script>
+
+    <!-- Google Analytics -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-HDLQS746VY"></script>
     <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
-        gtag('js', new Date());
-
-        gtag('config', 'G-HDLQS746VY');
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-HDLQS746VY');
     </script>
-
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Shaaban Ahmed | Learning Architect</title>
-    <link rel="icon" type="image/x-icon" href="images/Sh-logo-blue.png">
-    <!-- <link rel="icon" type="image/x-icon" href="images/Sh-logo-black.png"> -->
-
-    <!-- Main Stylesheet CSS File -->
-    <link rel="stylesheet" href="css/learningarchitect.css">
-    <!-- Normalize CSS File -->
-    <link rel="stylesheet" href="css/normalize.css">
-    <!-- Font Aswome Library -->
-    <link rel="stylesheet" href="css/all.min.css">
-    <!-- Goofle Fonts(Oswald) -->
-    <link rel="preconnect" href="https://fonts.gstatic.com">
-    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200;300;400;600;700&display=swap" rel="stylesheet">
-    <script type="text/javascript" src="JS/myScript.js"></script>
-</head>
-<body>
-    <!-- Start Header -->
-    <header>
-        <div class="container">
-            <p class="logo">Shaaban <span>Ahmed</span></p>
-            <nav>
-                <a href="javascript:void(0);" class="icon" onclick="myFunction()"><i class="fas fa-bars toggle-menu"></i></a>
-                <ul id="myLinks">
-                    <li><a href="#home">Home</a></li>
-                    <li><a href="#about">About</a></li>
-                    <li><a href="#portfolio">Portfolio</a></li>
-                    <li><a href="#contact">Contact</a></li>
-                    <li><a href="blog.html" target="">Blog</a></li>
-                </ul>
-            </nav>
-        </div>
+  </head>
+  <body>
+    <!-- MENU: the same on every page. See README, "Change the menu or footer". -->
+    <header class="site-header">
+      <div class="container site-header__inner">
+        <a class="site-logo" href="#home">Shaaban <b>Ahmed</b></a>
+        <nav class="site-nav" aria-label="Main">
+          <button class="site-nav__button" type="button" aria-expanded="false" aria-controls="menu-list" aria-label="Open menu">☰</button>
+          <ul class="site-nav__list" id="menu-list">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="blog.html">Blog</a></li>
+          </ul>
+        </nav>
+      </div>
     </header>
-    <!-- End Header -->
-    <!-- Start Landing Section -->
-    <div class="landing" id="home">
-        <div class="container">
-            <div class="intro-text">
-                <h1>Hi, I'm Shaaban Ahmed</h1>
-                <p class="my-title">Instructional Designer & eLearning Developer</p>
-                <p>I create learning experiences that enhance people's knowledge, skills, and performance.</p>
-                <a href="#contact" class="cta-primary">Contact Me</a>
-                <a href="#portfolio" class="cta-secondary">Portfolio</a>
-            </div>
-            <div class="my-pic">
-                <img src="images/Component 3 – 1@2x.png" alt="">
-            </div>
-        </div>
-    </div>
-    <!-- End Landing Section -->
-    <!-- Start Services -->
-    <div class="services">
-        <div class="container">
-            <h2 class="section-head">How Can I Help</h2>
-            <div class="services-content">
-                <div class="card">
-                    <h3>Instructor-Led</h3>
-                    <p>Design instructor-led and virtual instructor-led 
-                        training programs. 
-                        I create instructor's guide, 
-                        participant's guide, 
-                        handouts, and activities.
-                    </p>
-                </div>
-                <div class="card">
-                    <h3>Video-Based</h3>
-                    <p>Design video-based courses and tutorials. 
-                        I write scripts, create storyboards to 
-                        help your media team and instructor
-                        produce the course.
-                    </p>
-                </div>
-                <div class="card">
-                    <h3>Web-Based</h3>
-                    <p>Create web-based interactive courses as 
-                        I create storyboards and needed graphics 
-                        and develop the course using Articulate 
-                        Storyline or Rise 360.
-                    </p>
-                </div>
-            </div>
-        </div>
-    </div>
-    <!-- End Services -->
-    <!-- Start About -->
-    <div class="about" id="about">
-        <div class="container">
-            <h2 class="section-head">About Me</h2>
-            <div class="know-me">
-                <div class="my-bio-pic">
-                    <!-- <img src="images/Me-About.jpg" alt=""> -->
-                </div>
-                <div class="bio">
-                    <p>Hi, I'm Shaaban. I'm an Instructional Designer, eLearning Developer, 
-                        Learning & Development Professional, or like I want to call myself Learning Architect.
-                        I have a bachelor of Automation Engineering from Al-Azhar University. 
-                        But I'm passionate about helping people learn so I moved to the learning and development field.
-                        <br><br>
-                        I have started working in Learning and Development since 2017 while I was a student; 
-                        I volunteered for student activities and worked as a freelance instructional designer. 
-                        <br><br>
-                        After graduation, I joined the corporate world 
-                        and started the journey of being an Instructional Designer where I can 
-                        help people learn and get developed, and where can I practice my mission is 
-                        creating engaging and effective learning experiences that help people gain 
-                        the knowledge and skills needed for success.
-                        <br><br>
-                        What can I help you with is to design instructor-led, video-based 
-                        eLearning training programs, and job aids that develop your people and drive business results.
-                    </p>
-                    <a href="https://www.linkedin.com/in/shaaban-ahmed" class="cta-primary" target="_blank">LinkedIn Profile</a>
-                </div>
-            </div>
-        </div>
-    </div>
-    <!-- End About -->
-    <!-- Start Values -->
-    <div class="values">
-        <div class="container">
-            <h2 class="section-head">My Values</h2>
-            <div class="value-content">
-                <div class="value-card">
-                    <i class="fas fa-user-shield"></i>
-                    <h3>Honesty</h3>
-                    <p>If what you want is not a training issue or 
-                        if I cannot assist you I will tell you.
-                    </p>
-                </div>
-                <div class="value-card">
-                    <i class="fas fa-chart-line"></i>
-                    <h3>Results</h3>
-                    <p>I design learning that increase people's
-                        performance and drive business results.
-                    </p>
-                </div>
-                <div class="value-card">
-                    <i class="fas fa-award"></i>
-                    <h3>Quality</h3>
-                    <p>I have a specific set of standards 
-                        to provide you with courses that have 
-                        great quality.
-                    </p>
-                </div>
-                <div class="value-card">
-                    <i class="fas fa-hands-helping"></i>
-                    <h3>Accountability</h3>
-                    <p>I help you to get the best out of your people, 
-                        not getting the job done and go away.
-                    </p>
-                </div>
-            </div>
-        </div>
-    </div>
-    <!-- End Values -->
-    <!-- Start Portfolio -->
-    <div class="portfolio" id="portfolio">
-        <div class="container">
-            <h2 class="section-head">Portfolio</h2>
-            <div class="portfolio-content">
-                <div class="project-card">
-                    <img src="images/samples_covers/Sample_GROW.png" alt="">
-                    <div class="info">
-                        <h3>GROW Model of Coaching</h3>
-                        <p>Scenario-based eLearning module educates first time managers and 
-                            team leaders how to conduct coaching sessions using GROW model.
-                        </p>
-                        <a href="portfolio/GROW-model-of-coaching.html" class="cta-primary" target="">More</a>
-                    </div>
-                </div>
-                <div class="project-card">
-                    <img src="images/samples_covers/Sample_VoicePhishing.jpg" alt="">
-                    <div class="info">
-                        <h3>Cybersecurity Awareness</h3>
-                        <p>This is one of 16 cybersecurity awareness learnig path. It's
-                            video-based intergarted into custome Storyline player.
-                        </p>
-                        <a href="portfolio/cybersecurity-voice-phishing.html" class="cta-primary" target="">More</a>
-                    </div>
-                </div>
-                <div class="project-card">
-                    <img src="images/samples_covers/Kodak_cover.png" alt="">
-                    <div class="info">
-                        <h3>Saving Kodak Scenario</h3>
-                        <p>A branching scenario eLearning module help employee adopt the digital transformation 
-                            mindset by making some decisions and seeing the consequences.
-                        </p>
-                        <a href="portfolio/kodak-branching-scenario.html" class="cta-primary" target="">More</a>
-                    </div>
-                </div>
-                <div class="project-card">
-                    <img src="images/samples_covers/Sample_Keto.png" alt="">
-                    <div class="info">
-                        <h3>Keto Diet & Immunity</h3>
-                        <p>A video-based course aimed to increase general awerness about health, 
-                            and delve into increasing immunity through ketogenic diet.
-                        </p>
-                        <a href="portfolio/keto-diet.html" class="cta-primary" target="">More</a>
-                    </div>
-                </div>
-                <div class="project-card">
-                    <img src="images/samples_covers/Sample_Videography.png" alt="">
-                    <div class="info">
-                        <h3>Become a Videographer</h3>
-                        <p>This video-based course help those who are interested in videography and filmmaking
-                            to learn the basics as a first step to become a filmmaker.
-                        </p>
-                        <a href="portfolio/videography.html" class="cta-primary" target="">More</a>
-                    </div>
-                </div>
-                <div class="project-card">
-                    <img src="images/samples_covers/Sample_SWP.png" alt="">
-                    <div class="info">
-                        <h3>Strategic Workforce Planning</h3>
-                        <p>A video-based course shows HR professionals how to craft a plan that ensures that the
-                            right employees are placed in critical roles through SWP.
-                        </p>
-                        <a href="portfolio/strategic-workforce-planning.html" class="cta-primary" target="">More</a>
-                    </div>
-                </div>
-                <div class="project-card">
-                    <img src="images/samples_covers/Sample_ID.png" alt="">
-                    <div class="info">
-                        <h3>Instructional Design</h3>
-                        <p>This instructor-led training was part of a graduate program to help 
-                            company train a group of candidates and hire those who pass the program.
-                        </p>
-                        <a href="portfolio/instructional-design.html" class="cta-primary" target="">More</a>
-                    </div>
-                </div>
-                <div class="project-card">
-                    <img src="images/samples_covers/Sample_Leadership.png" alt="">
-                    <div class="info">
-                        <h3>Leadership Skills</h3>
-                        <p>An instructor-led training provides team leaders and managers with an introduction
-                            to the basic skills they need to lead their teams to success.
-                        </p>
-                        <a href="portfolio/leadership-skills.html" class="cta-primary" target="">More</a>
-                    </div>
-                </div>
-                <div class="project-card">
-                    <img src="images/samples_covers/Sample_Presentation.png" alt="">
-                    <div class="info">
-                        <h3>Presentation Skills</h3>
-                        <p>This instructor-led training helps anyone to develop the needed skills to prepare and 
-                            deliver an outstanding speech, training or presentation.
-                        </p>
-                        <a href="portfolio/presentation-skills.html" class="cta-primary" target="">More</a>
-                    </div>
-                </div>
-                <div class="project-card">
-                    <img src="images/samples_covers/Sample_ExcelSimulation.png" alt="">
-                    <div class="info">
-                        <h3>Excel By Doing</h3>
-                        <p>This is a software simulation teached how to create a drop-down 
-                            list in MS Excel step by step by doing not watching.
-                        </p>
-                        <a href="portfolio/Excel-dropdown-list.html" class="cta-primary" target="">More</a>
-                    </div>
-                </div>
-                <div class="project-card">
-                    <img src="images/samples_covers/BMC_cover.jpg" alt="">
-                    <div class="info">
-                        <h3>Business Model Canvas</h3>
-                        <p>This interactive eLearning module helps employees know more about
-                            business model canvas as part of their digital transformation journey.
-                        </p>
-                        <a href="portfolio/business-model-canvas.html" class="cta-primary" target="">More</a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-    <!-- End Portfolio -->
-    <!-- Start Contact -->
-    <div class="contact" id="contact">
-        <div class="container">
-            <h2 class="section-head">Contact Me</h2>
-            <div class="contact-content">
-                <div class="info">
-                    <h3>Ready To Get In Contact?</h3>
-                    <p>If you’re ready to create content your learners will love, 
-                        and increase performance get in touch. I’d like to hear 
-                        about your project. Please fill out the form with as much 
-                        detail as possible, and I’ll get back to you soon. 
-                    </p>
-                    <h4>You can also reach me at:</h4>
-                    <p><span>E: </span>shaban.ahmed263@gmail.com</p>
-                    <p><span>T: </span>+20 0106 735 7230</p>
-                </div>
-                <form action="https://formspree.io/f/xjvjeqrp" method="POST">
-                    <input class="main-inputs" type="text" name="Name" placeholder="Your Name">
-                    <input class="main-inputs" type="email" name="Email" placeholder="Your Email">
-                    <textarea class="main-inputs" type="text" name="Message" placeholder="Your Message"></textarea>
-                    <input class="cta-primary" type="submit" value="Send Message">
-                </form>
-            </div>
-        </div>
-    </div>
-    <!-- End Contact -->
-    <!-- Start Footer -->
-    <div class="footer">
-        <div class="container">
-            <p>
-                &copy; 2021 Shaaban Ahmed | Learning Architect - 
-                <span>All Rights Reserved</span>
-            </p>
-        </div>
-    </div>
-    <!-- End Footer -->
-    <a class="btn-up" id="btn-up">
-        <i class="fas fa-chevron-circle-up"></i>
-    </a>
+    <!-- END MENU -->
 
-    <!-- Script BTN UP -->
-<script>
-    var myBtnup = document.getElementById('btn-up');
-    window.onscroll = function () {
-    'use strict';
-    if (window.pageYOffset >= 700) {
-        myBtnup.style.display = 'block';
-    } else {
-        myBtnup.style.display = 'none';
-    }
-    };
+    <main>
+      <section class="section section--dark hero" id="home">
+        <div class="container hero__layout">
+          <div class="hero__text">
+            <p class="hero__greeting">Hi, I'm Shaaban Ahmed</p>
+            <h1>Instructional Designer</h1>
+            <p class="hero__summary">I build branching scenarios and simulations, with&nbsp;xAPI&nbsp;data to&nbsp;measure&nbsp;their&nbsp;impact.</p>
+            <div class="hero__buttons">
+              <a class="button button--primary" href="#portfolio">See case studies</a>
+              <a class="button button--outline" href="#contact">Get in touch</a>
+            </div>
+          </div>
+          <!-- To use the other photo, change portrait-jacket.jpg to portrait-blazer.jpg -->
+          <img class="hero__photo" src="assets/img/home/portrait-jacket.jpg" alt="Shaaban Ahmed" width="720" height="720">
+        </div>
+      </section>
 
-    myBtnup.onclick = function () {
-        'use strict';
-        window.scrollTo(0, 0);
-    }
-</script>
-</body>
+      <section class="section" id="help">
+        <div class="container">
+          <h2>How Can I Help</h2>
+          <div class="service-grid">
+            <div class="card service-card">
+              <div class="service-card__icon">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4v6a4 4 0 0 0 4 4h4M6 10v10M14 14l4-4M14 14l4 4" /><circle cx="6" cy="4" r="1.5" /></svg>
+              </div>
+              <h3>Branching scenarios</h3>
+              <p>I design realistic conversations where learners make decisions and see the consequences, such as coaching, feedback or difficult customers. People practise the hard moments before they face them at work.</p>
+            </div>
+            <div class="card service-card">
+              <div class="service-card__icon">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2" /></svg>
+              </div>
+              <h3>Simulations that measure behaviour</h3>
+              <p>I turn a competency into observable actions, then design a simulation that scores every decision and ends with a performance report. You see how people act, not just what they remember.</p>
+            </div>
+            <div class="card service-card">
+              <div class="service-card__icon">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6 3 12l5 6M16 6l5 6-5 6M14 4l-4 16" /></svg>
+              </div>
+              <h3>Learning data with xAPI</h3>
+              <p>I design custom xAPI statements linked to your competency framework, and test them in your LRS and LMS. The data shows what learners did, not just that they finished.</p>
+            </div>
+            <div class="card service-card">
+              <div class="service-card__icon">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2" /><path d="M8 21h8M12 17v4M10 8l4 2.5-4 2.5z" /></svg>
+              </div>
+              <h3>eLearning, from analysis to launch</h3>
+              <p>I take a course from content analysis and storyboards to a tested package, built in Articulate Storyline or custom HTML, in Arabic and English. It arrives ready for your LMS.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--grey" id="about">
+        <div class="container about__layout">
+          <picture class="about__photo">
+            <source media="(max-width: 980px)" srcset="assets/img/home/about-wide.jpg" width="840" height="560">
+            <img src="assets/img/home/about.jpg" alt="Shaaban at a flip chart, explaining a task analysis table with tasks, objectives and evaluation during a training session" width="670" height="670">
+          </picture>
+          <div class="about__text">
+            <h2>About me</h2>
+            <p>I'm an instructional designer who builds branching scenarios and simulations, and measures what changes. Since 2019, I've designed and developed learning in Arabic and English for organisations across the Middle East and Europe, from global companies, NGOs and government programs to leaders in finance and real estate.</p>
+            <p>I start from performance, not content: what should people do differently on the job, and how will we see it? I map competencies to observable actions, design practice around real decisions, and build the measurement that shows whether it worked, inside the experience, through the LMS, and with xAPI.</p>
+            <p>My engineering background shows in how I work. I like systems, logic and evidence, which is why I enjoy designing a scoring model or a data flow as much as the scenario itself. Today I also build with AI, to prototype faster and test ideas earlier.</p>
+            <div class="about__facts">
+              <span>25+ projects</span>
+              <span>15+ organisations</span>
+              <span>Arabic &amp; English</span>
+              <span>xAPI</span>
+              <span>AI-assisted builds</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="portfolio">
+        <div class="container">
+          <h2>Portfolio</h2>
+          <p class="intro">Case studies show the problem, the design and how it was measured. Client names are left out; each project is described by its sector.</p>
+          <div class="group-title">
+            <h3>Lead case studies</h3>
+          </div>
+          <article class="card case-card">
+            <a class="case-card__image" href="portfolio/leadership-simulations/index.html">
+              <picture>
+                <source media="(min-width:821px)" srcset="assets/img/home/case-leadership-wide.png">
+                <img src="assets/img/home/case-leadership.png" alt="Trust board in Arabic with overall trust and four metric cards" loading="lazy" width="1200" height="683">
+              </picture>
+            </a>
+            <div class="case-card__body">
+              <span class="case-card__label">Case study 1 · Saudi real-estate developer · 2025–2026</span>
+              <h4>Three leadership simulations that score trust and capability</h4>
+              <ul class="case-card__steps">
+                <li>
+                  <strong>Problem</strong>
+                  <span>Leaders knew the competency model. The client needed to see them act on it.</span>
+                </li>
+                <li>
+                  <strong>Design</strong>
+                  <span>Every decision traces back to a behaviour the client cares about, for managers and unit leaders.</span>
+                </li>
+                <li>
+                  <strong>Measured</strong>
+                  <span>Every choice moves a score, and each simulation ends with a report the learner can act on.</span>
+                </li>
+              </ul>
+              <p class="case-card__role">My role: Instructional design and scoring logic. Built by the team.</p>
+              <a class="case-card__link" href="portfolio/leadership-simulations/index.html">Read the case study →</a>
+            </div>
+          </article>
+          <article class="card case-card">
+            <a class="case-card__image" href="portfolio/xapi-at-scale/index.html">
+              <picture>
+                <source media="(min-width:821px)" srcset="assets/img/home/case-xapi-wide.png">
+                <img src="assets/img/home/case-xapi.png" alt="xAPI Statement Generator form and the statement it generates, with dummy values" loading="lazy" width="1200" height="746">
+              </picture>
+            </a>
+            <div class="case-card__body">
+              <span class="case-card__label">Case study 2 · Financial-sector training academy · 2026</span>
+              <h4>xAPI at scale: 200+ custom statements mapped to a competency framework</h4>
+              <ul class="case-card__steps">
+                <li>
+                  <strong>Problem</strong>
+                  <span>The client wanted to know which competencies each learner practised, not just who finished.</span>
+                </li>
+                <li>
+                  <strong>Design</strong>
+                  <span>A statement generator and a validator I built with AI, so no developer typed JSON by hand.</span>
+                </li>
+                <li>
+                  <strong>Measured</strong>
+                  <span>Every statement linked to its competency, and every package tested in the LRS and the LMS.</span>
+                </li>
+              </ul>
+              <p class="case-card__role">My role: xAPI implementation and quality lead. Storyline by the team.</p>
+              <a class="case-card__link" href="portfolio/xapi-at-scale/index.html">Read the case study →</a>
+            </div>
+          </article>
+          <article class="card case-card">
+            <a class="case-card__image" href="portfolio/customer-service-sales-scenarios/index.html">
+              <picture>
+                <source media="(min-width:821px)" srcset="assets/img/home/case-cx-wide.png">
+                <img src="assets/img/home/case-cx.png" alt="Arabic phone complaint scene with the LAST steps and three responses to choose from" loading="lazy" width="1200" height="675">
+              </picture>
+            </a>
+            <div class="case-card__body">
+              <span class="case-card__label">Case study 3 · Financial-sector training academy · 2025</span>
+              <h4>Arabic branching scenarios for customer service and sales</h4>
+              <ul class="case-card__steps">
+                <li>
+                  <strong>Problem</strong>
+                  <span>Knowing a service model is easy. Using it with an angry customer on the line is not.</span>
+                </li>
+                <li>
+                  <strong>Design</strong>
+                  <span>Short practice built around real moments, with every branch prototyped in Twine first.</span>
+                </li>
+                <li>
+                  <strong>Measured</strong>
+                  <span>Learners see which step of the model they followed, and where the conversation turned.</span>
+                </li>
+              </ul>
+              <p class="case-card__role">My role: Design, Twine and Storyline. Graphics by the team.</p>
+              <a class="case-card__link" href="portfolio/customer-service-sales-scenarios/index.html">Read the case study →</a>
+            </div>
+          </article>
+          <div class="group-title">
+            <h3>Supporting work</h3>
+            <span>More builds that show range</span>
+          </div>
+          <div class="project-grid">
+            <a class="card project-card project-card--wide" href="portfolio/spanish-learning-analytics/index.html">
+              <picture>
+                <source media="(min-width:981px)" srcset="assets/img/home/card-spanish-tall-640.png 640w, assets/img/home/card-spanish-tall-1000.png 1000w" sizes="320px">
+                <img src="assets/img/home/card-spanish-640.png" srcset="assets/img/home/card-spanish-640.png 640w, assets/img/home/card-spanish-1280.png 1280w" sizes="calc(100vw - 40px)" alt="Spanish learning dashboard with study time and effort by month" loading="lazy" width="640" height="400">
+              </picture>
+              <div class="project-card__body">
+                <small class="project-card__label">Personal project</small>
+                <h4>Spanish learning analytics: from xAPI to a live dashboard</h4>
+                <p>My own learning logged as xAPI statements, stored in an LRS, synced with Python and turned into a dashboard.</p>
+                <div class="tag-list">
+                  <span class="tag">Learning analytics</span>
+                  <span class="tag">xAPI</span>
+                  <span class="tag">Built with AI</span>
+                </div>
+              </div>
+            </a>
+            <a class="card project-card" href="portfolio/clear-coaching-scenario/index.html">
+              <img src="assets/img/home/card-clear-640.png" srcset="assets/img/home/card-clear-640.png 640w, assets/img/home/card-clear-1280.png 1280w" sizes="(max-width:520px) calc(100vw - 40px), (max-width:980px) calc(50vw - 40px), 300px" alt="Session Effectiveness result screen with Path Efficiency, Decision Quality and Duration Efficiency scores" loading="lazy" width="640" height="400">
+              <div class="project-card__body">
+                <small class="project-card__label">Coaching scenario</small>
+                <h4>CLEAR: coaching a new team leader</h4>
+                <p>12 decision points, recovery paths and a session effectiveness report.</p>
+                <div class="tag-list">
+                  <span class="tag">Design</span>
+                  <span class="tag">Scoring logic</span>
+                  <span class="tag">Twine</span>
+                </div>
+              </div>
+            </a>
+            <a class="card project-card" href="portfolio/sbi-feedback-builder/index.html">
+              <img src="assets/img/home/card-sbi-640.png" srcset="assets/img/home/card-sbi-640.png 640w, assets/img/home/card-sbi-1280.png 1280w" sizes="(max-width:520px) calc(100vw - 40px), (max-width:980px) calc(50vw - 40px), 300px" alt="SBI Feedback Builder with empty Situation, Behaviour and Impact boxes and statements to choose from" loading="lazy" width="640" height="400">
+              <div class="project-card__body">
+                <small class="project-card__label">Feedback practice</small>
+                <h4>SBI Feedback Builder</h4>
+                <p>Practise giving feedback that's specific, not vague.</p>
+                <div class="tag-list">
+                  <span class="tag">Design</span>
+                  <span class="tag">Visuals</span>
+                  <span class="tag">Storyline</span>
+                </div>
+              </div>
+            </a>
+            <a class="card project-card" href="portfolio/grow-model/index.html">
+              <picture>
+                <source media="(max-width:560px)" srcset="assets/img/home/card-grow-phone-720.png 720w, assets/img/home/card-grow-phone-1360.png 1360w" sizes="calc(100vw - 40px)">
+                <img src="assets/img/home/card-grow-640.png" srcset="assets/img/home/card-grow-640.png 640w, assets/img/home/card-grow-1224.png 1224w" sizes="(max-width:520px) calc(100vw - 40px), (max-width:980px) calc(50vw - 40px), 300px" alt="Course cover: The GROW Model of Coaching" loading="lazy" width="640" height="400">
+              </picture>
+              <div class="project-card__body">
+                <small class="project-card__label">Coaching scenario</small>
+                <h4>The GROW model of coaching</h4>
+                <p>A full coaching session with a struggling employee, choosing what to ask at every step.</p>
+                <div class="tag-list">
+                  <span class="tag">Design</span>
+                  <span class="tag">Storyline</span>
+                </div>
+              </div>
+            </a>
+            <a class="card project-card" href="portfolio/employee-onboarding/index.html">
+              <img src="assets/img/home/card-onboarding-640.png" srcset="assets/img/home/card-onboarding-640.png 640w, assets/img/home/card-onboarding-720.png 720w" sizes="(max-width:520px) calc(100vw - 40px), (max-width:980px) calc(50vw - 40px), 300px" alt="Close-up of an isometric office with departments and employees at work" loading="lazy" width="640" height="400">
+              <div class="project-card__body">
+                <small class="project-card__label">Onboarding</small>
+                <h4>Employee onboarding</h4>
+                <p>New joiners explore the company's strategy and its departments, room by room.</p>
+                <div class="tag-list">
+                  <span class="tag">Design</span>
+                  <span class="tag">Storyline</span>
+                </div>
+              </div>
+            </a>
+            <a class="card project-card" href="portfolio/safety-training/index.html">
+              <img src="assets/img/home/card-safety-640.png" srcset="assets/img/home/card-safety-640.png 640w, assets/img/home/card-safety-1111.png 1111w" sizes="(max-width:520px) calc(100vw - 40px), (max-width:980px) calc(50vw - 40px), 300px" alt="Arabic course cover for occupational health and safety basics" loading="lazy" width="640" height="400">
+              <div class="project-card__body">
+                <small class="project-card__label">Safety training</small>
+                <h4>Health and safety essentials</h4>
+                <p>A safety course built around decisions, in Arabic and English.</p>
+                <div class="tag-list">
+                  <span class="tag">Design</span>
+                  <span class="tag">Visuals</span>
+                  <span class="tag">Storyline</span>
+                </div>
+              </div>
+            </a>
+            <a class="card project-card" href="portfolio/leadership-program/index.html">
+              <img src="assets/img/home/card-triz-640.png" srcset="assets/img/home/card-triz-640.png 640w, assets/img/home/card-triz-1234.png 1234w" sizes="(max-width:520px) calc(100vw - 40px), (max-width:980px) calc(50vw - 40px), 300px" alt="TRIZ workshop activity with an idea quality score and drag-and-drop ideas" loading="lazy" width="640" height="400">
+              <div class="project-card__body">
+                <small class="project-card__label">Leadership program</small>
+                <h4>Transformational leadership program</h4>
+                <p>Seven modules of short videos, each followed by something leaders apply to their own teams.</p>
+                <div class="tag-list">
+                  <span class="tag">Design</span>
+                  <span class="tag">Video storyboards</span>
+                  <span class="tag">Canvas LMS</span>
+                </div>
+              </div>
+            </a>
+          </div>
+          <p class="small-note">Screens redesigned or recreated with dummy data to protect client confidentiality.</p>
+        </div>
+      </section>
+
+      <section class="section section--dark" id="contact">
+        <div class="container contact__layout">
+          <div>
+            <h2>Contact</h2>
+            <p class="intro">Planning a scenario, a simulation or an xAPI rollout? Tell me what people need to do differently, and we'll start there.</p>
+            <ul class="contact-list">
+              <li>
+                <span class="contact-list__icon">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" /><path d="m3 7 9 6 9-6" /></svg>
+                  <span class="visually-hidden">Email: </span>
+                </span>
+                <a href="mailto:contact@shaabanahmed.com">contact@shaabanahmed.com</a>
+              </li>
+              <li>
+                <span class="contact-list__icon">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3" /><path d="M8 11v5.5" /><path d="M8 7.6v.01" /><path d="M12 16.5V11" /><path d="M12 13.5a2.5 2.5 0 0 1 5 0v3" /></svg>
+                  <span class="visually-hidden">LinkedIn: </span>
+                </span>
+                <a href="https://www.linkedin.com/in/shaaban-ahmed" target="_blank" rel="noopener">linkedin.com/in/shaaban-ahmed</a>
+              </li>
+              <li><span class="contact-list__icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 1 1 14 0c0 4.8-7 11-7 11z" /><circle cx="12" cy="10" r="2.5" /></svg><span class="visually-hidden">Location: </span></span>Cairo, Egypt · working remotely</li>
+            </ul>
+          </div>
+          <form class="contact-form" action="https://formspree.io/f/xjvjeqrp" method="POST">
+            <label for="f-name">
+              Name
+              <input id="f-name" name="Name" autocomplete="name" required type="text">
+            </label>
+            <label for="f-email">
+              Email
+              <input id="f-email" name="Email" type="email" autocomplete="email" required>
+            </label>
+            <label for="f-msg">
+              Message
+              <textarea id="f-msg" name="Message" required></textarea>
+            </label>
+            <button class="button button--primary" type="submit">Send message</button>
+            <p class="contact-form__status" role="status"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER: the same on every page. See README, "Change the menu or footer". -->
+    <footer class="site-footer">
+      <div class="container site-footer__inner">
+        <span>© 2027 Shaaban Ahmed</span>
+        <span><a href="#portfolio">Portfolio</a><a href="#contact">Contact</a><a href="blog.html">Blog</a></span>
+      </div>
+    </footer>
+
+    <button class="back-to-top" type="button" aria-label="Back to top">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7" /></svg>
+    </button>
+    <!-- END FOOTER -->
+  </body>
 </html>

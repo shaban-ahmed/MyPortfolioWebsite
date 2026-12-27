@@ -1,127 +1,287 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <!-- Global site tag (gtag.js) - Google Analytics -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-HDLQS746VY"></script>
-    <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
-        gtag('js', new Date());
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
 
-        gtag('config', 'G-HDLQS746VY');
-    </script>
+    <title>Blog | Shaaban Ahmed</title>
+    <meta name="description" content="Articles by Shaaban Ahmed about learning design, in Arabic and English.">
+    <link rel="canonical" href="https://shaabanahmed.com/blog.html">
+    <link rel="icon" type="image/png" href="assets/img/site-icon.png">
 
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Blog | The Learning Architect</title>
-    <link rel="icon" type="image/x-icon" href="images/Sh-logo-blue.png">
+    <!-- The preview shown when the page is shared -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Shaaban Ahmed">
+    <meta property="og:title" content="Blog | Shaaban Ahmed">
+    <meta property="og:description" content="Articles by Shaaban Ahmed about learning design, in Arabic and English.">
+    <meta property="og:url" content="https://shaabanahmed.com/blog.html">
+    <meta property="og:image" content="https://shaabanahmed.com/assets/img/home/portrait-jacket.jpg">
+    <meta property="og:image:width" content="720">
+    <meta property="og:image:height" content="720">
+    <meta name="twitter:card" content="summary">
 
-    <!-- Main Stylesheet CSS File -->
-    <link rel="stylesheet" href="css/blog.css">
-    <!-- Normalize CSS File -->
-    <link rel="stylesheet" href="css/normalize.css">
-    <!-- Font Aswome Library -->
-    <link rel="stylesheet" href="css/all.min.css">
-    <!-- Goofle Fonts(Oswald) -->
-    <link rel="preconnect" href="https://fonts.gstatic.com">
-    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200;300;400;600;700&display=swap" rel="stylesheet">
-    <!-- Goofle Fonts(Tajawa) for Arabic Content -->
+    <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800;900&display=swap" rel="stylesheet">
-    <!-- Script for toggle menu -->
-    <script type="text/javascript" src="JS/myScript.js"></script>
-</head>
-<body>
-    <!-- Start Header -->
-    <header>
-        <div class="container">
-            <p class="logo">Shaaban <span>Ahmed</span></p>
-            <nav>
-                <a href="javascript:void(0);" class="icon" onclick="myFunction()"><i class="fas fa-bars toggle-menu"></i></a>
-                <ul id="myLinks">
-                    <li><a href="index.html#home" target="">Home</a></li>
-                    <li><a href="index.html#about" target="">About</a></li>
-                    <li><a href="index.html#portfolio" target="">Portfolio</a></li>
-                    <li><a href="index.html#contact" target="">Contact</a></li>
-                    <li><a href="blog.html">Blog</a></li>
-                </ul>
-            </nav>
-        </div>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&amp;family=Inter:wght@400;500;600&amp;family=IBM+Plex+Sans+Arabic:wght@400;600&amp;display=swap">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="assets/css/base.css">
+    <link rel="stylesheet" href="assets/css/layout.css">
+    <link rel="stylesheet" href="assets/css/components.css">
+    <link rel="stylesheet" href="assets/css/blog.css">
+
+    <!-- Scripts -->
+    <script src="assets/js/main.js" defer></script>
+
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-HDLQS746VY"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-HDLQS746VY');
+    </script>
+  </head>
+  <body>
+    <!-- MENU: the same on every page. See README, "Change the menu or footer". -->
+    <header class="site-header">
+      <div class="container site-header__inner">
+        <a class="site-logo" href="index.html#home">Shaaban <b>Ahmed</b></a>
+        <nav class="site-nav" aria-label="Main">
+          <button class="site-nav__button" type="button" aria-expanded="false" aria-controls="menu-list" aria-label="Open menu">☰</button>
+          <ul class="site-nav__list" id="menu-list">
+            <li><a href="index.html#home">Home</a></li>
+            <li><a href="index.html#about">About</a></li>
+            <li><a href="index.html#portfolio">Portfolio</a></li>
+            <li><a href="index.html#contact">Contact</a></li>
+            <li><a href="blog.html" aria-current="page">Blog</a></li>
+          </ul>
+        </nav>
+      </div>
     </header>
-<!-- End Header -->
-<!-- Start Blog Landing -->
-<div class="landing-blog" style="background-image: url(images/blog-landing.jpg);">
-    <div class="blog-brief">
-        <h1>The Learning Architect Blog</h1>
-        <p>Share what you know. Share what you have learned. 
-            Share so you can grow and others can grow.
-        </p>
-    </div>
-</div>
-<!-- Start Blog Landing -->
- <!-- End Article Cards -->
- <div class="resources" class="arabic-text">
-    <div class="container">
-        <div class="resources-content">
-            <!-- <a href="blog posts/why-you-should-write-script.html" style="text-decoration: none; color: black;">
-                <div class="article-card">
-                    <img src="images/Blog Images/whyscript.png" alt="">
-                    <div class="info">
-                        <h3 class="post-title">أهمية كتابة اسكريبت للكورسات الأونلاين</h3>
-                        <p >ليه مهم نكتب اسكربت؟ ايه اللي ممكن يحصل نتيجة 
-                            الارتجال سواء للمتعلم أو للشركة أو للمصمم التعليمي؟
-                        </p>
-                        <a href="blog posts/why-you-should-write-script.html" class="read-more" target="">المزيد...</a>
-                    </div>
-                </div>
-            </a> -->
-            <div class="article-card">
-                <img src="images/Blog Images/whyscript.png" alt="">
-                <div class="info">
-                    <h3 class="post-title">أهمية كتابة اسكريبت للكورسات الأونلاين</h3>
-                    <p >ليه مهم نكتب اسكربت؟ ايه اللي ممكن يحصل نتيجة 
-                        الارتجال سواء للمتعلم أو للشركة أو للمصمم التعليمي؟
-                    </p>
-                    <a href="blog/أهمية_كتابة_اسكريبت _للكورسات_الأونلاين.html" class="read-more" target="">المزيد...</a>
-                </div>
-            </div>
-            <div class="article-card">
-                <img src="images/Blog Images/how2script.png" alt="">
-                <div class="info">
-                    <h3 class="post-title">ازاي تكتب اسكريبت فيديو تعليمي</h3>
-                    <p>المشكلة فى كتابة الاسكربت مش هي هتقول ايه، ولكن هتقولها ازاي. 
-                        في المقال ده هتعرف 
-                        ايه الخطوات اللي تقدر تمشي عليها عشان تكتب اسكربت جيد.
-                    </p>
-                    <a href="blog/ازاي_تكتب_اسكريبت_فيديو_تعليمي.html" class="read-more" target="">المزيد...</a>
-                </div>
-            </div>
-            <div class="article-card">
-                <img src="images/Blog Images/whyLOs.png" alt="">
-                <div class="info">
-                    <h3 class="post-title">ليه تكتب أهداف تعليمية؟!</h3>
-                    <p>ليه مهم نكتب أهداف تعليمية وهتفرق فى ايه، ما نعمل المحتوى علطول وخلاص؟!
-                        فى البوست ده هتعرف 6 أسباب لأهمية كتابة
-                        الـ learning objectives.
-                    </p>
-                    <a href="blog/ليه_تكتب_أهداف_تعليمية؟.html" class="read-more" target="">المزيد...</a>
-                </div>
-            </div>
+    <!-- END MENU -->
+
+    <main>
+      <section class="section section--dark blog-header">
+        <div class="container">
+          <h1>Blog</h1>
+          <p class="intro">I love writing and helping others learn. Here I share my work and what I'm learning about learning design.</p>
         </div>
-    </div>
-</div>
-<!-- End Article Cards -->
-<!-- Start Footer -->
- <div class="footer">
-    <div class="container">
-        <p>
-            &copy; 2021 Shaaban Ahmed | Learning Architect - 
-            <span>All Rights Reserved</span>
-        </p>
-    </div>
-</div>
-<!-- End Footer -->
-</body>
+      </section>
+
+      <!-- FEATURED: always 3 posts. To change one, swap its <li> with one from "All posts" below -->
+      <section class="section blog-featured">
+        <div class="container">
+          <h2 class="blog-title">Featured</h2>
+          <ul class="post-grid">
+            <li>
+              <article class="card post-card">
+                <img class="post-card__cover" src="assets/img/blog/cover-sbi.svg" alt="" width="640" height="334">
+                <div class="post-card__meta">
+                  <time datetime="2025-07-15">15 July 2025</time>
+                  <span class="tag">English</span>
+                </div>
+                <div class="post-card__body">
+                  <h3><a href="blog/sbi-feedback-builder.html">SBI Feedback Builder Tool</a></h3>
+                  <p>This approach helps learners actively apply the SBI model by constructing feedback themselves, with tailored feedback for each part in their attempt.</p>
+                </div>
+              </article>
+            </li>
+            <li>
+              <article class="card post-card">
+                <img class="post-card__cover" src="assets/img/blog/cover-leaderboard.svg" alt="" width="640" height="334">
+                <div class="post-card__meta">
+                  <time datetime="2025-02-12">12 February 2025</time>
+                  <span class="tag">Arabic</span>
+                </div>
+                <div class="post-card__body" lang="ar" dir="rtl">
+                  <h3><a href="blog/self-leaderboard.html">Self-Leaderboard</a></h3>
+                  <p>الـ leaderboard مش لازم تكون بين مجموعة من المتعلمين؛ ممكن تكون بين محاولات المتعلم نفسه.</p>
+                </div>
+              </article>
+            </li>
+            <li>
+              <article class="card post-card">
+                <img class="post-card__cover" src="assets/img/blog/cover-learning-journey.svg" alt="" width="640" height="334">
+                <div class="post-card__meta">
+                  <time datetime="2021-06-13">13 June 2021</time>
+                  <span class="tag">Arabic</span>
+                </div>
+                <div class="post-card__body" lang="ar" dir="rtl">
+                  <h3><a href="blog/learning-journey.html">هل التعلم هو حضور كورس وبس، ولا رحلة محتاجة تصميم؟</a></h3>
+                  <p>التعلم مش مجرد حدث، هو رحلة بتحتاج وقت وصبر ورغبة وتطبيق</p>
+                </div>
+              </article>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- END FEATURED -->
+      <section class="section section--grey blog-all">
+        <div class="container">
+          <h2 class="blog-title">All posts</h2>
+          <ul class="post-grid">
+            <li>
+              <article class="card post-card">
+                <img class="post-card__cover" src="assets/img/blog/cover-language-identity.jpg" alt="" width="1200" height="627">
+                <div class="post-card__meta">
+                  <time datetime="2026-10-21">21 October 2026</time>
+                  <span class="tag">Arabic</span>
+                </div>
+                <div class="post-card__body" lang="ar" dir="rtl">
+                  <h3><a href="blog/language-identity-learning.html">عن اللغة والهوية والتفكير والتعليم</a></h3>
+                  <p>اللغة مش مجرد وسيلة تواصل زي ما البعض بيقول، لكنها كمان وعاء للثقافة والتراث، وأداة للتفكير والتعبير عن المعرفة</p>
+                </div>
+              </article>
+            </li>
+            <li>
+              <article class="card post-card">
+                <img class="post-card__cover" src="assets/img/blog/cover-motivation.jpg" alt="" width="1200" height="627">
+                <div class="post-card__meta">
+                  <time datetime="2024-11-23">23 November 2024</time>
+                  <span class="tag">Arabic</span>
+                </div>
+                <div class="post-card__body" lang="ar" dir="rtl">
+                  <h3><a href="blog/%D9%86%D8%B8%D8%B1%D9%8A%D8%A9_%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%8A%D8%A7%D8%AC%D8%A7%D8%AA_%D8%A7%D9%84%D8%AB%D9%84%D8%A7%D8%AB_%D9%81%D9%8A_%D8%A7%D9%84%D8%AA%D8%AD%D9%81%D9%8A%D8%B2.html">التحفيز: نظرية الاحتياجات الثلاث</a></h3>
+                  <p>ازاي ممكن نستفيد من نظرية الدوافع دي في التصميم التعليمي بشكل عام</p>
+                </div>
+              </article>
+            </li>
+            <li>
+              <article class="card post-card">
+                <img class="post-card__cover" src="assets/img/blog/cover-revelation.jpg" alt="" width="1200" height="627">
+                <div class="post-card__meta">
+                  <time datetime="2023-06-10">10 June 2023</time>
+                  <span class="tag">Arabic</span>
+                </div>
+                <div class="post-card__body" lang="ar" dir="rtl">
+                  <h3><a href="blog/revelation-science-curriculum.html">كيف ننطلق من الوحي في المناهج التعليمية؟ منهج العلوم نموذجاً</a></h3>
+                  <p>هاخد بعض النماذج من كتاب العلوم الصف الخامس الابتدائي (الترم التاني) كمثال</p>
+                </div>
+              </article>
+            </li>
+            <li>
+              <article class="card post-card">
+                <img class="post-card__cover" src="assets/img/blog/cover-ui-principles.jpg" alt="" width="1200" height="627">
+                <div class="post-card__meta">
+                  <time datetime="2022-04-10">10 April 2022</time>
+                  <span class="tag">Arabic</span>
+                </div>
+                <div class="post-card__body" lang="ar" dir="rtl">
+                  <h3><a href="blog/ui-design-principles.html">أهم مبادئ تصميم واجهة المستخدم، وتطبيقها في الـ eLearning</a></h3>
+                  <p>أهم 7 مبادئ، وإزاي تطبقهم وكمان 4 تحديات تعملها عشان تطبق المبادئ دي</p>
+                </div>
+              </article>
+            </li>
+            <li>
+              <article class="card post-card">
+                <img class="post-card__cover" src="assets/img/blog/cover-ui-challenges.jpg" alt="" width="1200" height="627">
+                <div class="post-card__meta">
+                  <time datetime="2022-03-31">31 March 2022</time>
+                  <span class="tag">Arabic</span>
+                </div>
+                <div class="post-card__body" lang="ar" dir="rtl">
+                  <h3><a href="blog/%D8%AA%D8%AD%D8%AF%D9%8A%D8%A7%D8%AA_%D9%85%D9%82%D8%A7%D9%84_%D8%B9%D9%86%D8%A7%D8%B5%D8%B1_%D8%AA%D8%B5%D9%85%D9%8A%D9%85_%D9%88%D8%A7%D8%AC%D9%87%D8%A9_%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%AE%D8%AF%D9%85.html">تحديات مقال مبادئ تصميم واجهة المستخدم</a></h3>
+                  <p>التحديات دي هتساعدك تطبق الـ 7 مبادئ اللي اتكلمت عنهم</p>
+                </div>
+              </article>
+            </li>
+            <li>
+              <article class="card post-card">
+                <img class="post-card__cover" src="assets/img/blog/cover-start-in-id.svg" alt="" width="640" height="334">
+                <div class="post-card__meta">
+                  <time datetime="2022-02-20">20 February 2022</time>
+                  <span class="tag">Arabic</span>
+                </div>
+                <div class="post-card__body" lang="ar" dir="rtl">
+                  <h3><a href="blog/start-in-id-elearning.html">ازاي تبدأ في ID أو eLearning</a></h3>
+                  <p>قائمة بسيطة بالحاجات الأساسية من وجهة نظري</p>
+                </div>
+              </article>
+            </li>
+            <li>
+              <article class="card post-card">
+                <img class="post-card__cover" src="assets/img/blog/cover-objectives.jpg" alt="" width="1200" height="627">
+                <div class="post-card__meta">
+                  <time datetime="2021-08-11">11 August 2021</time>
+                  <span class="tag">Arabic</span>
+                </div>
+                <div class="post-card__body" lang="ar" dir="rtl">
+                  <h3><a href="blog/learning-objectives-guide.html">الأهداف التعليمية؛ ما هي، أهميتها، وكيف تكتبها؟</a></h3>
+                  <p>فى المقال ده هتعرف يعني ايه أهداف تعليمية، أهمية كتابتها، وازاي تستخدم ABCD Model و Bloom's Taxonomy فى كتابة الأهداف التعليمية؟</p>
+                </div>
+              </article>
+            </li>
+            <li>
+              <article class="card post-card">
+                <img class="post-card__cover" src="assets/img/blog/cover-training-performance.svg" alt="" width="640" height="334">
+                <div class="post-card__meta">
+                  <time datetime="2021-07-29">29 July 2021</time>
+                  <span class="tag">Arabic</span>
+                </div>
+                <div class="post-card__body" lang="ar" dir="rtl">
+                  <h3><a href="blog/training-and-performance.html">هل التدريب هيحل مشكلة الأداء؟</a></h3>
+                  <p>مش كل مشكلة أداء حلها تدريب أو تجربة تعلم، عشان تحل مشكلة ضعف الأداء اعرف الأول ايه أسبابها</p>
+                </div>
+              </article>
+            </li>
+            <li>
+              <article class="card post-card">
+                <img class="post-card__cover" src="assets/img/blog/cover-why-script.jpg" alt="" width="1200" height="627">
+                <div class="post-card__meta">
+                  <time datetime="2021-07-06">6 July 2021</time>
+                  <span class="tag">Arabic</span>
+                </div>
+                <div class="post-card__body" lang="ar" dir="rtl">
+                  <h3><a href="blog/%D8%A3%D9%87%D9%85%D9%8A%D8%A9_%D9%83%D8%AA%D8%A7%D8%A8%D8%A9_%D8%A7%D8%B3%D9%83%D8%B1%D9%8A%D8%A8%D8%AA_%D9%84%D9%84%D9%83%D9%88%D8%B1%D8%B3%D8%A7%D8%AA_%D8%A7%D9%84%D8%A3%D9%88%D9%86%D9%84%D8%A7%D9%8A%D9%86.html">أهمية كتابة اسكريبت للكورسات الأونلاين</a></h3>
+                  <p>ليه مهم نكتب اسكربت؟ ايه اللي ممكن يحصل نتيجة الارتجال سواء للمتعلم أو للشركة أو للمصمم التعليمي؟</p>
+                </div>
+              </article>
+            </li>
+            <li>
+              <article class="card post-card">
+                <img class="post-card__cover" src="assets/img/blog/cover-how-to-script.jpg" alt="" width="1200" height="627">
+                <div class="post-card__meta">
+                  <time datetime="2021-06-27">27 June 2021</time>
+                  <span class="tag">Arabic</span>
+                </div>
+                <div class="post-card__body" lang="ar" dir="rtl">
+                  <h3><a href="blog/%D8%A7%D8%B2%D8%A7%D9%8A_%D8%AA%D9%83%D8%AA%D8%A8_%D8%A7%D8%B3%D9%83%D8%B1%D9%8A%D8%A8%D8%AA_%D9%81%D9%8A%D8%AF%D9%8A%D9%88_%D8%AA%D8%B9%D9%84%D9%8A%D9%85%D9%8A.html">ازاي تكتب اسكريبت فيديو تعليمي</a></h3>
+                  <p>المشكلة فى كتابة الاسكربت مش هي هتقول ايه، ولكن هتقولها ازاي. في المقال ده هتعرف ايه الخطوات اللي تقدر تمشي عليها عشان تكتب اسكربت جيد.</p>
+                </div>
+              </article>
+            </li>
+            <li>
+              <article class="card post-card">
+                <img class="post-card__cover" src="assets/img/blog/cover-why-objectives.jpg" alt="" width="1200" height="627">
+                <div class="post-card__meta">
+                  <time datetime="2021-06-25">25 June 2021</time>
+                  <span class="tag">Arabic</span>
+                </div>
+                <div class="post-card__body" lang="ar" dir="rtl">
+                  <h3><a href="blog/%D9%84%D9%8A%D9%87_%D8%AA%D9%83%D8%AA%D8%A8_%D8%A3%D9%87%D8%AF%D8%A7%D9%81_%D8%AA%D8%B9%D9%84%D9%8A%D9%85%D9%8A%D8%A9%D8%9F.html">ليه تكتب أهداف تعليمية؟!</a></h3>
+                  <p>ليه مهم نكتب أهداف تعليمية وهتفرق فى ايه، ما نعمل المحتوى علطول وخلاص؟! فى البوست ده هتعرف 6 أسباب لأهمية كتابة الـ learning objectives.</p>
+                </div>
+              </article>
+            </li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER: the same on every page. See README, "Change the menu or footer". -->
+    <footer class="site-footer">
+      <div class="container site-footer__inner">
+        <span>© 2027 Shaaban Ahmed</span>
+        <span><a href="index.html#portfolio">Portfolio</a><a href="index.html#contact">Contact</a><a href="blog.html">Blog</a></span>
+      </div>
+    </footer>
+
+    <button class="back-to-top" type="button" aria-label="Back to top">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7" /></svg>
+    </button>
+    <!-- END FOOTER -->
+  </body>
 </html>

@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>SBI Feedback Builder Tool</title>
+    <meta name="description" content="How the SBI Feedback Builder helps learners build clear Situation, Behaviour and Impact feedback.">
+    <link rel="canonical" href="https://shaabanahmed.com/blog/sbi-feedback-builder.html">
+    <link rel="icon" type="image/png" href="../assets/img/site-icon.png">
+
+    <!-- The preview shown when the page is shared -->
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Shaaban Ahmed">
+    <meta property="og:title" content="SBI Feedback Builder Tool">
+    <meta property="og:description" content="How the SBI Feedback Builder helps learners build clear Situation, Behaviour and Impact feedback.">
+    <meta property="og:url" content="https://shaabanahmed.com/blog/sbi-feedback-builder.html">
+    <meta property="og:image" content="https://shaabanahmed.com/portfolio/sbi-feedback-builder/img/sbi_builder_1360.png">
+    <meta property="og:image:width" content="1360">
+    <meta property="og:image:height" content="762">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&amp;family=Inter:wght@400;500;600&amp;family=IBM+Plex+Sans+Arabic:wght@400;600&amp;display=swap">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="../assets/css/base.css">
+    <link rel="stylesheet" href="../assets/css/layout.css">
+    <link rel="stylesheet" href="../assets/css/components.css">
+    <link rel="stylesheet" href="../assets/css/blog.css">
+
+    <!-- Scripts -->
+    <script src="../assets/js/main.js" defer></script>
+
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-HDLQS746VY"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-HDLQS746VY');
+    </script>
+  </head>
+  <body>
+    <!-- MENU: the same on every page. See README, "Change the menu or footer". -->
+    <header class="site-header">
+      <div class="container site-header__inner">
+        <a class="site-logo" href="../index.html#home">Shaaban <b>Ahmed</b></a>
+        <nav class="site-nav" aria-label="Main">
+          <button class="site-nav__button" type="button" aria-expanded="false" aria-controls="menu-list" aria-label="Open menu">☰</button>
+          <ul class="site-nav__list" id="menu-list">
+            <li><a href="../index.html#home">Home</a></li>
+            <li><a href="../index.html#about">About</a></li>
+            <li><a href="../index.html#portfolio">Portfolio</a></li>
+            <li><a href="../index.html#contact">Contact</a></li>
+            <li><a href="../blog.html" aria-current="true">Blog</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <!-- END MENU -->
+
+    <main class="article-page--english">
+      <section class="section section--dark article-header">
+        <div class="container container--narrow">
+          <a class="back-link" lang="en" dir="ltr" href="../blog.html">← Back to blog</a>
+          <div class="article-header__text">
+            <h1>SBI Feedback Builder Tool</h1>
+            <p class="article-header__byline">15 July 2025 <b>by</b> Shaaban Ahmed</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section article-section">
+        <div class="container container--narrow">
+          <article class="article">
+            <p>Inspired by a <a href="https://youtu.be/swjUWYJPL-g" target="_blank" rel="noopener">video</a> by Marie-Jo Leroux on soft skills training, I built this SBI Feedback Builder.</p>
+            <h2>Here’s how it works:</h2>
+            <img class="article__image" src="../portfolio/sbi-feedback-builder/img/sbi_builder_1360.png" srcset="../portfolio/sbi-feedback-builder/img/sbi_builder_680.png 680w, ../portfolio/sbi-feedback-builder/img/sbi_builder_1360.png 1360w" sizes="(max-width:760px) 92vw, 720px" alt="The SBI Feedback Builder: a scenario, drop areas for Situation, Behavior and Impact, and a list of statements to drag" width="1360" height="765" loading="lazy">
+            <ul>
+              <li>Effective feedback using the SBI model includes three parts: Situation, Behavior, Impact.</li>
+              <li>Learners drag items (6–9 items) into the correct targets to construct a feedback message.</li>
+              <li>There's an ideal combination (all best items in the right sequence)</li>
+              <li>There is a misplacement case (for example, dragging Situation-item into the Behavior target)</li>
+              <li>Also, there is a mix of good, okay, and poor-quality items, so even if learners get the structure right, they still need to think critically about clarity and specificity.</li>
+            </ul>
+            <h2>Here’s how I structured the feedback for each case:</h2>
+            <ul>
+              <li>Ideal Feedback: All ideal items are in the correct targets. In this case, general feedback is presented.</li>
+              <li>Misplaced Items: If an item is dragged into the wrong target, I provide a general “try again” feedback. (This can be improved by highlighting the misplaced item; drag incorrect state is a good start)</li>
+              <li>Partial Match (my favorite part): This is when the structure is right but the quality of items varies. In this case, I generate dynamic feedback.</li>
+            </ul>
+            <p>Each item is tied to a text message that belongs to variables: S_feedback_msg, B_feedback_msg, and I_feedback_msg.</p>
+            <p>When the learner clicks submit, the message appears like this:</p>
+            <blockquote lang="en" dir="ltr">“You're getting there. You [S_feedback_msg], [B_feedback_msg], and [I_feedback_msg]. Try again.”</blockquote>
+            <p>This approach helps learners actively apply the SBI model by constructing feedback themselves, with tailored feedback for each part in their attempt.</p>
+            <p><a href="../portfolio/sbi-feedback-builder/index.html">See the full SBI Feedback Builder sample</a></p>
+          </article>
+          <section class="related" lang="en" dir="ltr">
+            <h2>Related posts</h2>
+            <ul>
+              <li>
+                <div class="card related-card">
+                  <img class="related-card__cover" src="../assets/img/blog/cover-leaderboard.svg" alt="" width="640" height="334" loading="lazy">
+                  <div class="related-card__body">
+                    <time lang="en" dir="ltr" datetime="2025-02-12">12 February 2025</time>
+                    <h3 dir="rtl"><a href="self-leaderboard.html">Self-Leaderboard</a></h3>
+                  </div>
+                </div>
+              </li>
+              <li>
+                <div class="card related-card">
+                  <img class="related-card__cover" src="../assets/img/blog/cover-learning-journey.svg" alt="" width="640" height="334" loading="lazy">
+                  <div class="related-card__body">
+                    <time lang="en" dir="ltr" datetime="2021-06-13">13 June 2021</time>
+                    <h3 dir="rtl"><a href="learning-journey.html">هل التعلم هو حضور كورس وبس، ولا رحلة محتاجة تصميم؟</a></h3>
+                  </div>
+                </div>
+              </li>
+            </ul>
+          </section>
+          <a class="back-link" lang="en" dir="ltr" href="../blog.html">← Back to blog</a>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER: the same on every page. See README, "Change the menu or footer". -->
+    <footer class="site-footer">
+      <div class="container site-footer__inner">
+        <span>© 2027 Shaaban Ahmed</span>
+        <span><a href="../index.html#portfolio">Portfolio</a><a href="../index.html#contact">Contact</a><a href="../blog.html">Blog</a></span>
+      </div>
+    </footer>
+
+    <button class="back-to-top" type="button" aria-label="Back to top">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7" /></svg>
+    </button>
+    <!-- END FOOTER -->
+  </body>
+</html>

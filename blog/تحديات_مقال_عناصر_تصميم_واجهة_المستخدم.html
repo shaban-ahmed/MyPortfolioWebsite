@@ -1,128 +1,142 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-    <!-- Global site tag (gtag.js) - Google Analytics -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-HDLQS746VY"></script>
-    <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
-        gtag('js', new Date());
+<html lang="ar" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
 
-        gtag('config', 'G-HDLQS746VY');
-    </script>
-
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>تحديات مقال عناصر تصميم واجهة المستخدم</title>
-    <link rel="icon" type="image/x-icon" href="../images/Sh-logo-blue.png">
-    <!-- Main Stylesheet CSS File -->
-    <link rel="stylesheet" href="../css/postBlog.css">
-    <!-- Normalize CSS File -->
-    <link rel="stylesheet" href="../css/normalize.css">
-    <!-- Font Aswome Library -->
-    <link rel="stylesheet" href="../css/all.min.css">
-    <!-- Goofle Fonts(Oswald) -->
-    <link rel="preconnect" href="https://fonts.gstatic.com">
-    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200;300;400;600;700&display=swap" rel="stylesheet">
-    <!-- Goofle Fonts(Tajawa) for Arabic Content -->
+    <meta name="description" content="تحديات عملية تساعدك تطبق مبادئ تصميم واجهة المستخدم الـ 7.">
+    <link rel="canonical" href="https://shaabanahmed.com/blog/%D8%AA%D8%AD%D8%AF%D9%8A%D8%A7%D8%AA_%D9%85%D9%82%D8%A7%D9%84_%D8%B9%D9%86%D8%A7%D8%B5%D8%B1_%D8%AA%D8%B5%D9%85%D9%8A%D9%85_%D9%88%D8%A7%D8%AC%D9%87%D8%A9_%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%AE%D8%AF%D9%85.html">
+    <link rel="icon" type="image/png" href="../assets/img/site-icon.png">
+
+    <!-- The preview shown when the page is shared -->
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Shaaban Ahmed">
+    <meta property="og:title" content="تحديات مقال عناصر تصميم واجهة المستخدم">
+    <meta property="og:description" content="تحديات عملية تساعدك تطبق مبادئ تصميم واجهة المستخدم الـ 7.">
+    <meta property="og:url" content="https://shaabanahmed.com/blog/%D8%AA%D8%AD%D8%AF%D9%8A%D8%A7%D8%AA_%D9%85%D9%82%D8%A7%D9%84_%D8%B9%D9%86%D8%A7%D8%B5%D8%B1_%D8%AA%D8%B5%D9%85%D9%8A%D9%85_%D9%88%D8%A7%D8%AC%D9%87%D8%A9_%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%AE%D8%AF%D9%85.html">
+    <meta property="og:image" content="https://shaabanahmed.com/assets/img/blog/cover-ui-challenges.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="627">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800;900&display=swap" rel="stylesheet">
-    <!-- Script for toggle menu -->
-    <script type="text/javascript" src="../JS/myScript.js"></script>
-</head>
-<body>
-    <!-- Start Header -->
-    <header>
-        <div class="container">
-            <p class="logo">Shaaban <span>Ahmed</span></p>
-            <nav>
-                <a href="javascript:void(0);" class="icon" onclick="myFunction()"><i class="fas fa-bars toggle-menu"></i></a>
-                <ul id="myLinks">
-                    <li><a href="../index.html#home" target="">Home</a></li>
-                    <li><a href="../index.html#about" target="">About</a></li>
-                    <li><a href="../index.html#portfolio" target="">Portfolio</a></li>
-                    <li><a href="../index.html#contact" target="">Contact</a></li>
-                    <li><a href="../blog.html">Blog</a></li>
-                </ul>
-            </nav>
-        </div>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&amp;family=Inter:wght@400;500;600&amp;family=IBM+Plex+Sans+Arabic:wght@400;600&amp;display=swap">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="../assets/css/base.css">
+    <link rel="stylesheet" href="../assets/css/layout.css">
+    <link rel="stylesheet" href="../assets/css/components.css">
+    <link rel="stylesheet" href="../assets/css/blog.css">
+
+    <!-- Scripts -->
+    <script src="../assets/js/main.js" defer></script>
+
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-HDLQS746VY"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-HDLQS746VY');
+    </script>
+  </head>
+  <body>
+    <!-- MENU: the same on every page. See README, "Change the menu or footer". -->
+    <header class="site-header" lang="en">
+      <div class="container site-header__inner">
+        <a class="site-logo" href="../index.html#home">Shaaban <b>Ahmed</b></a>
+        <nav class="site-nav" aria-label="Main">
+          <button class="site-nav__button" type="button" aria-expanded="false" aria-controls="menu-list" aria-label="Open menu">☰</button>
+          <ul class="site-nav__list" id="menu-list">
+            <li><a href="../index.html#home">Home</a></li>
+            <li><a href="../index.html#about">About</a></li>
+            <li><a href="../index.html#portfolio">Portfolio</a></li>
+            <li><a href="../index.html#contact">Contact</a></li>
+            <li><a href="../blog.html" aria-current="true">Blog</a></li>
+          </ul>
+        </nav>
+      </div>
     </header>
-<!-- End Header -->
- <!-- Start Posts -->
- <div class="blogPost" class="arabic-text">
-    <div class="container">
-        <div class="blogPost-content">
-            <div class="blogPost-info">
-                <h3 class="post-title">تحديات مقال مبادئ تصميم واجهة المستخدم</h3>
-                <p style="margin-top: 20px;">31/03/2022 <span style="font-weight: bold;">بقلم</span> شعبان أحمد</p>
-                <article>
-                    <p>
-                        دي التحديات الخاصة بمقال "مبادئ تصميم واجهة المستخدم - UI Principles & eLearning".
-                        التحديات دي هتساعدك تطبق الـ 7 مبادئ اللي اتكلمت عنهم.
-                    </p>
-                    <a href="https://www.linkedin.com/pulse/%25D8%25A3%25D9%2587%25D9%2585-%25D9%2585%25D8%25A8%25D8%25A7%25D8%25AF%25D8%25A6-%25D8%25AA%25D8%25B5%25D9%2585%25D9%258A%25D9%2585-%25D9%2588%25D8%25A7%25D8%25AC%25D9%2587%25D8%25A9-%25D8%25A7%25D9%2584%25D9%2585%25D8%25B3%25D8%25AA%25D8%25AE%25D8%25AF%25D9%2585-%25D9%2588%25D8%25AA%25D8%25B7%25D8%25A8%25D9%258A%25D9%2582%25D9%2587%25D8%25A7-%25D9%2581%25D9%258A-%25D8%25A7%25D9%2584%25D9%2580-elearning-ahmed" 
-                    class="read-more" target="_blank" style="text-decoration: underline;">رابط المقال على LinkedIn</a>
-                    <h3>ملاحظات مهمة قبل ما تبدأ التطبيق</h3>
-                    <ol>
-                        <li>
-                            الأفضل انك توقف قراءة وتعمل التحدي وبعدين ترجع تكمل، 
-                            حابب تعملهم كلهم في الآخر مفيش مشكلة، معندكش وقت حابب تقرأ بس برضه مفيش مشكلة. لكن مهم جداً تطبقهم 
-                            في تجربة التعلم اللى هتعملها بعد كده
-                        </li>
-                        <li>
-                            استخدم أي tool، ممكن Adobe XD أو PowerPoint أو Storyline. استخدم الأداة اللى أنت متمكن منها. 
-                            الفكرة في تطبيق المبادئ مش استخدام tool معينة
-                        </li>
-                        <li>
-                            لو حابب تشارك التحدي اكتب تعليق باسم التحدي، مثلاً التحدي الأول، وضيف الصورة اللى أنت عملتها
-                        </li>
-                        <li>
-                            لما تعمل التحدي اللي بعده، اعمل reply على التعليق الأول، وعلق باسم التحدي وصورته. 
-                            ده عشان كل حاجتك تكون في نفس المكان ورا بعضها
-                        </li>
-                        <li>
-                            هشوف كل تحدي ولو عندي فيدباك هقوله باذن الله. برضه أنت كمان ممكن تشوف باقي تصميمات 
-                            الناس وتقول الفيدباك بتاعك. ده هيكون أفضل بكتير من وجهة نظر واحدة                        
-                        </li>
-                    </ol>
-                    <br><br>
-                    <h2>التحديات</h2>
-                    <hr>
-                    <h3>التحدي الأول</h3>
-                    <p>باستخدام المبدأين (white space & alignment) حسن شكل التصميم التالي</p>
-                    <img class="pic-in-post" src="../images/Blog Images/UI in eLearning/Challenge1@2x.png" alt="">
+    <!-- END MENU -->
 
-                    <h3>التحدي الثاني</h3>
-                    <p>باستخدام المبادئ اللى عرفتها لحد دلوقتي حسن شكل التصميم التالي</p>
-                    <img class="pic-in-post" src="../images/Blog Images/UI in eLearning/Challenge2@2x.png" alt="">
-
-                    <h3>التحدي الثالث</h3>
-                    <p>باستخدام 4 ألوان أو أقل، حسن شكل التصميم التالي. هتلاقي تحت على اليمين اقتراح للألوان اللي ممكن تستخدمها.</p>
-                    <img class="pic-in-post" src="../images/Blog Images/UI in eLearning/Challenge3@2x.png" alt="">
-
-                    <h3>التحدي الرابع</h3>
-                    <p>باستخدام كل المباديء اللي اتعلمتها وخصوصاً الـ visual hierarchy حسن شكل التصميم التالي</p>
-                    <img class="pic-in-post" src="../images/Blog Images/UI in eLearning/Challenge4@2x.png" alt="">
-
-                    <a href="https://www.linkedin.com/pulse/%25D8%25A3%25D9%2587%25D9%2585-%25D9%2585%25D8%25A8%25D8%25A7%25D8%25AF%25D8%25A6-%25D8%25AA%25D8%25B5%25D9%2585%25D9%258A%25D9%2585-%25D9%2588%25D8%25A7%25D8%25AC%25D9%2587%25D8%25A9-%25D8%25A7%25D9%2584%25D9%2585%25D8%25B3%25D8%25AA%25D8%25AE%25D8%25AF%25D9%2585-%25D9%2588%25D8%25AA%25D8%25B7%25D8%25A8%25D9%258A%25D9%2582%25D9%2587%25D8%25A7-%25D9%2581%25D9%258A-%25D8%25A7%25D9%2584%25D9%2580-elearning-ahmed" 
-                        class="read-more" target="_blank" style="text-decoration: underline;">رابط المقال على LinkedIn</a>
-                </article>
-            </div> 
+    <main>
+      <section class="section section--dark article-header">
+        <div class="container container--narrow">
+          <a class="back-link" lang="en" dir="ltr" href="../blog.html">← Back to blog</a>
+          <div class="article-header__text" dir="rtl">
+            <h1>تحديات مقال مبادئ تصميم واجهة المستخدم</h1>
+            <p class="article-header__byline"><time datetime="2022-03-31">31 مارس 2022</time> <b>بقلم</b> شعبان أحمد</p>
+          </div>
         </div>
-    </div>
-</div>
-<!-- Start Posts  -->
-<!-- Start Footer -->
- <div class="footer">
-    <div class="container">
-        <p>
-            &copy; 2021 Shaaban Ahmed | Learning Architect - 
-            <span>All Rights Reserved</span>
-        </p>
-    </div>
-</div>
-<!-- End Footer -->
-</body>
+      </section>
+
+      <section class="section article-section">
+        <div class="container container--narrow">
+          <article class="article" dir="rtl">
+            <p>دي التحديات الخاصة بمقال "مبادئ تصميم واجهة المستخدم - UI Principles &amp; eLearning". التحديات دي هتساعدك تطبق الـ 7 مبادئ اللي اتكلمت عنهم.</p>
+            <p><a href="ui-design-principles.html">رابط المقال</a></p>
+            <h2>ملاحظات مهمة قبل ما تبدأ التطبيق</h2>
+            <ol>
+              <li>الأفضل انك توقف قراءة وتعمل التحدي وبعدين ترجع تكمل، حابب تعملهم كلهم في الآخر مفيش مشكلة، معندكش وقت حابب تقرأ بس برضه مفيش مشكلة. لكن مهم جداً تطبقهم في تجربة التعلم اللى هتعملها بعد كده</li>
+              <li>استخدم أي tool، ممكن Adobe XD أو PowerPoint أو Storyline. استخدم الأداة اللى أنت متمكن منها. الفكرة في تطبيق المبادئ مش استخدام tool معينة</li>
+            </ol>
+            <h2>التحديات</h2>
+            <h3>التحدي الأول</h3>
+            <p>باستخدام المبدأين (white space &amp; alignment) حسن شكل التصميم التالي</p>
+            <img class="article__image" src="../assets/img/blog/ui-challenge-1.jpg" alt="Design to improve in challenge 1" width="1440" height="611" loading="lazy">
+            <h3>التحدي الثاني</h3>
+            <p>باستخدام المبادئ اللى عرفتها لحد دلوقتي حسن شكل التصميم التالي</p>
+            <img class="article__image" src="../assets/img/blog/ui-challenge-2.jpg" alt="Design to improve in challenge 2" width="1440" height="611" loading="lazy">
+            <h3>التحدي الثالث</h3>
+            <p>باستخدام 4 ألوان أو أقل، حسن شكل التصميم التالي. هتلاقي تحت على اليمين اقتراح للألوان اللي ممكن تستخدمها.</p>
+            <img class="article__image" src="../assets/img/blog/ui-challenge-3.jpg" alt="Design to improve in challenge 3" width="1440" height="1042" loading="lazy">
+            <h3>التحدي الرابع</h3>
+            <p>باستخدام كل المبادئ اللي اتعلمتها وخصوصاً الـ visual hierarchy حسن شكل التصميم التالي</p>
+            <img class="article__image" src="../assets/img/blog/ui-challenge-4.jpg" alt="Design to improve in challenge 4" width="1440" height="810" loading="lazy">
+            <p><a href="ui-design-principles.html">رابط المقال</a></p>
+          </article>
+          <section class="related" lang="ar" dir="rtl">
+            <h2>مقالات ذات صلة</h2>
+            <ul>
+              <li>
+                <div class="card related-card">
+                  <img class="related-card__cover" loading="lazy" src="../assets/img/blog/cover-ui-principles.jpg" alt="" width="1200" height="627">
+                  <div class="related-card__body">
+                    <time lang="en" dir="ltr" datetime="2022-04-10">10 April 2022</time>
+                    <h3><a href="ui-design-principles.html">أهم مبادئ تصميم واجهة المستخدم، وتطبيقها في الـ eLearning</a></h3>
+                  </div>
+                </div>
+              </li>
+              <li>
+                <div class="card related-card">
+                  <img class="related-card__cover" src="../assets/img/blog/cover-start-in-id.svg" alt="" width="640" height="334" loading="lazy">
+                  <div class="related-card__body">
+                    <time lang="en" dir="ltr" datetime="2022-02-20">20 February 2022</time>
+                    <h3><a href="start-in-id-elearning.html">ازاي تبدأ في ID أو eLearning</a></h3>
+                  </div>
+                </div>
+              </li>
+            </ul>
+          </section>
+          <a class="back-link" lang="en" dir="ltr" href="../blog.html">← Back to blog</a>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER: the same on every page. See README, "Change the menu or footer". -->
+    <footer class="site-footer" lang="en">
+      <div class="container site-footer__inner">
+        <span>© 2027 Shaaban Ahmed</span>
+        <span><a href="../index.html#portfolio">Portfolio</a><a href="../index.html#contact">Contact</a><a href="../blog.html">Blog</a></span>
+      </div>
+    </footer>
+
+    <button class="back-to-top" type="button" aria-label="Back to top" lang="en">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7" /></svg>
+    </button>
+    <!-- END FOOTER -->
+  </body>
 </html>

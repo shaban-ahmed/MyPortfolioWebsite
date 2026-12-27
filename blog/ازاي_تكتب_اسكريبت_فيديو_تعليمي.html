@@ -1,172 +1,141 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-    <!-- Global site tag (gtag.js) - Google Analytics -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-HDLQS746VY"></script>
-    <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
-        gtag('js', new Date());
+<html lang="ar" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
 
-        gtag('config', 'G-HDLQS746VY');
-    </script>
-
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>إزاي تكتب اسكربت فيديو تعليمي</title>
-    <link rel="icon" type="image/x-icon" href="../images/Sh-logo-blue.png">
-    <!-- Main Stylesheet CSS File -->
-    <link rel="stylesheet" href="../css/postBlog.css">
-    <!-- Normalize CSS File -->
-    <link rel="stylesheet" href="../css/normalize.css">
-    <!-- Font Aswome Library -->
-    <link rel="stylesheet" href="../css/all.min.css">
-    <!-- Goofle Fonts(Oswald) -->
-    <link rel="preconnect" href="https://fonts.gstatic.com">
-    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200;300;400;600;700&display=swap" rel="stylesheet">
-    <!-- Goofle Fonts(Tajawa) for Arabic Content -->
+    <meta name="description" content="ازاي تكتب اسكريبت فيديو تعليمي، خطوة بخطوة.">
+    <link rel="canonical" href="https://shaabanahmed.com/blog/%D8%A7%D8%B2%D8%A7%D9%8A_%D8%AA%D9%83%D8%AA%D8%A8_%D8%A7%D8%B3%D9%83%D8%B1%D9%8A%D8%A8%D8%AA_%D9%81%D9%8A%D8%AF%D9%8A%D9%88_%D8%AA%D8%B9%D9%84%D9%8A%D9%85%D9%8A.html">
+    <link rel="icon" type="image/png" href="../assets/img/site-icon.png">
+
+    <!-- The preview shown when the page is shared -->
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Shaaban Ahmed">
+    <meta property="og:title" content="إزاي تكتب اسكربت فيديو تعليمي">
+    <meta property="og:description" content="ازاي تكتب اسكريبت فيديو تعليمي، خطوة بخطوة.">
+    <meta property="og:url" content="https://shaabanahmed.com/blog/%D8%A7%D8%B2%D8%A7%D9%8A_%D8%AA%D9%83%D8%AA%D8%A8_%D8%A7%D8%B3%D9%83%D8%B1%D9%8A%D8%A8%D8%AA_%D9%81%D9%8A%D8%AF%D9%8A%D9%88_%D8%AA%D8%B9%D9%84%D9%8A%D9%85%D9%8A.html">
+    <meta property="og:image" content="https://shaabanahmed.com/assets/img/blog/cover-how-to-script.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="627">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800;900&display=swap" rel="stylesheet">
-    <!-- Script for toggle menu -->
-    <script type="text/javascript" src="../JS/myScript.js"></script>
-</head>
-<body>
-    <!-- Start Header -->
-    <header>
-        <div class="container">
-            <p class="logo">Shaaban <span>Ahmed</span></p>
-            <nav>
-                <a href="javascript:void(0);" class="icon" onclick="myFunction()"><i class="fas fa-bars toggle-menu"></i></a>
-                <ul id="myLinks">
-                    <li><a href="../index.html#home" target="">Home</a></li>
-                    <li><a href="../index.html#about" target="">About</a></li>
-                    <li><a href="../index.html#portfolio" target="">Portfolio</a></li>
-                    <li><a href="../index.html#contact" target="">Contact</a></li>
-                    <li><a href="../blog.html">Blog</a></li>
-                </ul>
-            </nav>
-        </div>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&amp;family=Inter:wght@400;500;600&amp;family=IBM+Plex+Sans+Arabic:wght@400;600&amp;display=swap">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="../assets/css/base.css">
+    <link rel="stylesheet" href="../assets/css/layout.css">
+    <link rel="stylesheet" href="../assets/css/components.css">
+    <link rel="stylesheet" href="../assets/css/blog.css">
+
+    <!-- Scripts -->
+    <script src="../assets/js/main.js" defer></script>
+
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-HDLQS746VY"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-HDLQS746VY');
+    </script>
+  </head>
+  <body>
+    <!-- MENU: the same on every page. See README, "Change the menu or footer". -->
+    <header class="site-header" lang="en">
+      <div class="container site-header__inner">
+        <a class="site-logo" href="../index.html#home">Shaaban <b>Ahmed</b></a>
+        <nav class="site-nav" aria-label="Main">
+          <button class="site-nav__button" type="button" aria-expanded="false" aria-controls="menu-list" aria-label="Open menu">☰</button>
+          <ul class="site-nav__list" id="menu-list">
+            <li><a href="../index.html#home">Home</a></li>
+            <li><a href="../index.html#about">About</a></li>
+            <li><a href="../index.html#portfolio">Portfolio</a></li>
+            <li><a href="../index.html#contact">Contact</a></li>
+            <li><a href="../blog.html" aria-current="true">Blog</a></li>
+          </ul>
+        </nav>
+      </div>
     </header>
-<!-- End Header -->
- <!-- Start Posts -->
- <div class="blogPost" class="arabic-text">
-    <div class="container">
-        <div class="blogPost-content">
-            <div class="blogPost-info">
-                <h3 class="post-title">ازاي تكتب اسكريبت فيديو تعليمي</h3>
-                <p style="margin-top: 20px;">27/07/2021 <span style="font-weight: bold;">بقلم</span> شعبان أحمد</p>
-                <article>
-                    <p>
-                        من أكتر الأسئلة اللي اتسألتها كمصمم تعليمي سواء من الـ SMEs أو من التيم: ازاي أكتب اسكربت، 
-                        أنا مش عارف أكتب أو أقول ايه؟
-                    </p>
-                    <p>
-                        الحقيقة ان المشكلة فى كتابة الاسكربت 
-                        مش هي هتقول ايه، ولكن هتقولها ازاي.. وعشان كده أول نصيحة بقولها لأي حد بيسألني السؤال ده 
-                        "اكتب الكلام كأنك بتقوله لحد صاحبك أو زي ما بتكلمني دلوقتي، وبعدين نبقى نشوف هنعمل ايه"
-                    </p>
-                    <p>
-                        النصيحة ده فى حد ذاتها هتخليك تكتب، وممكن تكتشف إن كتابتك كويسة جداّ 
-                        وده شفته قبل كده، وممكن يكون فيه بعض الحاجات اللى محتاج تعرفها عشان تحسن كتابتك.. وفي كل الأحوال 
-                        أي اسكربت هتكتبه لو شفته بعد فترة هيكون فيه تعديلات محتاج تعملها (مهما كنت برنس فى كتابة الاسكربت)..
-                    </p>
-                    <h3>بس بالاضافة للحاجة البسيطة دي، ايه الخطوات اللي ممكن تمشي عليها عشان تكتب اسكربت جيد؟</h3>
-                    <ol>
-                        <li>
-                            فى المجال التعليمي أنت المفروض عندك هدف = Objective لكل فيديو 
-                            (آه لكل فيديو مش بس لكل وحدة أو chapter) وبالتالي أنت كل حاجة هتكتبها
-                             هدفها هو تحقيق الـ learning objective للفيديو ده. يبقى أول حاجة حدد الهدف التعليمي للفيديو.
-                        </li>
-                        <li>
-                            جمع ونظم المحتوى للفيديو، ممكن تكون أنت اللى بتبحث بنفسك عن المحتوى لكن غالباً بيكون فيه SME 
-                            (خبير مادة تعليمية) بيديك المحتوى ده.. دورك هنا انك تقرأ المحتوى وتنظمه
-                             فى شكل نقاط او خطوات بحيث تكون عارف انك هتتكلم عن نقطة 1 وبعدين 2 وهكذا.
-                        </li>
-                        <li>
-                            مهم تعرف الـ structure لأي اسكربت: أي اسكربت بيكون مكون من مقدمة intro، ومحتوى body، وخاتمة
-                             closure.. بس خد الـ structure ده (تفصيلي أكتر وهيكون أحسن)
-                        </li>
-                    </ol>
-                    <img class="pic-in-post" src="../images/Blog Images/script-structure.png" alt="">
-                    <p>ده الـ structure اللي أنا شخصياً بمشي عليه ف كتابة أي اسكربت واللي بشرحه لأي حد بيسأل ازاي يكتب
-                         اسكربت وشفت منه نتائج كويسة جداً. تعالي بقى نشوف كل واحدة من دول بالمختصر المفيد.
-                    </p>
-                    <h3>عناصر/مكونات الاسكربت (Script Structure)</h3>
-                    
-                    <ol>
-                        <li>
-                            <span class="term">الـ Hook:</span>
-                            دي أول جملة بتتقال فى الاسكربت وهي اللى بتشد انتباه المستمع 
-                            وتخليه يكمل أو ميكملش، وممكن تكون سؤال، اقتباس quote، 
-                            قصة صغيرة جداً، أو معلومة غريبة (بس عن الموضوع مش أي حاجة وخلاص عشان بشوف ده كتير).
-                        </li>
-                        <li>
-                            <span class="term">الـ overview:</span>
-                            هنا أنت بتقول بشكل سريع الفيديو ده عبارة عن ايه..
-                             أنت بتقدم للموضوع، الفيديو بيتكلم عن ايه وأنا كمتعلم هستفيد منه ايه. 
-                            ممكن بطريقة مباشرة أو غير مباشرة. وخلي بالك أنت ممكن تكون عملت ده بشكل كافي مع الـ hook 
-                            لو كانت قصة أو معلومة طويلة شويه، ففي الحالة دي مش هيكون فيه داعي تطول فيها (جملة تنقل بيها للمحتوى وخلاص).
-                        </li>
-                        <li>
-                            <span class="term">الـ body:</span>
-                            ده جزء المحتوى أو المعلومات واللى هو أهم جزء من ناحية الـ learning لأن مش هينفع تعمل
-                             hook و overview جامدة، وفى الآخر ميكونش فيه محتوى يفيد المتعلم..
-                              هنا طريقتك فى الكتابة بتعتمد على نوع المحتوى نفسه، فممكن
-                              تكون بتعلم خطوات حل المشكلات مثلاَ فأنت هنا هتتكلم عن الخطوات كلها
-                              كمقدمة وبعدين تمسك نقطة نقطة وتتكلم فيها.. ممكن برضه تبقى case study داخل الفيديو وأنت بتقولها كلها
-                               وبعدين تـ reflect على خطوات حل المشكلات.. ممكن يكون كلام سردي مفيش نقاط محددة وده غالباً 
-                            مع موضوع نظري اوي بتوضحه للتعلم عشان يبدأ يغير تفكيره..
-                            <br> <br>
-                            أياً كان الموضوع أنت هنا بتقسم المحتوى نفسه لمجموعة نقاط أو أفكار رئيسية وبتبدأ
-                             تتكلم عن كل نقطة. فيه هنا بعض الـ sequence methods اللي الناس بتستخدمها لكن انا مش حابب اتكلم 
-                             عنها عشان عمري ما استخدمتها ومش بفضلها، أنا بفضل اني 
-                             أقرأ المحتوى واشوف أنا ممكن أوصله ازاي بأبسط طريقة.
-                        </li>
-                        <li>
-                            <span class="term">الـ summary:</span>
-                            هنا أنت بتلخص اللى اتقال فى الفيديو (ده لو كان الفيديو طويل أو بتكتب مقال) 
-                            لكن في الفيديوهات اللى 5 دقايق تقريباً ممكن متكتبش ملخص، وتنقل علطول للخاتمة.. الملخص مفيهوش كلام
-                             كتير انت بس بتقول أنك اتكلمت عن 123.. أو فى الفيديو ده أنت اتعلمت كذا كذا..
-                        </li>
-                        <li>
-                            <span class="term">الـ closure:</span>
-                            من وجهة نظري، الخاتمة هي
-                             أكتر حاجة بتعلق فى ذهن المشاهد أو المتعلم. وده لأنها آخر جزء فى الفيديو ومنها هعرف كمتعلم
-                             أنا محتاج أعمل ايه بالظبط، أو ايه اللى أنا محتاج أعيد تفكير فيه.. برضه هنا أنت ممكن تضيف
-                              <span class="term">CTA=Call To Action</span>
-                               يعني حاجة المتعلم يعملها (مش like و subscribe لو سمحت) أنت بتقوله حاجة يعملها تفيده. 
-                              مثلا ممكن تقوله فيه template حمله وطبق اللى اتعلمته، أو هات ورقة وقلم وفكر هتعمل ايه دلوقتي، 
-                              أو اقرأ المقال أو الكتاب الفلاني أو شوف كورس كذا عشان تعرف معلومات
-                               أكتر عن الموضوع... الأفكار كتير هنا.. وبرضه مش شرط يكون فيه CTA فى الفيديو التعليمي.
-                        </li>
-                    </ol>
-                    <br>
-                    <p class="post-conclusion">
-                        ده كده الـ structure اللى تقدر تمشي عليه فى كتابة أي اسكربت.. وبرضه تقدر تستخدمه فى كتابة المقالات، 
-                        لكن زي ما قلت "قبل ما تكتب حدد الـ objective ونظم المحتوى".. 
-                        ودلوقتي عايزك تجيب اسكربت كتبته من فترة تطبق عليه 
-                        الخطوات دي، ولو تقدر تشارك معايا
-                         الاسكربت قبل وبعد هكون سعيد جداً بده.. أتمنى يكون المقال مفيد، وشكرا أنك وصلت لحد هنا..
-                    </p>
-                    <a href="https://www.linkedin.com/feed/update/urn:li:ugcPost:6814858961259397120?updateEntityUrn=urn%3Ali%3Afs_feedUpdate%3A%28*%2Curn%3Ali%3AugcPost%3A6814858961259397120%29" 
-                        class="read-more" target="_blank" style="text-decoration: underline;">رابط المقال على LinkedIn</a>
-                </article>
-            </div> 
+    <!-- END MENU -->
+
+    <main>
+      <section class="section section--dark article-header">
+        <div class="container container--narrow">
+          <a class="back-link" lang="en" dir="ltr" href="../blog.html">← Back to blog</a>
+          <div class="article-header__text" dir="rtl">
+            <h1>ازاي تكتب اسكريبت فيديو تعليمي</h1>
+            <p class="article-header__byline"><time datetime="2021-06-27">27 يونيو 2021</time> <b>بقلم</b> شعبان أحمد</p>
+          </div>
         </div>
-    </div>
-</div>
-<!-- Start Posts  -->
-<!-- Start Footer -->
- <div class="footer">
-    <div class="container">
-        <p>
-            &copy; 2021 Shaaban Ahmed | Learning Architect - 
-            <span>All Rights Reserved</span>
-        </p>
-    </div>
-</div>
-<!-- End Footer -->
-</body>
+      </section>
+
+      <section class="section article-section">
+        <div class="container container--narrow">
+          <article class="article" dir="rtl">
+            <p>من أكتر الأسئلة اللي اتسألتها كمصمم تعليمي سواء من الـ SMEs أو من التيم: ازاي أكتب اسكربت، أنا مش عارف أكتب أو أقول ايه؟</p>
+            <p>الحقيقة ان المشكلة فى كتابة الاسكربت مش هي هتقول ايه، ولكن هتقولها ازاي.. وعشان كده أول نصيحة بقولها لأي حد بيسألني السؤال ده "اكتب الكلام كأنك بتقوله لحد صاحبك أو زي ما بتكلمني دلوقتي، وبعدين نبقى نشوف هنعمل ايه"</p>
+            <p>النصيحة دي فى حد ذاتها هتخليك تكتب، وممكن تكتشف إن كتابتك كويسة جداً وده شفته قبل كده، وممكن يكون فيه بعض الحاجات اللى محتاج تعرفها عشان تحسن كتابتك.. وفي كل الأحوال أي اسكربت هتكتبه لو شفته بعد فترة هيكون فيه تعديلات محتاج تعملها (مهما كنت برنس فى كتابة الاسكربت)..</p>
+            <h2>بس بالاضافة للحاجة البسيطة دي، ايه الخطوات اللي ممكن تمشي عليها عشان تكتب اسكربت جيد؟</h2>
+            <ol>
+              <li>فى المجال التعليمي أنت المفروض عندك هدف = Objective لكل فيديو (آه لكل فيديو مش بس لكل وحدة أو chapter) وبالتالي أنت كل حاجة هتكتبها هدفها هو تحقيق الـ learning objective للفيديو ده. يبقى أول حاجة حدد الهدف التعليمي للفيديو.</li>
+              <li>جمع ونظم المحتوى للفيديو، ممكن تكون أنت اللى بتبحث بنفسك عن المحتوى لكن غالباً بيكون فيه SME (خبير مادة تعليمية) بيديك المحتوى ده.. دورك هنا انك تقرأ المحتوى وتنظمه فى شكل نقاط او خطوات بحيث تكون عارف انك هتتكلم عن نقطة 1 وبعدين 2 وهكذا.</li>
+              <li>مهم تعرف الـ structure لأي اسكربت: أي اسكربت بيكون مكون من مقدمة intro، ومحتوى body، وخاتمة closure.. بس خد الـ structure ده (تفصيلي أكتر وهيكون أحسن)</li>
+            </ol>
+            <img class="article__image" src="../assets/img/blog/script-structure.png" alt="Scriptwriting structure: Hook, Overview, Body, Summary, Closure" width="1249" height="512">
+            <p>ده الـ structure اللي أنا شخصياً بمشي عليه ف كتابة أي اسكربت واللي بشرحه لأي حد بيسأل ازاي يكتب اسكربت وشفت منه نتائج كويسة جداً. تعالي بقى نشوف كل واحدة من دول بالمختصر المفيد.</p>
+            <h2>عناصر/مكونات الاسكربت (Script Structure)</h2>
+            <ol>
+              <li><b>الـ Hook:</b> دي أول جملة بتتقال فى الاسكربت وهي اللى بتشد انتباه المستمع وتخليه يكمل أو ميكملش، وممكن تكون سؤال، اقتباس quote، قصة صغيرة جداً، أو معلومة غريبة (بس عن الموضوع مش أي حاجة وخلاص عشان بشوف ده كتير).</li>
+              <li><b>الـ overview:</b> هنا أنت بتقول بشكل سريع الفيديو ده عبارة عن ايه.. أنت بتقدم للموضوع، الفيديو بيتكلم عن ايه وأنا كمتعلم هستفيد منه ايه. ممكن بطريقة مباشرة أو غير مباشرة. وخلي بالك أنت ممكن تكون عملت ده بشكل كافي مع الـ hook لو كانت قصة أو معلومة طويلة شويه، ففي الحالة دي مش هيكون فيه داعي تطول فيها (جملة تنقل بيها للمحتوى وخلاص).</li>
+              <li><b>الـ body:</b> ده جزء المحتوى أو المعلومات واللى هو أهم جزء من ناحية الـ learning لأن مش هينفع تعمل hook و overview جامدة، وفى الآخر ميكونش فيه محتوى يفيد المتعلم.. هنا طريقتك فى الكتابة بتعتمد على نوع المحتوى نفسه، فممكن تكون بتعلم خطوات حل المشكلات مثلاً فأنت هنا هتتكلم عن الخطوات كلها كمقدمة وبعدين تمسك نقطة نقطة وتتكلم فيها.. ممكن برضه تبقى case study داخل الفيديو وأنت بتقولها كلها وبعدين تـ reflect على خطوات حل المشكلات.. ممكن يكون كلام سردي مفيش نقاط محددة وده غالباً مع موضوع نظري اوي بتوضحه للمتعلم عشان يبدأ يغير تفكيره.. <br> <br> أياً كان الموضوع أنت هنا بتقسم المحتوى نفسه لمجموعة نقاط أو أفكار رئيسية وبتبدأ تتكلم عن كل نقطة. فيه هنا بعض الـ sequence methods اللي الناس بتستخدمها لكن انا مش حابب اتكلم عنها عشان عمري ما استخدمتها ومش بفضلها، أنا بفضل اني أقرأ المحتوى واشوف أنا ممكن أوصله ازاي بأبسط طريقة.</li>
+              <li><b>الـ summary:</b> هنا أنت بتلخص اللى اتقال فى الفيديو (ده لو كان الفيديو طويل أو بتكتب مقال) لكن في الفيديوهات اللى 5 دقايق تقريباً ممكن متكتبش ملخص، وتنقل علطول للخاتمة.. الملخص مفيهوش كلام كتير انت بس بتقول أنك اتكلمت عن 123.. أو فى الفيديو ده أنت اتعلمت كذا كذا..</li>
+              <li><b>الـ closure:</b> من وجهة نظري، الخاتمة هي أكتر حاجة بتعلق فى ذهن المشاهد أو المتعلم. وده لأنها آخر جزء فى الفيديو ومنها هعرف كمتعلم أنا محتاج أعمل ايه بالظبط، أو ايه اللى أنا محتاج أعيد التفكير فيه.. برضه هنا أنت ممكن تضيف <b>CTA=Call To Action</b> يعني حاجة المتعلم يعملها (مش like و subscribe لو سمحت) أنت بتقوله حاجة يعملها تفيده. مثلا ممكن تقوله فيه template حمله وطبق اللى اتعلمته، أو هات ورقة وقلم وفكر هتعمل ايه دلوقتي، أو اقرأ المقال أو الكتاب الفلاني أو شوف كورس كذا عشان تعرف معلومات أكتر عن الموضوع... الأفكار كتير هنا.. وبرضه مش شرط يكون فيه CTA فى الفيديو التعليمي.</li>
+            </ol>
+            <p class="callout">ده كده الـ structure اللى تقدر تمشي عليه فى كتابة أي اسكربت.. وبرضه تقدر تستخدمه فى كتابة المقالات، لكن زي ما قلت "قبل ما تكتب حدد الـ objective ونظم المحتوى".. ودلوقتي عايزك تجيب اسكربت كتبته من فترة تطبق عليه الخطوات دي، ولو تقدر تشارك معايا الاسكربت قبل وبعد هكون سعيد جداً بده.. أتمنى يكون المقال مفيد، وشكرا أنك وصلت لحد هنا..</p>
+          </article>
+          <section class="related" lang="ar" dir="rtl">
+            <h2>مقالات ذات صلة</h2>
+            <ul>
+              <li>
+                <div class="card related-card">
+                  <img class="related-card__cover" loading="lazy" style="object-position: 100% 50%" src="../assets/img/blog/cover-why-script.jpg" alt="" width="1200" height="627">
+                  <div class="related-card__body">
+                    <time lang="en" dir="ltr" datetime="2021-07-06">6 July 2021</time>
+                    <h3><a href="%D8%A3%D9%87%D9%85%D9%8A%D8%A9_%D9%83%D8%AA%D8%A7%D8%A8%D8%A9_%D8%A7%D8%B3%D9%83%D8%B1%D9%8A%D8%A8%D8%AA_%D9%84%D9%84%D9%83%D9%88%D8%B1%D8%B3%D8%A7%D8%AA_%D8%A7%D9%84%D8%A3%D9%88%D9%86%D9%84%D8%A7%D9%8A%D9%86.html">أهمية كتابة اسكريبت للكورسات الأونلاين</a></h3>
+                  </div>
+                </div>
+              </li>
+              <li>
+                <div class="card related-card">
+                  <img class="related-card__cover" loading="lazy" style="object-position: 85% 50%" src="../assets/img/blog/cover-objectives.jpg" alt="" width="1200" height="627">
+                  <div class="related-card__body">
+                    <time lang="en" dir="ltr" datetime="2021-08-11">11 August 2021</time>
+                    <h3><a href="learning-objectives-guide.html">الأهداف التعليمية؛ ما هي، أهميتها، وكيف تكتبها؟</a></h3>
+                  </div>
+                </div>
+              </li>
+            </ul>
+          </section>
+          <a class="back-link" lang="en" dir="ltr" href="../blog.html">← Back to blog</a>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER: the same on every page. See README, "Change the menu or footer". -->
+    <footer class="site-footer" lang="en">
+      <div class="container site-footer__inner">
+        <span>© 2027 Shaaban Ahmed</span>
+        <span><a href="../index.html#portfolio">Portfolio</a><a href="../index.html#contact">Contact</a><a href="../blog.html">Blog</a></span>
+      </div>
+    </footer>
+
+    <button class="back-to-top" type="button" aria-label="Back to top" lang="en">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7" /></svg>
+    </button>
+    <!-- END FOOTER -->
+  </body>
 </html>
